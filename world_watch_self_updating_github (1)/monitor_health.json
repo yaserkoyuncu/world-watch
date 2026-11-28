@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-28T11:45:10.183855Z",
+  "last_checked": "2026-11-28T22:08:43.341432Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
@@ -64,13 +64,8 @@
     {
       "monitor": "OECD Economic Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "September 2026",
-      "url": "https://www.oecd.org/en/topics/economic-outlook.html",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
-      ]
+      "ok": false,
+      "error": "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
     },
     {
       "monitor": "Annual Economic Report",
@@ -279,9 +274,10 @@
     {
       "monitor": "World Migration Report",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
+      "ok": true,
+      "latest": "2026",
       "url": "https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/",
+      "method": "reader-block",
       "warnings": [
         "direct https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/: 403 Client Error: Forbidden for url: https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/"
       ]
@@ -289,8 +285,14 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": false,
-      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
+      "ok": true,
+      "latest": "2025",
+      "url": "https://www.unhcr.org/media/global-trends-report-2025",
+      "method": "reader-block",
+      "warnings": [
+        "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends",
+        "direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
+      ]
     },
     {
       "monitor": "Mid-Year Trends",
@@ -348,9 +350,11 @@
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.unesco.org/gem-report/en/articles/dialogue-2026-gem-report-comparative-and-international-education-community-oxford-university",
-      "method": "direct-link",
-      "warnings": []
+      "url": "https://www.unesco.org/gem-report/equity-and-access",
+      "method": "reader-link",
+      "warnings": [
+        "direct https://www.unesco.org/gem-report/en/publication/equity-and-access: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     {
       "monitor": "Global Multidimensional Poverty Index",
@@ -402,11 +406,12 @@
     {
       "monitor": "Corruption Perceptions Index",
       "kind": "series",
-      "ok": true,
-      "latest": "2025",
-      "url": "https://www.transparency.org/en/press/corruption-perceptions-index-2025-decline-leadership-undermining-global-fight",
-      "method": "reader-link",
-      "warnings": []
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
+      "url": "https://www.transparency.org/en/cpi/2025",
+      "warnings": [
+        "direct https://www.transparency.org/en/cpi/2025: 403 Client Error: Forbidden for url: https://www.transparency.org/en/cpi/2025"
+      ]
     },
     {
       "monitor": "World Press Freedom Index",
@@ -481,7 +486,7 @@
       "monitor": "WTO discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 1,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -684,8 +689,8 @@
     {
       "monitor": "IOM discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 17,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -791,12 +796,14 @@
     {
       "monitor": "Transparency International discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 27,
-      "new_candidates": 1,
+      "ok": false,
+      "candidates": 0,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.transparency.org/en/publications: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications"
+      ]
     },
     {
       "monitor": "Reporters Without Borders discovery",
