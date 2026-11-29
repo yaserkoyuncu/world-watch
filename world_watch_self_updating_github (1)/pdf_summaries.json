@@ -1,16 +1,20 @@
 {
   "version": 1,
-  "last_checked": "2026-11-28T13:37:12.164732+00:00",
+  "last_checked": "2026-11-29T13:48:03.305580+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
+      "reason": "ValueError: not a PDF",
       "report_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/ltcma/",
-      "checked": "2026-11-26T14:40:19.067406+00:00"
+      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "pipeline_version": 4
     },
     "strategic_seed_2": {
       "status": "unavailable",
+      "reason": "DependencyError: cryptography>=3.1 is required for AES algorithm",
       "report_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
-      "checked": "2026-11-26T14:40:19.067406+00:00"
+      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "pipeline_version": 4
     },
     "strategic_seed_3": {
       "status": "unavailable",
@@ -419,6 +423,71 @@
       "pdf_url": "https://setr.stanford.edu/sites/default/files/2026-02/SETR2026_web-260219.pdf",
       "report_url": "https://setr.stanford.edu/",
       "checked": "2026-11-28T13:37:12.164732+00:00",
+      "pipeline_version": 4
+    },
+    "20c9a672cc488f": {
+      "status": "ready",
+      "pdf_url": "https://unctad.org/system/files/official-document/rmt2026_en.pdf",
+      "section": "Key takeaways",
+      "page": 19,
+      "excerpt": "Review of maritime transport 2026 Shipping at a crossroads: Navigating risks, sustainability and resilience 3 Maritime trade resilience requires more than keeping …",
+      "report_url": "https://unctad.org/publication/review-maritime-transport-2026",
+      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "pipeline_version": 4
+    },
+    "9fba9118c25b6b": {
+      "status": "ready",
+      "pdf_url": "https://asean.org/wp-content/uploads/2026/11/AIR2026_PDF_Hdef_update_207Oct-1.pdf",
+      "section": "OVERVIEW",
+      "page": 19,
+      "excerpt": "FDI TRENDS IN ASEAN Despite global economic turbulence, trade policy uncertainty and supply chain pressures, FDI inflows to ASEAN remained resilient in …",
+      "report_url": "https://unctad.org/publication/asean-investment-report-2026",
+      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "pipeline_version": 4
+    },
+    "frontier_seed_turing_robotics_2026": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://cetas.turing.ac.uk/publications/ai-and-robotics",
+      "report_url": "https://cetas.turing.ac.uk/publications/ai-and-robotics",
+      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "pipeline_version": 4
+    },
+    "frontier_seed_anthropic_economic_2026": {
+      "status": "ready",
+      "pdf_url": "https://assets.claude.com/7b76335c444876a93fa22a63aabb4aeb820aff25.pdf",
+      "section": "Overview",
+      "page": 7,
+      "excerpt": "Understanding how AI adoption evolves over time can help predict its economic impacts—from productivity gains to workforce changes. …",
+      "report_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "pipeline_version": 4
+    },
+    "frontier_seed_metr_frontier_2026": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://metr.org/frontier-risk-report",
+      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "pipeline_version": 4
+    },
+    "strategic_seed_6": {
+      "status": "unavailable",
+      "reason": "ValueError: not a PDF",
+      "report_url": "https://www.msci.com/research-and-insights/paper/investment-trends-in-focus-midyear-update-2026",
+      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "pipeline_version": 4
+    },
+    "strategic_seed_12": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://silverinstitute.org/silver-market-set-for-sixth-consecutive-annual-deficit-in-2026/",
+      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "pipeline_version": 4
+    },
+    "strategic_seed_14": {
+      "status": "unavailable",
+      "reason": "ValueError: file exceeds pilot size limit",
+      "report_url": "https://www.cfr.org/reports/conflicts-watch-2026",
+      "checked": "2026-11-29T13:48:03.305580+00:00",
       "pipeline_version": 4
     }
   }
