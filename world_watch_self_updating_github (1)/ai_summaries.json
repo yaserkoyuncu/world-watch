@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-11-28T14:10:33.655996+00:00",
+  "last_checked": "2026-11-29T14:12:45.613556+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -119,6 +119,28 @@
       ],
       "summary": "The report highlights that countries prefer heat-stable vaccines that simplify logistics, reduce wastage, and support flexible delivery to underserved populations. Key findings indicate that while there is willingness to accept trade-offs, such as shorter shelf life or higher prices, these are contingent on substantial benefits, particularly reducing programmatic complexity and costs. Manufacturers should prioritize 2–8°C storage with VVM30 and at least 12 months shelf life remaining at delivery. Funders and policy-makers should incentivize and support heat stability improvements. Collecting and sharing country-specific insights will help guide vaccine development and ensure efficient delivery. \n\n- Countries strongly desire heat-stable vaccines that simplify logistics and reduce wastage.\n- Acceptance of trade-offs depends on substantial benefits, especially reducing programmatic complexity and costs.",
       "checked": "2026-11-28T14:10:33.655996+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "frontier_seed_anthropic_economic_2026": {
+      "status": "unavailable",
+      "checked": "2026-11-29T14:12:45.613556+00:00",
+      "reason": "Reached maximum number of tokens per stream.",
+      "report_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+      "pipeline_version": 4
+    },
+    "20c9a672cc488f": {
+      "status": "ready",
+      "report_url": "https://unctad.org/publication/review-maritime-transport-2026",
+      "pdf_url": "https://unctad.org/system/files/official-document/rmt2026_en.pdf",
+      "pages": [
+        19,
+        20,
+        21
+      ],
+      "summary": "Overview: The report highlights that while maritime trade has shown resilience, it is not immune to disruptions and policy uncertainties. Despite a moderate increase in ton-miles, overall trade volumes have slowed, influenced by factors like tariff changes and economic measures emphasizing resilience and security. The shift towards more geographically distributed containerized trade and increased reliance on alternative energy sources poses new challenges. Geopolitical events, such as the disruption in the Strait of Hormuz, underscore the importance of robust contingency plans and diversified supply routes.\n\n- Maritime trade resilience hinges on flexible logistics and adaptable sourcing, not just cargo movement. Routes and logistics must be adjustable without significant costs or delays.\n- The growth in containerized trade indicates a shift towards more localized production and consumption patterns, which could lead to increased vulnerability if key suppliers face disruptions.",
+      "checked": "2026-11-29T14:12:45.613556+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
