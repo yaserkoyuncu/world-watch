@@ -117,6 +117,21 @@ input,select{width:100%;border:1px solid var(--line);background:var(--panel);col
 .pdfpanel .panelLinks{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .pdfactions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:9px}
 @media(max-width:680px){.pdfpanel{width:100%;border-left:0}}
+.reportfilters{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:12px;margin:0 0 12px}
+.reportfiltergrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px 12px}
+.reportfield{min-width:0;display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:12px;font-weight:700}
+.reportfield select,.reportfield input{min-width:0;width:100%;font-size:14px;font-weight:400;padding:8px 10px;background:var(--bg);min-height:39px}
+.reportfield select{padding-right:25px;text-overflow:ellipsis;cursor:pointer}
+.reportfilters select:focus-visible,.reportfilters button:focus-visible,.reportcustomdates summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.reportfilteractions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.reportfilteractions .filterbtn,.reportcustomdates summary{font-size:13px;padding:7px 10px;background:var(--bg);border:1px solid var(--line);border-radius:9px;cursor:pointer}
+.reportfilteractions .filterbtn[aria-pressed="true"],.reportcustomdates[data-active="true"] summary{border-color:var(--blue);color:var(--blue)}
+.reportcustomdates{position:relative}
+.reportdategrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}
+.reportcustomdates[open]{flex:1 1 100%;order:2}
+#readingCoverage{margin-left:auto}
+@media(max-width:900px){.reportfiltergrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.reportfilters{padding:9px}.reportfiltergrid{gap:8px}.reportsearch{grid-column:1/-1}#readingCoverage{margin-left:0;flex-basis:100%}.reportdategrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -205,36 +220,29 @@ input,select{width:100%;border:1px solid var(--line);background:var(--panel);col
 
 <section class="view" id="updates">
   <div class="sectionhead"><div><h2>All reports &amp; updates</h2><p>Formal reports only — browse by date, theme or institution. Speeches, media and commentary are excluded. Automatic dates indicate detection; curated dates are publication dates where known, otherwise marked as archive-added dates.</p></div><button class="smallbtn" id="markSeen2">Mark all seen</button></div>
-  <div class="filterlabel">Sort reports</div>
-  <div class="viewcontrols" id="reportSortButtons" aria-label="Sort reports">
-    <button class="filterbtn" type="button" data-sort="newest" aria-pressed="true">Newest first</button>
-    <button class="filterbtn" type="button" data-sort="oldest" aria-pressed="false">Oldest first</button>
-    <button class="filterbtn" type="button" data-sort="title" aria-pressed="false">Report title A–Z</button>
-    <button class="filterbtn" type="button" data-sort="theme" aria-pressed="false">Theme A–Z</button>
-    <button class="filterbtn" type="button" data-sort="institution" aria-pressed="false">Institution A–Z</button>
-  </div>
-  <div class="filterlabel">Group reports by</div>
-  <div class="viewcontrols" id="reportViews" aria-label="Report grouping">
-    <button class="filterbtn" data-group="date" aria-pressed="true">By date</button>
-    <button class="filterbtn" data-group="theme" aria-pressed="false">By theme</button>
-    <button class="filterbtn" data-group="institution" aria-pressed="false">By institution</button>
-    <button class="filterbtn" data-group="none" aria-pressed="false">All in one list</button>
-  </div>
-  <div class="filterlabel">Browse by topic</div>
-  <div class="chips" id="updateChips" aria-label="Update categories"></div>
-  <div class="filterlabel">Cross-cutting topics and regions (keyword tags)</div><div class="chips" id="topicChips" aria-label="Topic tags"></div>
-  <div class="filterrow">
-    <input id="updateSearch" type="search" aria-label="Search updates" placeholder="Search titles, institutions or topics…">
-    <select id="updateOrg" aria-label="Update institution"><option value="All">All institutions</option></select>
-    <select id="updateKind" aria-label="Update type"><option value="All">All updates</option><option value="Flagship">Flagship editions &amp; updates</option><option value="Discovery">Discovered publications</option><option value="Curated">Curated updates</option><option value="Other">Other automatic updates</option></select>
-    <select id="updatePeriod" aria-label="Update date range"><option value="All">All dates</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select>
-    <button class="filterbtn" id="resetUpdates">Reset filters</button>
-    <button class="filterbtn" id="summaryOnly" aria-pressed="false">AI summaries only</button>
-    <span id="readingCoverage" class="org" aria-live="polite"></span>
-  </div>
-  <div class="filterrow">
-    <label class="datecontrol">From <input type="date" id="updateFrom" aria-label="Earliest report date"></label>
-    <label class="datecontrol">To <input type="date" id="updateTo" aria-label="Latest report date"></label>
+  <div class="reportfilters" id="compactReportFilters">
+    <div class="reportfiltergrid">
+      <label class="reportfield"><span>Sort reports</span><select id="reportSortButtons">
+        <option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Report title A–Z</option><option value="theme">Theme A–Z</option><option value="institution">Institution A–Z</option>
+      </select></label>
+      <label class="reportfield"><span>Group by</span><select id="reportViews">
+        <option value="date">By date</option><option value="theme">By theme</option><option value="institution">By institution</option><option value="none">All in one list</option>
+      </select></label>
+      <label class="reportfield"><span>Topic</span><select id="updateChips"><option value="All">All topics</option></select></label>
+      <label class="reportfield"><span>Keyword / region</span><select id="topicChips"><option value="All">All tags</option></select></label>
+      <label class="reportfield reportsearch"><span>Search</span><input id="updateSearch" type="search" placeholder="Titles, institutions or topics…"></label>
+      <label class="reportfield"><span>Institution</span><select id="updateOrg"><option value="All">All institutions</option></select></label>
+      <label class="reportfield"><span>Report type</span><select id="updateKind"><option value="All">All updates</option><option value="Flagship">Flagship editions &amp; updates</option><option value="Discovery">Discovered publications</option><option value="Curated">Curated updates</option><option value="Other">Other automatic updates</option></select></label>
+      <label class="reportfield"><span>Date range</span><select id="updatePeriod"><option value="All">All dates</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
+    </div>
+    <div class="reportfilteractions">
+      <button type="button" class="filterbtn" id="resetUpdates">Reset filters</button>
+      <button type="button" class="filterbtn" id="summaryOnly" aria-pressed="false">AI summaries only</button>
+      <details class="reportcustomdates" id="customDates"><summary id="customDatesLabel">Custom dates</summary>
+        <div class="reportdategrid"><label class="reportfield"><span>From</span><input type="date" id="updateFrom" aria-label="Earliest report date"></label><label class="reportfield"><span>To</span><input type="date" id="updateTo" aria-label="Latest report date"></label></div>
+      </details>
+      <span id="readingCoverage" class="org" aria-live="polite"></span>
+    </div>
   </div>
   <div class="filterlabel" id="updateResultCount" aria-live="polite"></div>
   <div class="panel" id="fullUpdates"></div>
@@ -341,7 +349,26 @@ function reportGroups(items,group,order){
 }
 const tagRules=[["Investment","\\b(?:invest\\w*|equities|stock markets?|asset allocation|capital markets?|portfolio\\w*|valuation\\w*)\\b"],["Gold","\\b(?:gold)\\b"],["Silver","\\b(?:silver)\\b"],["Platinum","\\b(?:platinum)\\b"],["Palladium","\\b(?:palladium)\\b"],["Copper","\\b(?:copper)\\b"],["Lithium","\\b(?:lithium)\\b"],["Uranium","\\b(?:uranium)\\b"],["Cobalt","\\b(?:cobalt)\\b"],["Nickel","\\b(?:nickel)\\b"],["Graphite","\\b(?:graphite)\\b"],["Gallium","\\b(?:gallium)\\b"],["Germanium","\\b(?:germanium)\\b"],["Antimony","\\b(?:antimony)\\b"],["Tungsten","\\b(?:tungsten)\\b"],["Rare earths","\\b(?:rare earth(?:s| elements?)?)\\b"],["Critical minerals","\\b(?:critical minerals?|strategic minerals?|rare metals?)\\b"],["Supply chains","\\b(?:supply chains?)\\b"],["Energy security","\\b(?:energy security|nuclear fuel|energy supply)\\b"],["Conflict & security","\\b(?:conflicts?|wars?|security|defen[cs]e|ceasefire|peace)\\b"],["Foresight","\\b(?:foresight|scenarios?|future|long.term|outlook)\\b"],["AI & technology","\\b(?:AI|artificial intelligence|semiconductor\\w*|robot\\w*|technology|technologies)\\b"],["Türkiye","\\b(?:Türkiye|Turkey|Turkish)\\b"],["Europe","\\b(?:Europe\\w*|EU|European Union)\\b"],["Middle East","\\b(?:Middle East|Gaza|Israel|Iran|Syria|Iraq|Lebanon)\\b"],["China","\\b(?:China|Chinese)\\b"],["Russia & Ukraine","\\b(?:Russia\\w*|Ukraine|Ukrainian)\\b"],["United States","\\b(?:United States|U\\.S\\.|USA|American)\\b"],["Africa","\\b(?:Africa\\w*|Sudan|Sahel|Congo)\\b"],["Indo-Pacific","\\b(?:Indo.Pacific|Asia.Pacific|Taiwan|South China Sea)\\b"],["Balkans","\\b(?:Balkan\\w*|Kosovo|Serbia|Bosnia)\\b"],["Central Asia","\\b(?:Central Asia|Kazakhstan|Uzbekistan)\\b"],["Latin America","\\b(?:Latin America|Brazil|Mexico|Argentina|Venezuela)\\b"],["LLMs & foundation models","\\b(?:LLMs?|large language models?|foundation models?|generative AI|frontier models?)\\b"],["AI agents","\\b(?:AI agents?|agentic AI|autonomous agents?|AI autonomy|time horizons?)\\b"],["Robotics","\\b(?:robot\\w*|cobots?)\\b"],["Humanoid robots","\\b(?:humanoid\\w*)\\b"],["Physical & embodied AI","\\b(?:physical AI|embodied AI|robotic foundation models?)\\b"],["Industrial automation","\\b(?:industrial robots?|industrial automation|automation|manufacturing robots?)\\b"],["AI safety & evaluation","\\b(?:AI safety|frontier risk|AI evaluation|model evaluation|AI benchmarks?|AI capability|AI capabilities)\\b"],["AI compute & chips","\\b(?:AI compute|AI chips?|semiconductors?|GPU\\w*|inference compute)\\b"]].map(([name,pattern])=>[name,new RegExp(pattern,"i")]);
 function reportTags(u){const blob=[u.title,u.category,u.summary].join(" ");return tagRules.filter(([name,rx])=>rx.test(blob)).map(([name])=>name)}
-function renderTagChips(items){const box=$("topicChips");box.replaceChildren();const values=["All",...tagRules.map(x=>x[0])];values.forEach(name=>{const count=name==="All"?items.length:items.filter(u=>reportTags(u).includes(name)).length;const btn=document.createElement("button");btn.type="button";btn.className="chip";btn.setAttribute("aria-pressed",String(updateFilters.tag===name));btn.textContent=(name==="All"?"All tags":name)+" ("+count+")";btn.onclick=()=>{updateFilters.tag=name;renderUpdates()};box.append(btn)})}
+function fillReportOptions(id,values,selected){
+  const el=$(id), signature=JSON.stringify(values);
+  if(el.dataset.options!==signature){
+    el.replaceChildren(...values.map(([value,label])=>new Option(label,value)));
+    el.dataset.options=signature;
+  }
+  el.value=selected;
+  if(!el.value)el.value="All";
+  return el.value;
+}
+function renderReportDropdowns(items){
+  const counts=new Map(),tagCounts=new Map();
+  for(const u of items){
+    counts.set(u.category,(counts.get(u.category)||0)+1);
+    for(const t of reportTags(u))tagCounts.set(t,(tagCounts.get(t)||0)+1);
+  }
+  const values=[...new Set([...categories,...items.map(x=>x.category).filter(Boolean)])];
+  updateFilters.category=fillReportOptions("updateChips",[["All","All topics ("+items.length+")"],...values.map(c=>[c,c+" ("+(counts.get(c)||0)+")"])],updateFilters.category);
+  updateFilters.tag=fillReportOptions("topicChips",[["All","All tags ("+items.length+")"],...tagRules.map(([t])=>[t,t+" ("+(tagCounts.get(t)||0)+")"])],updateFilters.tag);
+}
 function renderUpdates(){
   const nReady=updates.filter(u=>savedReading(u).ai).length;const nPdf=updates.filter(u=>savedReading(u).pdf||savedReading(u).ai).length;
   $("summaryOnly").setAttribute("aria-pressed",String(!!updateFilters.summaryOnly));$("summaryOnly").textContent="AI summaries only ("+nReady+")";$("readingCoverage").textContent=nPdf+" reports with PDF access · "+nReady+" AI drafts available";
@@ -349,8 +376,7 @@ function renderUpdates(){
   $("overviewUpdates").innerHTML=sorted.slice(0,4).map(updateItem).join("")||'<div class="empty">No updates yet.</div>';
   updateFilters.org=fillInstitutions("updateOrg",sorted.map(u=>u.source),updateFilters.org);
   if(updateFilters.category!=="All"&&!categories.includes(updateFilters.category)&&!sorted.some(u=>u.category===updateFilters.category))updateFilters.category="All";
-  makeChips("updateChips",sorted,updateFilters.category,c=>{updateFilters.category=c;renderUpdates()});
-  renderTagChips(sorted);
+  renderReportDropdowns(sorted);
   const q=updateFilters.search.toLowerCase().trim();
   const cutoff=new Date();cutoff.setUTCDate(cutoff.getUTCDate()-(Number(updateFilters.period)||0)+1);
   const cutoffDate=cutoff.toISOString().slice(0,10);
@@ -359,8 +385,10 @@ function renderUpdates(){
   const results=dateRangeValid?visible.filter(u=>(!updateFilters.summaryOnly||savedReading(u).ai)&&(!updateFilters.from||u.date>=updateFilters.from)&&(!updateFilters.to||u.date<=updateFilters.to)&&(updateFilters.tag==="All"||reportTags(u).includes(updateFilters.tag))):[];
   $("updateResultCount").textContent=dateRangeValid?results.length+" of "+sorted.length+" reports & updates":"Choose a start date on or before the end date.";
   document.querySelectorAll("#strategicMenu [data-category]").forEach(b=>{const active=$("updates").classList.contains("active")&&b.dataset.category===updateFilters.category;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active))});
-  document.querySelectorAll("#reportViews [data-group]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.group===updateFilters.group)));
-  document.querySelectorAll("#reportSortButtons [data-sort]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.sort===updateFilters.sort)));
+  $("reportViews").value=updateFilters.group;
+  $("reportSortButtons").value=updateFilters.sort;
+  $("customDates").dataset.active=String(!!(updateFilters.from||updateFilters.to));
+  $("customDatesLabel").textContent=updateFilters.from||updateFilters.to?"Custom dates • active":"Custom dates";
   $("fullUpdates").innerHTML=results.length?reportGroups(results,updateFilters.group,updateFilters.sort).map(([key,items])=>(key?'<h3 class="grouphead">'+esc(updateFilters.group==="date"&&key!=="Undated"?fmtDate(key):key)+' · '+items.length+'</h3>':'')+items.map(updateItem).join("")).join(""):'<div class="empty">No reports match these filters.</div>';
   let n=sorted.filter(isNew).length;["navNewCount","updatesCount"].forEach(id=>{$(id).textContent=n;$(id).style.display=n?"inline-grid":"none"});
 }
@@ -382,12 +410,14 @@ $("updateSearch").oninput=e=>{updateFilters.search=e.target.value;renderUpdates(
 $("updateOrg").onchange=e=>{updateFilters.org=e.target.value;renderUpdates()};
 $("updateKind").onchange=e=>{updateFilters.kind=e.target.value;renderUpdates()};
 $("updatePeriod").onchange=e=>{updateFilters.period=e.target.value;renderUpdates()};
-document.querySelectorAll("#reportSortButtons [data-sort]").forEach(b=>b.onclick=()=>{updateFilters.sort=b.dataset.sort;updateFilters.group=({newest:"date",oldest:"date",title:"none",theme:"theme",institution:"institution"})[b.dataset.sort];renderUpdates()});
+$("reportSortButtons").onchange=e=>{updateFilters.sort=e.target.value;updateFilters.group=({newest:"date",oldest:"date",title:"none",theme:"theme",institution:"institution"})[e.target.value];renderUpdates()};
+$("updateChips").onchange=e=>{updateFilters.category=e.target.value;renderUpdates()};
+$("topicChips").onchange=e=>{updateFilters.tag=e.target.value;renderUpdates()};
 $("updateFrom").onchange=e=>{updateFilters.from=e.target.value;renderUpdates()};
 $("updateTo").onchange=e=>{updateFilters.to=e.target.value;renderUpdates()};
-document.querySelectorAll("#reportViews [data-group]").forEach(b=>b.onclick=()=>{updateFilters.group=b.dataset.group;renderUpdates()});
+$("reportViews").onchange=e=>{updateFilters.group=e.target.value;renderUpdates()};
 $("summaryOnly").onclick=()=>{updateFilters.summaryOnly=!updateFilters.summaryOnly;renderUpdates()};
-$("resetUpdates").onclick=()=>{updateFilters=defaultUpdateFilters();$("updateSearch").value="";$("updateKind").value="All";$("updatePeriod").value="All";$("updateFrom").value="";$("updateTo").value="";renderUpdates()};
+$("resetUpdates").onclick=()=>{updateFilters=defaultUpdateFilters();$("updateSearch").value="";$("updateKind").value="All";$("updatePeriod").value="All";$("updateFrom").value="";$("updateTo").value="";$("customDates").open=false;renderUpdates()};
 $("markSeen").onclick=markSeen;$("markSeen2").onclick=markSeen;
 function openNote(id){currentNoteId=id;let s=sources.find(x=>x.id===id);$("modalTitle").textContent="Notes · "+(s?.name||"Source");$("noteText").value=notes[id]||"";$("modalBack").classList.add("open")}
 $("cancelNote").onclick=()=>$("modalBack").classList.remove("open");$("saveNote").onclick=()=>{notes[currentNoteId]=$("noteText").value.trim();save();$("modalBack").classList.remove("open");renderAll()};$("modalBack").onclick=e=>{if(e.target===$("modalBack"))$("modalBack").classList.remove("open")};
