@@ -1,11 +1,11 @@
 {
-  "last_checked": "2026-11-29T11:56:49.243996Z",
+  "last_checked": "2026-11-29T22:09:31.166969Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 3,
-  "new_flagship_editions_this_run": 1,
+  "new_items_this_run": 0,
+  "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
     {
