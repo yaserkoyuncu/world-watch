@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-11-29T14:12:45.613556+00:00",
+  "last_checked": "2026-11-30T16:52:54.391034+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -141,6 +141,36 @@
       ],
       "summary": "Overview: The report highlights that while maritime trade has shown resilience, it is not immune to disruptions and policy uncertainties. Despite a moderate increase in ton-miles, overall trade volumes have slowed, influenced by factors like tariff changes and economic measures emphasizing resilience and security. The shift towards more geographically distributed containerized trade and increased reliance on alternative energy sources poses new challenges. Geopolitical events, such as the disruption in the Strait of Hormuz, underscore the importance of robust contingency plans and diversified supply routes.\n\n- Maritime trade resilience hinges on flexible logistics and adaptable sourcing, not just cargo movement. Routes and logistics must be adjustable without significant costs or delays.\n- The growth in containerized trade indicates a shift towards more localized production and consumption patterns, which could lead to increased vulnerability if key suppliers face disruptions.",
       "checked": "2026-11-29T14:12:45.613556+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "strategic_seed_13": {
+      "status": "ready",
+      "report_url": "https://platinuminvestment.com/index.php/supply-and-demand/platinum-quarterly",
+      "pdf_url": "https://platinuminvestment.com/files/841343/WPIC_Platinum_Quarterly_Q3_2026.pdf",
+      "pages": [
+        3,
+        17,
+        31
+      ],
+      "summary": "In Q3 2026, platinum markets showed a deficit of 110 koz, marking a significant shift from the surplus of 367 koz in Q3 2025. Despite this, the overall outlook for 2026 remains positive, with a projected surplus of 468 koz. However, platinum demand is forecast to decrease by 21% in 2026, driven by ETF liquidations and reduced jewellery demand. The report suggests that the current price dip presents an attractive entry point for investors, who view the metal's fundamentals favorably.",
+      "checked": "2026-11-30T16:52:54.391034+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "strategic_seed_11": {
+      "status": "ready",
+      "report_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026",
+      "pdf_url": "https://www.gold.org/download/file/21338/Executive-summary.pdf",
+      "pages": [
+        1,
+        3,
+        4
+      ],
+      "summary": "Gold demand in Q3 2026 remained stable compared to the previous year, matching the record set in 2025. Central bank buying surged significantly in Q3, reaching a level not seen since 2025, and continued this upward trend year-to-date. In contrast, demand from jewellery decreased sharply, reflecting the high cost of gold. Despite this, gold used in technology saw a slight increase due to growing demand from AI-related manufacturing. The outlook suggests that ETFs, bars, and coins will maintain resilience but face competing influences. Central bank buying is expected to continue at a high level, while jewellery demand is likely to remain subdued.",
+      "checked": "2026-11-30T16:52:54.391034+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
