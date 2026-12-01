@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-11-30T16:52:54.391034+00:00",
+  "last_checked": "2026-12-01T23:50:17.651292+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -171,6 +171,35 @@
       ],
       "summary": "Gold demand in Q3 2026 remained stable compared to the previous year, matching the record set in 2025. Central bank buying surged significantly in Q3, reaching a level not seen since 2025, and continued this upward trend year-to-date. In contrast, demand from jewellery decreased sharply, reflecting the high cost of gold. Despite this, gold used in technology saw a slight increase due to growing demand from AI-related manufacturing. The outlook suggests that ETFs, bars, and coins will maintain resilience but face competing influences. Central bank buying is expected to continue at a high level, while jewellery demand is likely to remain subdued.",
       "checked": "2026-11-30T16:52:54.391034+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "cecd77f44a5c7d": {
+      "status": "ready",
+      "report_url": "https://hdr.undp.org/content/human-development-report-2026",
+      "pdf_url": "https://hdr.undp.org/system/files/documents/national-report-document/hdr26standaloneoverviewen.pdf",
+      "pages": [
+        6,
+        23,
+        34
+      ],
+      "summary": "The 2026 Human Development Report reveals a surprising global picture where countries at both ends of the human development spectrum exhibit similar levels of nature-human harmony, while those in the middle score the lowest. This report also highlights that richer nations have contributed significantly to environmental degradation through higher CO₂ emissions per capita, yet they maintain robust public spaces and habitat protections. The Nature Relationship Index (NRI) correlates poorly with other global indices, indicating that metrics alone do not fully capture the relationship between human development and environmental health. However, when combined with the Human Development Index (HDI), these metrics offer a comprehensive view, showing a wide range of NRI values across different levels of development. Notably, the study suggests that narratives about climate change can influence public engagement and motivation to act, underscoring the importance of storytelling in environmental advocacy.",
+      "checked": "2026-12-01T23:50:17.651292+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "7b87eac5496591": {
+      "status": "ready",
+      "report_url": "https://www.who.int/publications/i/item/9789240126664",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/913998d3-900e-4123-b204-22d4c727d6e1/content",
+      "pages": [
+        20,
+        21
+      ],
+      "summary": "The Global Standard for Competencies of Health Workers on Disability Inclusion identifies significant health inequities faced by persons with disabilities, who utilize all aspects of the healthcare system. It emphasizes the need for health workers to possess specific competencies aligned with the Convention on the Rights of Persons with Disabilities, ensuring equitable, accessible, and rights-based care. The Standard, applicable across all health workers regardless of their role, level of training, or setting, outlines nine competencies and twenty-four behaviors organized within six domains. Developed through a comprehensive process involving reviews, consultations, and stakeholder input, the Standard provides a framework for integrating disability inclusion into health worker education, training, and assessment. This ensures that health workers are equipped to deliver high-quality care to persons with disabilities, improving overall healthcare outcomes.",
+      "checked": "2026-12-01T23:50:17.651292+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
