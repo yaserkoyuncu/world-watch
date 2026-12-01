@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-30T13:40:57.617972Z",
+  "last_checked": "2026-12-01T05:47:01.456679Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
@@ -8,8 +8,8 @@
     "total": 45
   },
   "discovery": {
-    "ok": 36,
-    "failed": 39,
+    "ok": 35,
+    "failed": 40,
     "total": 75
   },
   "monitors": [
@@ -290,22 +290,16 @@
     {
       "monitor": "Mid-Year Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2026",
-      "url": "https://www.unhcr.org/mid-year-trends",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends",
-        "direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
-      ]
+      "ok": false,
+      "error": "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends | direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
     },
     {
       "monitor": "Human Development Report",
       "kind": "series",
       "ok": true,
-      "latest": "2025",
-      "url": "https://hdr.undp.org/content/human-development-report-2025",
-      "method": "direct-title",
+      "latest": "2026",
+      "url": "https://hdr.undp.org/content/human-development-report-2026",
+      "method": "reader-link",
       "warnings": []
     },
     {
@@ -403,12 +397,11 @@
     {
       "monitor": "Corruption Perceptions Index",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
-      "url": "https://www.transparency.org/en/cpi/2025",
-      "warnings": [
-        "direct https://www.transparency.org/en/cpi/2025: 403 Client Error: Forbidden for url: https://www.transparency.org/en/cpi/2025"
-      ]
+      "ok": true,
+      "latest": "2025",
+      "url": "https://www.transparency.org/en/press/corruption-perceptions-index-2025-decline-leadership-undermining-global-fight",
+      "method": "reader-link",
+      "warnings": []
     },
     {
       "monitor": "World Press Freedom Index",
@@ -457,14 +450,12 @@
     {
       "monitor": "BIS discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 1,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.bis.org/publ/index.htm: 404 Client Error: Not Found for url: https://www.bis.org/publ/index.htm"
-      ]
+      "warnings": []
     },
     {
       "monitor": "UNCTAD discovery",
@@ -502,9 +493,9 @@
     {
       "monitor": "World Economic Forum discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 3,
-      "new_candidates": 1,
+      "ok": false,
+      "candidates": 0,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": [
@@ -515,7 +506,7 @@
       "monitor": "Munich Security Conference discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 2,
+      "candidates": 1,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -526,7 +517,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 12,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -711,8 +702,8 @@
     {
       "monitor": "UNDP discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 1,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -724,7 +715,7 @@
       "monitor": "WHO discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 6,
+      "candidates": 7,
       "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
