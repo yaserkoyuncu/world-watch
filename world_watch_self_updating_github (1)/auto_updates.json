@@ -1,13 +1,28 @@
 {
-  "last_checked": "2026-12-01T05:47:01.456679Z",
+  "last_checked": "2026-12-02T06:55:13.485342Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 2,
-  "new_flagship_editions_this_run": 1,
+  "new_items_this_run": 1,
+  "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "cf92d9311ca730",
+      "date": "2026-12-02",
+      "date_kind": "detection",
+      "detected_date": "2026-12-02",
+      "category": "Investment & Financial Markets",
+      "source": "BlackRock Investment Institute",
+      "title": "Read our 2027 outlook (PDF)",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://www.blackrock.com/gls-download/literature/whitepaper/bii-global-outlook-2027.pdf",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "blackrock_market"
+    },
     {
       "id": "cecd77f44a5c7d",
       "date": "2026-12-01",
