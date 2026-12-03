@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-01T23:12:36.298812+00:00",
+  "last_checked": "2026-12-03T04:20:59.623568+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -636,6 +636,79 @@
       "excerpt": "Global trade policy and the WTO are experiencing the most serious and sustained disruptions since the multilateral trading system was created 80 …",
       "report_url": "https://www.wto.org/english/res_e/publications_e/world-trade-report-2026_e.htm",
       "checked": "2026-12-01T23:12:36.298812+00:00",
+      "pipeline_version": 4
+    },
+    "cf92d9311ca730": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://www.blackrock.com/gls-download/literature/whitepaper/bii-global-outlook-2027.pdf",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "f577ddcc20b468": {
+      "status": "ready",
+      "pdf_url": "https://www.wto.org/english/res_e/booksp_e/ar26_chap1_e.pdf",
+      "section": "Overview",
+      "page": 6,
+      "excerpt": "World trade remained resilient in 2025 despite geopolitical tensions. …",
+      "report_url": "https://www.wto.org/english/res_e/publications_e/wto-annual-report-2026_e.htm",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "295690964c2726": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.wto.org/english/res_e/publications_e/wto_publications_catalogue_e.pdf",
+      "report_url": "https://www.wto.org/english/res_e/publications_e/publications_e.htm",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "4ee4744b28b57b": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://freedomhouse.org/report/china-dissent-monitor",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "d3d80305d7c0ba": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://www.unesco.org/en/articles/global-report-teachers-advancing-teacher-professional-development-through-lifelong-learning",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "6fcb78c5f10b0e": {
+      "status": "unavailable",
+      "reason": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "report_url": "https://www.unesco.org/en/articles/global-report-early-childhood-care-and-education-financing-equity-and-quality",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "3af731c4785958": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.undp.org/publications/human-rights-performance-and-",
+      "report_url": "https://www.undp.org/publications/human-rights-performance-and-smes-competitiveness-incentivizing-responsibility",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "40e02face83a26": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications/sovereign-debt-rep",
+      "report_url": "https://www.transparency.org/en/publications/sovereign-debt-report-legislation-con%EF%AC%81dentiality-closes",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "5415df07a0f24c": {
+      "status": "unavailable",
+      "reason": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "report_url": "https://www.unesco.org/en/articles/state-higher-education-arab-states",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "7dd614b305447d": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-941-2026-en-world-intellectual-property-indicators-2026.pdf",
+      "report_url": "https://www.wipo.int/publications/en/details.jsp?id=4886&plang=EN",
+      "checked": "2026-12-03T04:20:59.623568+00:00",
       "pipeline_version": 4
     }
   }
