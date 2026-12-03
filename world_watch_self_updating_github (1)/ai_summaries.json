@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-01T23:50:17.651292+00:00",
+  "last_checked": "2026-12-03T04:58:54.065980+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -200,6 +200,36 @@
       ],
       "summary": "The Global Standard for Competencies of Health Workers on Disability Inclusion identifies significant health inequities faced by persons with disabilities, who utilize all aspects of the healthcare system. It emphasizes the need for health workers to possess specific competencies aligned with the Convention on the Rights of Persons with Disabilities, ensuring equitable, accessible, and rights-based care. The Standard, applicable across all health workers regardless of their role, level of training, or setting, outlines nine competencies and twenty-four behaviors organized within six domains. Developed through a comprehensive process involving reviews, consultations, and stakeholder input, the Standard provides a framework for integrating disability inclusion into health worker education, training, and assessment. This ensures that health workers are equipped to deliver high-quality care to persons with disabilities, improving overall healthcare outcomes.",
       "checked": "2026-12-01T23:50:17.651292+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "90e90b9821455b": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/research-reports/export-controls-quantum-computing-technology-comparing-eu-south-korean-and-us-controls",
+      "pdf_url": "https://www.euroquic.org/wp-content/uploads/2026/10/QuIC_Dual_Use_Position_Paper-1.pdf",
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "summary": "The EU's export controls on quantum technology, particularly since November 2025, aim to balance security and commercial interests, but they create challenges for European quantum companies. These controls, while necessary, introduce complexities and inconsistencies among member states, leading to lengthy lead times, duplicated classification work, and legal uncertainty. QuIC recommends simplifying and harmonizing these controls to ensure a level playing field and facilitate innovation. Specifically, they suggest implementing a fully digital, interoperable system for licensing, aligning with trusted partners like South Korea, and providing clearer guidance on intangible transfers and remote operations. These changes would help European quantum companies compete globally and support the growth of the industry under the upcoming EU Quantum Act.\n\n- Harmonized controls are crucial for the single market, but current fragmented implementation hinders the quantum industry's growth.",
+      "checked": "2026-12-03T04:58:54.065980+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "c71e5bf22b0e44": {
+      "status": "ready",
+      "report_url": "https://www.who.int/publications/i/item/9789240127012",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/121e13fc-da10-42bb-b368-4cc2d8479804/content",
+      "pages": [
+        9,
+        10,
+        11
+      ],
+      "summary": "This report highlights significant progress in equitable access to medicines and diagnostics for HIV, tuberculosis, viral hepatitis, and sexually transmitted infections since the early 2000s, yet emphasizes ongoing challenges and the need for strengthened partnerships. Key achievements include substantial price reductions for antiretroviral therapy, facilitating widespread access. However, the report identifies ongoing issues like reduced international aid affecting health programs and the urgent need for innovative leadership in resource-limited countries. It forecasts continued demand for health products and diagnostics through 2030, emphasizing the importance of strategic actions by partners to bridge remaining gaps. The report underscores the critical role of the AMDS network in supporting equitable access, advocating for clear guidance and commitment mapping to achieve shared health equity goals.",
+      "checked": "2026-12-03T04:58:54.065980+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
