@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-03T04:20:59.623568+00:00",
+  "last_checked": "2026-12-04T05:35:33.372893+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -34,7 +34,8 @@
       "status": "pdf_only",
       "pdf_url": "https://data.consilium.europa.eu/doc/document/ST-12388-2025-INIT/en/pdf",
       "report_url": "https://commission.europa.eu/strategy-and-policy/strategic-foresight/2025-strategic-foresight-report_en",
-      "checked": "2026-11-26T14:43:38.474363+00:00"
+      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "pipeline_version": 4
     },
     "strategic_seed_9": {
       "status": "ready",
@@ -135,7 +136,7 @@
       "status": "unavailable",
       "reason": "ValueError: file exceeds pilot size limit, ValueError: PDF title or edition could not be matched",
       "report_url": "https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report",
-      "checked": "2026-11-26T20:53:24.997778+00:00",
+      "checked": "2026-12-04T05:35:33.372893+00:00",
       "pipeline_version": 4
     },
     "4840927b368056": {
@@ -709,6 +710,71 @@
       "pdf_url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-941-2026-en-world-intellectual-property-indicators-2026.pdf",
       "report_url": "https://www.wipo.int/publications/en/details.jsp?id=4886&plang=EN",
       "checked": "2026-12-03T04:20:59.623568+00:00",
+      "pipeline_version": 4
+    },
+    "8c36b2c04e3db6": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html",
+      "report_url": "https://www.oecd.org/en/topics/economic-outlook.html",
+      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "pipeline_version": 4
+    },
+    "f378471be8148a": {
+      "status": "ready",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/e34bfe2d-d2d0-4d58-84c6-3a61d157a6af/content",
+      "section": "Key messages",
+      "page": 1,
+      "excerpt": "Addressing air pollution and improving energy access in the WHO European Region is crucial for protecting public health and combating the detrimental …",
+      "report_url": "https://www.who.int/publications/i/item/B09568",
+      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "pipeline_version": 4
+    },
+    "dadcdcde3590ab": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/cgfs-paper-35-credit-risk-transfer-statistics.pdf",
+      "section": "Executive summary",
+      "page": 5,
+      "excerpt": "The financial crisis that began in August 2007 ha s revealed important gaps in statistics on credit risk transfer (CRT) instruments. …",
+      "report_url": "https://www.bis.org/publications/cgfs-paper-35-credit-risk-transfer-statistics",
+      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "pipeline_version": 4
+    },
+    "565007b861df88": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/ioms-migration-research-guid",
+      "report_url": "https://publications.iom.int/books/ioms-migration-research-guide",
+      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "pipeline_version": 4
+    },
+    "2f4e78edaf2d4a": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/migration-policy-practice-vo",
+      "report_url": "https://publications.iom.int/books/migration-policy-practice-vol-xv-number-2-november-2026",
+      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "pipeline_version": 4
+    },
+    "079f52e365f52d": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/migration-policy-insights-20",
+      "report_url": "https://publications.iom.int/books/migration-policy-insights-2025-focus-evidence-impact-strengthening-trust-migration-governance",
+      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "pipeline_version": 4
+    },
+    "2061398d89ac10": {
+      "status": "ready",
+      "pdf_url": "https://openknowledge.fao.org/server/api/core/bitstreams/baa293fc-1f12-4cfd-9b0f-b6b23ce66181/content",
+      "section": "Highlights",
+      "page": 5,
+      "excerpt": "Global coarse grain production is forecast to decline slightly in 2026, while total utilization is anticipated to reach a record in 2026/27 …",
+      "report_url": "https://doi.org/10.4060/ce0625en",
+      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "pipeline_version": 4
+    },
+    "dbe10c7be6367b": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://kpmg.com/xx/en/our-insights/value-creation/global-ceo-outlook-survey.html",
+      "checked": "2026-12-04T05:35:33.372893+00:00",
       "pipeline_version": 4
     }
   }
