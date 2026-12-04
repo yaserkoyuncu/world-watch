@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-03T04:58:54.065980+00:00",
+  "last_checked": "2026-12-04T05:55:50.094943+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -230,6 +230,36 @@
       ],
       "summary": "This report highlights significant progress in equitable access to medicines and diagnostics for HIV, tuberculosis, viral hepatitis, and sexually transmitted infections since the early 2000s, yet emphasizes ongoing challenges and the need for strengthened partnerships. Key achievements include substantial price reductions for antiretroviral therapy, facilitating widespread access. However, the report identifies ongoing issues like reduced international aid affecting health programs and the urgent need for innovative leadership in resource-limited countries. It forecasts continued demand for health products and diagnostics through 2030, emphasizing the importance of strategic actions by partners to bridge remaining gaps. The report underscores the critical role of the AMDS network in supporting equitable access, advocating for clear guidance and commitment mapping to achieve shared health equity goals.",
       "checked": "2026-12-03T04:58:54.065980+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "dadcdcde3590ab": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/cgfs-paper-35-credit-risk-transfer-statistics",
+      "pdf_url": "https://www.bis.org/publications/cgfs-paper-35-credit-risk-transfer-statistics.pdf",
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "summary": "The report identifies critical gaps in credit risk transfer (CRT) statistics, particularly concerning structural changes in global CRT markets and the distribution of credit risk. To address these issues, the CGFS Working Group recommended enhancements to credit default swap (CDS) reporting, focusing on expanding coverage and improving data quality. Key recommendations include adding a new counterparty field for central counterparties (CCPs), introducing index CDS as a reference entity, and recording regional breakdowns of CDS contracts. Additionally, the report suggests integrating DTCC data to supplement BIS data for market monitoring. The CGFS aims to implement these changes by June 2011, with initial data expected in October 2011.",
+      "checked": "2026-12-04T05:55:50.094943+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "f378471be8148a": {
+      "status": "ready",
+      "report_url": "https://www.who.int/publications/i/item/B09568",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/e34bfe2d-d2d0-4d58-84c6-3a61d157a6af/content",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Overview: The WHO European Region faces significant health burdens due to air pollution, despite having some of the most active efforts to address it. Although many countries have established air quality standards and track pollution, disparities remain, with many cities exceeding safe levels. Efforts to improve energy access and transition to cleaner sources are crucial, alongside measures to enhance indoor air quality. Key findings indicate that air pollution contributes to various health risks, particularly cardiovascular diseases and stroke, with power plants, industry, and households being major contributors. The report highlights the need for continued policy updates and implementation, emphasizing the importance of reducing reliance on fossil fuels and promoting sustainable practices.\n\n- Significant health impact: Air pollution causes substantial morbidity and mortality, affecting millions annually and disproportionately impacting certain populations.",
+      "checked": "2026-12-04T05:55:50.094943+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
