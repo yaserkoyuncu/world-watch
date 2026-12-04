@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-03T11:35:54.016906Z",
+  "last_checked": "2026-12-04T08:44:01.798523Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 32,
-    "failed": 13,
+    "ok": 34,
+    "failed": 11,
     "total": 45
   },
   "discovery": {
-    "ok": 37,
-    "failed": 38,
+    "ok": 38,
+    "failed": 37,
     "total": 75
   },
   "monitors": [
@@ -84,15 +84,11 @@
     {
       "monitor": "Trade and Development Report",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
-      "url": "https://unctad.org/publication/trade-and-development-report-2025",
-      "warnings": [
-        "direct https://unctad.org/topic/macroeconomics/trade-development-report: 403 Client Error: Forbidden for url: https://unctad.org/topic/macroeconomics/trade-development-report",
-        "direct https://unctad.org/publication/trade-and-development-report-2025: 403 Client Error: Forbidden for url: https://unctad.org/publication/trade-and-development-report-2025",
-        "direct https://unctad.org/publications: 403 Client Error: Forbidden for url: https://unctad.org/publications",
-        "direct https://unctad.org/unctad-publications: 403 Client Error: Forbidden for url: https://unctad.org/unctad-publications"
-      ]
+      "ok": true,
+      "latest": "2026",
+      "url": "https://unctad.org/publication/trade-and-development-report-2026",
+      "method": "direct-link",
+      "warnings": []
     },
     {
       "monitor": "Global Trade Outlook and Statistics",
@@ -184,10 +180,8 @@
       "ok": true,
       "latest": "2026",
       "url": "https://kpmg.com/content/dam/kpmgsites/uk/pdf/2026/01/global-tech-report-2026.pdf",
-      "method": "direct-link",
-      "warnings": [
-        "reader https://kpmg.com/uk/en/insights/technology/kpmg-global-tech-report.html: 403 Client Error: Forbidden for url: https://r.jina.ai/https://kpmg.com/uk/en/insights/technology/kpmg-global-tech-repor"
-      ]
+      "method": "reader-link",
+      "warnings": []
     },
     {
       "monitor": "Global Innovation Index",
@@ -281,9 +275,10 @@
     {
       "monitor": "World Migration Report",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
+      "ok": true,
+      "latest": "2026",
       "url": "https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/",
+      "method": "reader-block",
       "warnings": [
         "direct https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/: 403 Client Error: Forbidden for url: https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/"
       ]
@@ -457,25 +452,24 @@
     {
       "monitor": "BIS discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 1,
-      "new_candidates": 1,
-      "suppressed": 0,
-      "queued": 0,
-      "warnings": []
-    },
-    {
-      "monitor": "UNCTAD discovery",
-      "kind": "discovery",
       "ok": false,
       "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": [
-        "direct https://unctad.org/publications: 403 Client Error: Forbidden for url: https://unctad.org/publications",
-        "direct https://unctad.org/unctad-publications: 403 Client Error: Forbidden for url: https://unctad.org/unctad-publications"
+        "direct https://www.bis.org/publ/index.htm: 404 Client Error: Not Found for url: https://www.bis.org/publ/index.htm"
       ]
+    },
+    {
+      "monitor": "UNCTAD discovery",
+      "kind": "discovery",
+      "ok": true,
+      "candidates": 20,
+      "new_candidates": 1,
+      "suppressed": 0,
+      "queued": 0,
+      "warnings": []
     },
     {
       "monitor": "WTO discovery",
@@ -500,9 +494,9 @@
     {
       "monitor": "World Economic Forum discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
-      "new_candidates": 0,
+      "ok": true,
+      "candidates": 2,
+      "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
       "warnings": [
@@ -686,7 +680,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 14,
-      "new_candidates": 3,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": [
@@ -722,8 +716,8 @@
       "monitor": "WHO discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 5,
-      "new_candidates": 1,
+      "candidates": 7,
+      "new_candidates": 2,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -793,7 +787,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 27,
-      "new_candidates": 0,
+      "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
