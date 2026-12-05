@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-04T17:58:30.180647Z",
+  "last_checked": "2026-12-05T02:54:24.403484Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
@@ -8,8 +8,8 @@
     "total": 45
   },
   "discovery": {
-    "ok": 38,
-    "failed": 37,
+    "ok": 35,
+    "failed": 40,
     "total": 75
   },
   "monitors": [
@@ -64,13 +64,8 @@
     {
       "monitor": "OECD Economic Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "December 2026",
-      "url": "https://www.oecd.org/en/topics/economic-outlook.html",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
-      ]
+      "ok": false,
+      "error": "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
     },
     {
       "monitor": "Annual Economic Report",
@@ -285,8 +280,14 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": false,
-      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
+      "ok": true,
+      "latest": "2025",
+      "url": "https://www.unhcr.org/media/global-trends-2025-report",
+      "method": "reader-link",
+      "warnings": [
+        "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends",
+        "direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
+      ]
     },
     {
       "monitor": "Mid-Year Trends",
@@ -453,19 +454,21 @@
     {
       "monitor": "BIS discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 1,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.bis.org/publ/index.htm: 404 Client Error: Not Found for url: https://www.bis.org/publ/index.htm"
+      ]
     },
     {
       "monitor": "UNCTAD discovery",
       "kind": "discovery",
       "ok": true,
       "candidates": 20,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -474,7 +477,7 @@
       "monitor": "WTO discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 4,
+      "candidates": 1,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -517,7 +520,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 13,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -716,7 +719,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 8,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -734,12 +737,14 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 3,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     {
       "monitor": "V-Dem Institute discovery",
@@ -784,12 +789,14 @@
     {
       "monitor": "Transparency International discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 27,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.transparency.org/en/publications: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications"
+      ]
     },
     {
       "monitor": "Reporters Without Borders discovery",
