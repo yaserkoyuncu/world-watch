@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-04T05:55:50.094943+00:00",
+  "last_checked": "2026-12-05T14:19:30.264380+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -260,6 +260,35 @@
       ],
       "summary": "Overview: The WHO European Region faces significant health burdens due to air pollution, despite having some of the most active efforts to address it. Although many countries have established air quality standards and track pollution, disparities remain, with many cities exceeding safe levels. Efforts to improve energy access and transition to cleaner sources are crucial, alongside measures to enhance indoor air quality. Key findings indicate that air pollution contributes to various health risks, particularly cardiovascular diseases and stroke, with power plants, industry, and households being major contributors. The report highlights the need for continued policy updates and implementation, emphasizing the importance of reducing reliance on fossil fuels and promoting sustainable practices.\n\n- Significant health impact: Air pollution causes substantial morbidity and mortality, affecting millions annually and disproportionately impacting certain populations.",
       "checked": "2026-12-04T05:55:50.094943+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "fbf9246788712f": {
+      "status": "ready",
+      "report_url": "https://unctad.org/publication/comesa-investment-report-2026",
+      "pdf_url": "https://unctad.org/system/files/official-document/diae2026d5_en.pdf",
+      "pages": [
+        9,
+        10,
+        11
+      ],
+      "summary": "The Common Market for Eastern and Southern Africa (COMESA) saw foreign direct investment (FDI) decline by 46% to $36 billion in 2025, adjusted for an outlier in 2024. Despite this, 15 out of 21 member states experienced higher inflows. Announced greenfield investments shifted towards manufacturing, which captured nearly two-thirds of the value, while digital activities represented about one-fifth of projects. Investment in the Sustainable Development Goals decreased significantly, with a 71% drop in greenfield investment and a 18% reduction in project finance. Intra-COMESA investment remained modest, with a slight increase to $1.6 billion across 20 projects. Investment policies continued to favor investors, with 14 of 17 national measures being favorable.",
+      "checked": "2026-12-05T14:19:30.264380+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "06138b943ed501": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/other-publications/reducing-risk-nuclear-escalation-age-military-artificial-intelligence",
+      "pdf_url": "https://www.sipri.org/sites/default/files/2019-05/sipri1905-ai-strategic-stability-nuclear-risk.pdf",
+      "pages": [
+        13,
+        14
+      ],
+      "summary": "This report discusses the impact of military artificial intelligence (AI) on nuclear strategy, emphasizing concerns over strategic stability and nuclear risk. Experts highlight that while AI offers significant potential for improving various aspects of warfare, including the nuclear domain, it also poses substantial risks due to its unpredictability and vulnerability to adversarial manipulation. Key findings include:\n\n- AI's potential to improve nuclear operations is overshadowed by the risk of underestimating its limitations, leading to potentially catastrophic outcomes if adopted hastily.\n- There is a danger of misperception regarding an adversary's capabilities and intentions, especially concerning AI's role in nuclear deterrence and strategy.\n- An international dialogue is necessary to address both the opportunities and risks associated with AI in the nuclear context, involving NATO, Russia, and other nuclear powers.",
+      "checked": "2026-12-05T14:19:30.264380+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
