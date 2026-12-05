@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-04T05:35:33.372893+00:00",
+  "last_checked": "2026-12-05T13:46:22.219654+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -68,13 +68,15 @@
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-11/1126_mapping_the_military_ai_industry.pdf",
       "report_url": "https://www.sipri.org/publications/2026/other-publications/mapping-military-artificial-intelligence-industry-actors-influence-and-policymaking",
-      "checked": "2026-11-26T14:43:38.474363+00:00"
+      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
     },
     "509db34eecfae2": {
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-11/1020360_hdp_research_policy_paper_0.pdf",
       "report_url": "https://www.sipri.org/publications/2026/research-reports/hdp-nexus-programming-sahel-partnering-social-cohesion-changing-geopolitical-and-aid-landscape",
-      "checked": "2026-11-26T14:43:38.474363+00:00"
+      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
     },
     "2571cba5d0ae9e": {
       "status": "unavailable",
@@ -775,6 +777,71 @@
       "reason": "No matching public PDF",
       "report_url": "https://kpmg.com/xx/en/our-insights/value-creation/global-ceo-outlook-survey.html",
       "checked": "2026-12-04T05:35:33.372893+00:00",
+      "pipeline_version": 4
+    },
+    "06138b943ed501": {
+      "status": "ready",
+      "pdf_url": "https://www.sipri.org/sites/default/files/2019-05/sipri1905-ai-strategic-stability-nuclear-risk.pdf",
+      "section": "Executive Summary",
+      "page": 13,
+      "excerpt": "Artificial intelligence (AI) is undergoing a major renaissance. …",
+      "report_url": "https://www.sipri.org/publications/2026/other-publications/reducing-risk-nuclear-escalation-age-military-artificial-intelligence",
+      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
+    },
+    "fbf9246788712f": {
+      "status": "ready",
+      "pdf_url": "https://unctad.org/system/files/official-document/diae2026d5_en.pdf",
+      "section": "Executive summary",
+      "page": 9,
+      "excerpt": "Investment in the Common Market for Eastern and Southern Africa (COMESA) showed underlying strength in 2025. …",
+      "report_url": "https://unctad.org/publication/comesa-investment-report-2026",
+      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
+    },
+    "e2a77a2cdbae49": {
+      "status": "pdf_only",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/5e5fb024-d0c2-4dd8-8832-6a6ea343828c/content",
+      "report_url": "https://www.who.int/publications/i/item/9789292800734",
+      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
+    },
+    "dd4372d801d8c1": {
+      "status": "ready",
+      "pdf_url": "https://unctad.org/system/files/official-document/ditcinf2026d11_en.pdf",
+      "section": "HIGHLIGHTS",
+      "page": 1,
+      "excerpt": "1 Global trade is set for another record year. …",
+      "report_url": "https://unctad.org/publication/global-trade-update-december-2026",
+      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
+    },
+    "3ec0fe47a25c0b": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://www.who.int/data/inequality-monitor",
+      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
+    },
+    "7369bd26f8f53a": {
+      "status": "pdf_only",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/d895078b-b45b-4b2c-b216-b82c07b2d4f7/content",
+      "report_url": "https://www.who.int/data/data-collection-tools/harmonized-health-facility-assessment/introduction",
+      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
+    },
+    "7c2f08b0fcd942": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/the-future-of-jobs-report-",
+      "report_url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027",
+      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
+    },
+    "1eb0c61bdf0f7c": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications/access-to-remedy-f",
+      "report_url": "https://www.transparency.org/en/publications/access-to-remedy-for-people-harmed-by-corruption",
+      "checked": "2026-12-05T13:46:22.219654+00:00",
       "pipeline_version": 4
     }
   }
