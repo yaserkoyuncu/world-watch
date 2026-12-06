@@ -1,13 +1,28 @@
 {
-  "last_checked": "2026-12-06T11:54:40.564202Z",
+  "last_checked": "2026-12-06T22:22:16.157223Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 0,
+  "new_items_this_run": 1,
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "1c42bd87bbb34d",
+      "date": "2026-12-06",
+      "date_kind": "detection",
+      "detected_date": "2026-12-06",
+      "category": "Geopolitics & Security",
+      "source": "SIPRI",
+      "title": "The SIPRI Top 100 Arms-producing and Military Services Companies, 2025",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "sipri"
+    },
     {
       "id": "fbf9246788712f",
       "date": "2026-12-04",
