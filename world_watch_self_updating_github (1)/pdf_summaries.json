@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-05T13:46:22.219654+00:00",
+  "last_checked": "2026-12-06T13:57:27.670711+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -82,14 +82,17 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.sipri.org/publications/2026/partner-publications/climate-peace-and-security-fact-sheet-somalia-2026",
-      "checked": "2026-11-26T20:53:24.997778+00:00",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
       "pipeline_version": 4
     },
     "22bec4b602c907": {
-      "status": "unavailable",
-      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://unctad.org/publication/trade-and-development-report-202",
+      "status": "ready",
+      "pdf_url": "https://unctad.org/system/files/official-document/tdr2026_en.pdf",
+      "section": "KEY FINDINGS",
+      "page": 15,
+      "excerpt": "Global growth is predicted to slow to 2.6 per cent in 2026 and 2.7 per cent in 2027, down from 2.9 per …",
       "report_url": "https://unctad.org/publication/trade-and-development-report-2026",
-      "checked": "2026-11-27T14:21:59.877260+00:00",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
       "pipeline_version": 4
     },
     "6c439656c181ec": {
@@ -842,6 +845,68 @@
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications/access-to-remedy-f",
       "report_url": "https://www.transparency.org/en/publications/access-to-remedy-for-people-harmed-by-corruption",
       "checked": "2026-12-05T13:46:22.219654+00:00",
+      "pipeline_version": 4
+    },
+    "f162006f3f3b17": {
+      "status": "ready",
+      "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Data-Availability-for-Artificial-Intelligence-and-Engineering-Biology.pdf",
+      "section": "Executive Summary",
+      "page": 2,
+      "excerpt": "Biological data (biodata) is a key enabler for applying artificial intelligence to enhance biotechnology innovation. …",
+      "report_url": "https://cset.georgetown.edu/publication/data-availability-for-artificial-intelligence-and-engineering-biology/",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
+      "pipeline_version": 4
+    },
+    "23bfed80a9b35d": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/iom-cash-based-interventions",
+      "report_url": "https://publications.iom.int/books/iom-cash-based-interventions-annual-report-and-case-studies-2025",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
+      "pipeline_version": 4
+    },
+    "f83477e32d4f7f": {
+      "status": "pdf_only",
+      "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/t0707_ai_employment_EN.pdf",
+      "report_url": "https://cset.georgetown.edu/publication/china-ai-employment-opinions/",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
+      "pipeline_version": 4
+    },
+    "9ca7ad33827019": {
+      "status": "ready",
+      "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/CSET-The-Cyber-Shortage-Paradox.pdf",
+      "section": "Executive Summary",
+      "page": 2,
+      "excerpt": "Cybersecurity has become a central pillar of U.S. …",
+      "report_url": "https://cset.georgetown.edu/publication/the-cyber-shortage-paradox/",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
+      "pipeline_version": 4
+    },
+    "2ef7cec52014cf": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/the-global-cooperation-bar",
+      "report_url": "https://www.weforum.org/publications/the-global-cooperation-barometer-2026",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
+      "pipeline_version": 4
+    },
+    "085ed7afce7bf6": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/top-10-emerging-technologi",
+      "report_url": "https://www.weforum.org/publications/top-10-emerging-technologies-of-2026",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
+      "pipeline_version": 4
+    },
+    "369a5f677aafc8": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/the-future-of-jobs-report-",
+      "report_url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
+      "pipeline_version": 4
+    },
+    "703bf6be8563fb": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/global-gender-gap-report-2",
+      "report_url": "https://www.weforum.org/publications/global-gender-gap-report-2026",
+      "checked": "2026-12-06T13:57:27.670711+00:00",
       "pipeline_version": 4
     }
   }
