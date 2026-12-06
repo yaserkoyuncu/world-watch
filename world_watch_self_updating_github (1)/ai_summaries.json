@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-05T14:19:30.264380+00:00",
+  "last_checked": "2026-12-06T14:23:32.995897+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -125,7 +125,7 @@
     },
     "frontier_seed_anthropic_economic_2026": {
       "status": "unavailable",
-      "checked": "2026-11-29T14:12:45.613556+00:00",
+      "checked": "2026-12-06T14:23:32.995897+00:00",
       "reason": "Reached maximum number of tokens per stream.",
       "report_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
       "pipeline_version": 4
@@ -291,6 +291,13 @@
       "checked": "2026-12-05T14:19:30.264380+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "e2a77a2cdbae49": {
+      "status": "unavailable",
+      "checked": "2026-12-06T14:23:32.995897+00:00",
+      "reason": "draft rejected: unsupported numeric claim",
+      "report_url": "https://www.who.int/publications/i/item/9789292800734",
       "pipeline_version": 4
     }
   }
