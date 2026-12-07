@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-06T14:23:32.995897+00:00",
+  "last_checked": "2026-12-07T16:57:41.295859+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -298,6 +298,36 @@
       "checked": "2026-12-06T14:23:32.995897+00:00",
       "reason": "draft rejected: unsupported numeric claim",
       "report_url": "https://www.who.int/publications/i/item/9789292800734",
+      "pipeline_version": 4
+    },
+    "3d13c2c2cecb16": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/qr-202612/households-views-digital-innovation",
+      "pdf_url": "https://www.bis.org/publications/households-views-digital-innovation.pdf",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "summary": "Households surveyed expect AI to surpass human intelligence within a decade, boosting economic growth but with modest inflationary impacts and employment effects. Views on AI's impact vary widely, with most respondents expecting AI to facilitate rather than threaten job security, though opinions differ by demographic and sector. Stablecoins are more common in emerging market economies, seen as risky but potentially useful for accessing the crypto environment or investing in foreign currencies. The survey highlights mixed views on AI's macroeconomic effects, with optimism about growth and inflation, but uncertainty about employment outcomes.\n\n- Households generally view AI positively, expecting it to boost economic growth and productivity, despite concerns about employment and inflation.\n- Perceptions of AI's impact on employment are mixed, with most respondents seeing it as facilitative rather than threatening, though opinions vary by demographic and sector.",
+      "checked": "2026-12-07T16:57:41.295859+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "775609e258a956": {
+      "status": "ready",
+      "report_url": "https://www.who.int/publications/i/item/9789240126893",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/947e1824-b204-427c-b758-cb7a9d38932d/content",
+      "pages": [
+        3,
+        22,
+        64
+      ],
+      "summary": "The operational readiness toolkit outlines key readiness requirements for filovirus disease outbreaks, emphasizing the need for comprehensive social data analysis and continuous monitoring through evaluation frameworks. It also highlights essential human resources, including experts in community engagement, media management, and public relations, alongside necessary equipment and materials for effective communication. Additionally, the document provides guidance on financing strategies, allocation of funds, and guidelines for managing risks associated with mass gatherings during outbreaks.\n\n- **Social Data Analysis**: Requires a balanced approach using both quantitative and qualitative methods to assess community knowledge gaps, perceptions, and behaviors, ensuring informed decision-making.\n- **Evaluation Frameworks**: Establishes mechanisms to measure the effectiveness of readiness activities and adjust strategies based on findings, fostering continuous improvement.\n- **Risk Management**: Offers tools and protocols for managing risks related to mass gatherings, supporting preparedness and response efforts during outbreaks.",
+      "checked": "2026-12-07T16:57:41.295859+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
     }
   }
