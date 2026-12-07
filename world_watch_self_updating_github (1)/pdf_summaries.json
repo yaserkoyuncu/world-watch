@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-06T13:57:27.670711+00:00",
+  "last_checked": "2026-12-07T16:19:19.629690+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -145,10 +145,10 @@
       "pipeline_version": 4
     },
     "4840927b368056": {
-      "status": "unavailable",
-      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://unctad.org/publication/foreign-investment-screening-leg",
+      "status": "pdf_only",
+      "pdf_url": "https://unctad.org/system/files/official-document/diaepcbinf2026d4_en.pdf",
       "report_url": "https://unctad.org/publication/foreign-investment-screening-legal-design-administrative-models-and-emerging-practice",
-      "checked": "2026-11-27T14:21:59.877260+00:00",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
       "pipeline_version": 4
     },
     "3d08c5d2370d18": {
@@ -244,7 +244,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/, HTTPError: 403 Client Error: Forbidden for url:",
       "report_url": "https://www.iea.org/reports/world-energy-outlook-2026",
-      "checked": "2026-11-26T20:53:24.997778+00:00",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
       "pipeline_version": 4
     },
     "3424e0c6fd93a9": {
@@ -907,6 +907,71 @@
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/global-gender-gap-report-2",
       "report_url": "https://www.weforum.org/publications/global-gender-gap-report-2026",
       "checked": "2026-12-06T13:57:27.670711+00:00",
+      "pipeline_version": 4
+    },
+    "1c42bd87bbb34d": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.sipri.org/sites/default/files/2026-12/fs_2612_top_100_2025.pdf",
+      "report_url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "pipeline_version": 4
+    },
+    "775609e258a956": {
+      "status": "pdf_only",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/947e1824-b204-427c-b758-cb7a9d38932d/content",
+      "report_url": "https://www.who.int/publications/i/item/9789240126893",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "pipeline_version": 4
+    },
+    "3d13c2c2cecb16": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/households-views-digital-innovation.pdf",
+      "section": "Key takeaways",
+      "page": 2,
+      "excerpt": "• Households expect artificial intelligence (AI) to surpass human intelligence within a decade and to boost growth, while having limited inflationary impacts …",
+      "report_url": "https://www.bis.org/publications/qr-202612/households-views-digital-innovation",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "pipeline_version": 4
+    },
+    "8563609087d427": {
+      "status": "unavailable",
+      "reason": "TimeoutError: time limit",
+      "report_url": "https://www.bis.org/publications/inthanon-lionrock-mbridge-building-multi-cbdc-platform-international-payments",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "pipeline_version": 4
+    },
+    "2a717cd4e34f02": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-final-report.pdf",
+      "section": "Executive summary",
+      "page": 6,
+      "excerpt": "This report by the Bank for International Settlements’ Committee on Payments and Market Infrastructures (CPMI) presents the CPMI ’s harmonised ISO 20022 …",
+      "report_url": "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-final-report",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "pipeline_version": 4
+    },
+    "b17cd0450a44ad": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/project-jura-cross-border-settlement-using-wholesale-cbdc.pdf",
+      "section": "EXECUTIVE SUMMARY",
+      "page": 5,
+      "excerpt": "The global financial system needs better and more diverse payment and settlement arrangements to meet current and future demands. …",
+      "report_url": "https://www.bis.org/publications/project-jura-cross-border-settlement-using-wholesale-cbdc",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "pipeline_version": 4
+    },
+    "7458a3c26cd6a0": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.bis.org/publications/project-icebreaker-breaking-new-paths-cross-border-retail-cbdc-payments.pdf",
+      "report_url": "https://www.bis.org/publications/project-icebreaker-breaking-new-paths-cross-border-retail-cbdc-payments",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "pipeline_version": 4
+    },
+    "eabef4b6bee8c2": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments-initial-report.pdf",
+      "report_url": "https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments-initial-report",
+      "checked": "2026-12-07T16:19:19.629690+00:00",
       "pipeline_version": 4
     }
   }
