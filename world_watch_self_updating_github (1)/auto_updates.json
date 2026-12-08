@@ -1,13 +1,28 @@
 {
-  "last_checked": "2026-12-08T04:23:41.662069Z",
+  "last_checked": "2026-12-08T21:22:24.262168Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 0,
+  "new_items_this_run": 1,
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "263cbfc73c681a",
+      "date": "2026-12-08",
+      "date_kind": "detection",
+      "detected_date": "2026-12-08",
+      "category": "Economy & Political Economy",
+      "source": "UNCTAD",
+      "title": "Making trade in assistive products visible [ADVANCE COPY] 08 Dec 2026",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://unctad.org/publication/making-trade-assistive-products-visible",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "unctad"
+    },
     {
       "id": "3d13c2c2cecb16",
       "date": "2026-12-07",
