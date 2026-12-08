@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-07T16:19:19.629690+00:00",
+  "last_checked": "2026-12-08T15:57:15.819106+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -155,13 +155,14 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/374842d2-a555-4d52-9c9e-149a034e4e80/content",
       "report_url": "https://www.who.int/publications/i/item/9789290316343",
-      "checked": "2026-11-26T14:51:19.356369+00:00"
+      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "pipeline_version": 4
     },
     "c934833a2f4313": {
-      "status": "unavailable",
-      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://unctad.org/publication/unctad-oecd-report-g20-investmen",
+      "status": "pdf_only",
+      "pdf_url": "https://unctad.org/system/files/official-document/unctad_oecd2026d33_summary_en.pdf",
       "report_url": "https://unctad.org/publication/unctad-oecd-report-g20-investment-measures-33rd-report",
-      "checked": "2026-11-28T13:37:12.164732+00:00",
+      "checked": "2026-12-08T15:57:15.819106+00:00",
       "pipeline_version": 4
     },
     "8c798bdc8b9768": {
@@ -972,6 +973,68 @@
       "pdf_url": "https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments-initial-report.pdf",
       "report_url": "https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments-initial-report",
       "checked": "2026-12-07T16:19:19.629690+00:00",
+      "pipeline_version": 4
+    },
+    "311f629a603bdf": {
+      "status": "unavailable",
+      "reason": "ValueError: PDF title or edition could not be matched",
+      "report_url": "https://www.bis.org/publications/project-meridian-innovating-transactions-synchronisation",
+      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "pipeline_version": 4
+    },
+    "fe51c1ddd75852": {
+      "status": "pdf_only",
+      "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/t0682_ai_aggregators_EN.pdf",
+      "report_url": "https://cset.georgetown.edu/publication/china-mss-ai-aggregator-warning/",
+      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "pipeline_version": 4
+    },
+    "74492e562c16bd": {
+      "status": "pdf_only",
+      "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/t0674_15th_five_year_plan_EN.pdf",
+      "report_url": "https://cset.georgetown.edu/publication/china-15th-five-year-plan/",
+      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "pipeline_version": 4
+    },
+    "ae1b29fd44ea4f": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/the-future-of-information-",
+      "report_url": "https://www.weforum.org/publications/the-future-of-information-integrity-charting-a-global-path-in-a-fragmented-world",
+      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "pipeline_version": 4
+    },
+    "302b71ff5908d7": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/energy-transition-skills-n",
+      "report_url": "https://www.weforum.org/publications/energy-transition-skills-new-economy-report",
+      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "pipeline_version": 4
+    },
+    "e001931a1673f8": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/project-gaia-enabling-climate-risk-analysis-using-generative-ai.pdf",
+      "section": "Executive summary",
+      "page": 3,
+      "excerpt": "Project Gaia – a collaboration between the BIS Innovation Hub Eurosystem Centre, the Bank of Spain,1 the Deutsche Bundesbank and the European …",
+      "report_url": "https://www.bis.org/publications/project-gaia-enabling-climate-risk-analysis-using-generative-ai",
+      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "pipeline_version": 4
+    },
+    "2559eb81573646": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/towards-integrated-climate-m",
+      "report_url": "https://publications.iom.int/books/towards-integrated-climate-migration-and-health-action-mena-region",
+      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "pipeline_version": 4
+    },
+    "a6acfee2cdb6e8": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/roles-central-banks-and-central-bank-money-evolving-payment-system_2.pdf",
+      "section": "Executive summary",
+      "page": 7,
+      "excerpt": "A safe and efficient payment system is essential for every economy. …",
+      "report_url": "https://www.bis.org/publications/roles-central-banks-and-central-bank-money-evolving-payment-system",
+      "checked": "2026-12-08T15:57:15.819106+00:00",
       "pipeline_version": 4
     }
   }
