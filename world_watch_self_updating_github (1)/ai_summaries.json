@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-07T16:57:41.295859+00:00",
+  "last_checked": "2026-12-08T16:39:53.400532+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -328,6 +328,36 @@
       "checked": "2026-12-07T16:57:41.295859+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "1c42bd87bbb34d": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025",
+      "pdf_url": "https://www.sipri.org/sites/default/files/2026-12/fs_2612_top_100_2025.pdf",
+      "pages": [
+        3,
+        8,
+        12
+      ],
+      "summary": "The SIPRI Top 100 arms companies saw significant growth in 2025, with Boeing and General Dynamics leading the way. Boeing's revenues increased to $34.2 billion, boosted by higher aircraft deliveries to the USA, while General Dynamics' revenues rose to $36.6 billion due to submarine and armored vehicle production. Anduril and Palantir, specializing in AI systems, experienced substantial growth, with revenues increasing by 115% and 67%, respectively. Europe's arms revenues grew by 13%, with most companies experiencing double-digit growth. India's Indian Top 100 companies also saw notable growth, with Bharat Electronics reporting a 11% increase to $2.7 billion. In the Middle East, arms revenues increased by 12%, driven by high demand for military equipment amid regional conflicts.",
+      "checked": "2026-12-08T16:39:53.400532+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "dd4372d801d8c1": {
+      "status": "ready",
+      "report_url": "https://unctad.org/publication/global-trade-update-december-2026",
+      "pdf_url": "https://unctad.org/system/files/official-document/ditcinf2026d11_en.pdf",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Overview: Global trade is forecast to hit another record in 2026, driven by higher prices despite modest volume growth. Growth is concentrated in AI-related sectors and key trade routes, with East Asia leading the way. However, uneven recovery persists, with services trade stagnating. Prices of traded goods have risen sharply, but are expected to stabilize in the final quarter.\n\n• Trade in goods is projected to exceed $31 trillion in 2026, marking a significant increase from 2025, reflecting higher prices rather than volume growth.\n• Services trade is expected to reach around $10 trillion, also setting a new record, though it has stalled in recent quarters.\n• East Asia's trade growth is particularly robust, driven by strong intra-regional flows, contributing to the overall record-breaking trend.",
+      "checked": "2026-12-08T16:39:53.400532+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
     }
   }
