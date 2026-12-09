@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-08T15:57:15.819106+00:00",
+  "last_checked": "2026-12-09T18:27:37.035463+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -178,14 +178,15 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/b9667393-72b8-4911-9e72-4fcf693fd8da/content",
       "report_url": "https://www.who.int/publications/i/item/9789290621447",
-      "checked": "2026-11-26T14:51:19.356369+00:00"
+      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
     },
     "1c52cfcd73a8c2": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/01f92e17-034d-49d5-9d7e-2f9e088141d5/content",
       "report_url": "https://www.who.int/publications/i/item/9789290621331",
-      "checked": "2026-11-26T15:04:04.870197+00:00",
-      "pipeline_version": 3
+      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
     },
     "9cf8b6159a5fc7": {
       "status": "unavailable",
@@ -1035,6 +1036,65 @@
       "excerpt": "A safe and efficient payment system is essential for every economy. …",
       "report_url": "https://www.bis.org/publications/roles-central-banks-and-central-bank-money-evolving-payment-system",
       "checked": "2026-12-08T15:57:15.819106+00:00",
+      "pipeline_version": 4
+    },
+    "bbe3fc8549f917": {
+      "status": "pdf_only",
+      "pdf_url": "https://unctad.org/system/files/official-document/dtlasycuda2026d1_en_2.pdf",
+      "report_url": "https://unctad.org/publication/asycuda-report-2026",
+      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
+    },
+    "dc07b114ce9a85": {
+      "status": "pdf_only",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/d1c53ccd-1bdb-48a1-92af-00a629498e08/content",
+      "report_url": "https://www.who.int/publications/i/item/9789240127111",
+      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
+    },
+    "263cbfc73c681a": {
+      "status": "pdf_only",
+      "pdf_url": "https://unctad.org/system/files/official-document/ditc2026d1_en.pdf",
+      "report_url": "https://unctad.org/publication/making-trade-assistive-products-visible",
+      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
+    },
+    "4b4791501d79af": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/the-future-of-good-governa",
+      "report_url": "https://www.weforum.org/publications/the-future-of-good-governance-building-trust-and-competitive-integrity-in-a-changing-world",
+      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
+    },
+    "3004e94e5dc073": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/global-saving-and-investin",
+      "report_url": "https://www.weforum.org/publications/global-saving-and-investing-report",
+      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
+    },
+    "3d2a9020eacb81": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/framework-analysing-climate-",
+      "report_url": "https://publications.iom.int/books/framework-analysing-climate-mobility-global-north-focus-mountain-regions-and-switzerland",
+      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
+    },
+    "460e3cc2b89bf2": {
+      "status": "ready",
+      "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Systematizing-the-Reporting-of-AI-Red-Teaming.pdf",
+      "section": "Executive Summary",
+      "page": 2,
+      "excerpt": "Red-teaming is a key process in evaluating the safety and security of artificial intelligence systems. …",
+      "report_url": "https://cset.georgetown.edu/publication/systematizing-the-reporting-of-ai-red-teaming/",
+      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
+    },
+    "33e9cc7f22f007": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/regulation-of-digital-asse",
+      "report_url": "https://www.weforum.org/publications/regulation-of-digital-assets-in-a-shifting-global-landscape",
+      "checked": "2026-12-09T18:27:37.035463+00:00",
       "pipeline_version": 4
     }
   }
