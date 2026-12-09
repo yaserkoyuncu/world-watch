@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-08T16:39:53.400532+00:00",
+  "last_checked": "2026-12-09T18:56:26.595050+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -358,6 +358,36 @@
       "checked": "2026-12-08T16:39:53.400532+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "bbe3fc8549f917": {
+      "status": "ready",
+      "report_url": "https://unctad.org/publication/asycuda-report-2026",
+      "pdf_url": "https://unctad.org/system/files/official-document/dtlasycuda2026d1_en_2.pdf",
+      "pages": [
+        4,
+        24,
+        62
+      ],
+      "summary": "The ASYCUDA World Perception Index, launched in the fourth quarter of 2024, evaluates the quality of training and the impact of ASYCUDAWorld on governance and economic development. Initial responses from 39 countries indicate high satisfaction with the system's functionality and its facilitation of work, with an average score of 8.2 out of 10. The index highlights significant economic impacts, such as revenue increases and improved trade performance in various countries. Capacity building efforts have also been successful, with over 1,200 Customs officials and trade representatives trained in 2024 and the upgrade of ASYNTS to NCTS Phase 6 in Moldova. These advancements are contributing to a more secure and efficient business environment.",
+      "checked": "2026-12-09T18:56:26.595050+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "dc07b114ce9a85": {
+      "status": "ready",
+      "report_url": "https://www.who.int/publications/i/item/9789240127111",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/d1c53ccd-1bdb-48a1-92af-00a629498e08/content",
+      "pages": [
+        3,
+        20,
+        196
+      ],
+      "summary": "The World Malaria Report 2026 highlights significant progress in reducing malaria deaths and cases globally over the past decade, though recent trends show an increase in cases. Notably, between 2000 and 2015, malaria deaths decreased by 35.2%, and the mortality rate dropped nearly in half. However, since 2015, the number of malaria cases has risen by 24.8%, with the majority of this increase occurring in the African Region. Despite these challenges, several countries have achieved malaria elimination, including Bahrain, Egypt, and others in the Eastern Mediterranean and Western Pacific regions.",
+      "checked": "2026-12-09T18:56:26.595050+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
     }
   }
