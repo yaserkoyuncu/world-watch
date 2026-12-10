@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-09T18:56:26.595050+00:00",
+  "last_checked": "2026-12-10T20:51:07.445039+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -386,6 +386,36 @@
       ],
       "summary": "The World Malaria Report 2026 highlights significant progress in reducing malaria deaths and cases globally over the past decade, though recent trends show an increase in cases. Notably, between 2000 and 2015, malaria deaths decreased by 35.2%, and the mortality rate dropped nearly in half. However, since 2015, the number of malaria cases has risen by 24.8%, with the majority of this increase occurring in the African Region. Despite these challenges, several countries have achieved malaria elimination, including Bahrain, Egypt, and others in the Eastern Mediterranean and Western Pacific regions.",
       "checked": "2026-12-09T18:56:26.595050+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "e1362cac23acd6": {
+      "status": "ready",
+      "report_url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+      "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Legal-Limitations-on-the-Use-of-Export-Controls-for-AI-Models.pdf",
+      "pages": [
+        2,
+        3,
+        5
+      ],
+      "summary": "This report discusses the legal challenges and implications of using export controls to regulate AI models. Key findings include:\n\n- Export controls, while effective in limiting tangible AI inputs, pose significant legal hurdles when applied to intangible assets like AI model weights and outputs. Courts are likely to be cautious in challenging such controls, especially if they appear to target specific companies or speech-like content.\n- A comprehensive prerelease licensing regime could offer a more predictable and transparent alternative to export controls, potentially reducing legal challenges and enhancing national security protections.\n- Clear definitions of what is controlled under export policies are crucial; current practices often lack specificity, leading to confusion and ineffective regulation.",
+      "checked": "2026-12-10T20:51:07.445039+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "263cbfc73c681a": {
+      "status": "ready",
+      "report_url": "https://unctad.org/publication/making-trade-assistive-products-visible",
+      "pdf_url": "https://unctad.org/system/files/official-document/ditc2026d1_en.pdf",
+      "pages": [
+        5,
+        21,
+        56
+      ],
+      "summary": "Overview: This report highlights the importance of making trade in assistive products visible, noting that despite the need for these products being high, access remains uneven globally. It underscores that categorizing assistive products more clearly in trade classifications could aid policymakers in understanding international supply dynamics and improving availability and affordability.\n\n- **Primary Exporters:** In 2023, the United States and China were identified as the leading exporters of various assistive devices, with China dominating exports for many categories.\n- **Trade Indicators:** The study notes that differences in imports per capita can vary due to factors such as product composition, prices, and domestic production, suggesting that indicators should be interpreted cautiously rather than as direct measures of access or unmet demand.",
+      "checked": "2026-12-10T20:51:07.445039+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
