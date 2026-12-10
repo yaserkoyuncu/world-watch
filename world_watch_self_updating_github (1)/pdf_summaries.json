@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-09T18:27:37.035463+00:00",
+  "last_checked": "2026-12-10T20:15:49.461674+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -192,15 +192,15 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/-/media/files/publications/weo/2026/october, HTTPError: 403 Client Error: Forbidden for url:",
       "report_url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
-      "checked": "2026-11-28T13:37:12.164732+00:00",
+      "checked": "2026-12-10T20:15:49.461674+00:00",
       "pipeline_version": 4
     },
     "c6ddf01f53a3ab": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/74971059-e7f6-427f-9c9d-fc1da1dcba80/content",
       "report_url": "https://www.who.int/publications/i/item/B09982",
-      "checked": "2026-11-26T15:04:04.870197+00:00",
-      "pipeline_version": 3
+      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "pipeline_version": 4
     },
     "2d66dc5604c0c0": {
       "status": "ready",
@@ -253,7 +253,7 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/1c3f1876-1d44-44ec-8207-cd565ba3a7b4/content",
       "report_url": "https://www.who.int/publications/i/item/9789240126343",
-      "checked": "2026-11-26T20:53:24.997778+00:00",
+      "checked": "2026-12-10T20:15:49.461674+00:00",
       "pipeline_version": 4
     },
     "bdf2833a48ad4c": {
@@ -270,7 +270,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Scaling-domestic-bi",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Scaling-domestic-biogas-to-meet-cooking-energy-demand-and-climate-ambitions",
-      "checked": "2026-11-26T20:53:24.997778+00:00",
+      "checked": "2026-12-10T20:15:49.461674+00:00",
       "pipeline_version": 4
     },
     "2eae81c5fbbcda": {
@@ -1095,6 +1095,54 @@
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/regulation-of-digital-asse",
       "report_url": "https://www.weforum.org/publications/regulation-of-digital-assets-in-a-shifting-global-landscape",
       "checked": "2026-12-09T18:27:37.035463+00:00",
+      "pipeline_version": 4
+    },
+    "ff442ad372bfe7": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.gold.org/download/file/21475/Gold_Outlook_2027.pdf, HTTPError: 403 Client Error: Forbidden for url: ",
+      "report_url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "pipeline_version": 4
+    },
+    "e1362cac23acd6": {
+      "status": "ready",
+      "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Legal-Limitations-on-the-Use-of-Export-Controls-for-AI-Models.pdf",
+      "section": "Executive Summary",
+      "page": 2,
+      "excerpt": "Export controls have emerged under both the Biden and Trump administrations as a central tool of artificial intelligence governance. …",
+      "report_url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "pipeline_version": 4
+    },
+    "56b02cdfa047ee": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/ifc-report-19-ai-readiness-central-banks.pdf",
+      "section": "Executive summary",
+      "page": 7,
+      "excerpt": "Artificial intelligence (AI) has been gaining significant interest in central banks, reflecting its potential to support a wide range of their activities. …",
+      "report_url": "https://www.bis.org/publications/ifc-report-19-ai-readiness-central-banks",
+      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "pipeline_version": 4
+    },
+    "bd0e83f14cc35f": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.ilo.org/sites/default/files/2026-10/Brief_Employment%20_floods_Nepal_final.pdf",
+      "report_url": "https://www.ilo.org/publications/employment-implications-floods-nepal-preliminary-rapid-assessment",
+      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "pipeline_version": 4
+    },
+    "u202603-vdem": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://www.v-dem.net/",
+      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "pipeline_version": 4
+    },
+    "u20260209-mck": {
+      "status": "unavailable",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=9)",
+      "report_url": "https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/mckinsey-global-tech-agenda-2026",
+      "checked": "2026-12-10T20:15:49.461674+00:00",
       "pipeline_version": 4
     }
   }
