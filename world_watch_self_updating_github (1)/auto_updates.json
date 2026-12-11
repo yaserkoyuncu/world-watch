@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-10T09:38:04.844599Z",
+  "last_checked": "2026-12-11T07:36:42.960622Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
@@ -8,6 +8,36 @@
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "76a8fa8e0a2ec0",
+      "date": "2026-12-11",
+      "date_kind": "detection",
+      "detected_date": "2026-12-11",
+      "category": "Economy & Political Economy",
+      "source": "UNCTAD",
+      "title": "International investment agreements and investor–State disputes: latest developments 10 Dec 2026",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://unctad.org/publication/international-investment-agreements-and-investor-state-disputes-latest-developments",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "unctad"
+    },
+    {
+      "id": "7e262d7375ddbe",
+      "date": "2026-12-11",
+      "date_kind": "detection",
+      "detected_date": "2026-12-11",
+      "category": "Geopolitics & Security",
+      "source": "SIPRI",
+      "title": "Governing the Intersection of Artificial Intelligence and Quantum Computing: Applying Export Controls and Research and Innovation Security Measures",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://www.sipri.org/publications/2026/other-publications/governing-intersection-artificial-intelligence-and-quantum-computing-applying-export-controls-and",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "sipri"
+    },
     {
       "id": "e1362cac23acd6",
       "date": "2026-12-10",
