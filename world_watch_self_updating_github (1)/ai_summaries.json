@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-10T20:51:07.445039+00:00",
+  "last_checked": "2026-12-11T21:56:05.342853+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -418,6 +418,36 @@
       "checked": "2026-12-10T20:51:07.445039+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "76a8fa8e0a2ec0": {
+      "status": "ready",
+      "report_url": "https://unctad.org/publication/international-investment-agreements-and-investor-state-disputes-latest-developments",
+      "pdf_url": "https://unctad.org/system/files/official-document/diaepcbinf2026d5_en.pdf",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Overview: In 2025, international investment agreements (IIAs) continued to proliferate, with 44 new agreements concluded, primarily broad economic frameworks that emphasize investment facilitation and cooperation. Investor–State disputes surged to 1,463 cases, with Europe and Latin America and the Caribbean facing the highest burden. Extractive industries and energy supply disputes remained significant, highlighting the need for updated regulations. UNCTAD's Guiding Principles aim to modernize IIAs, but the majority of existing agreements stem from the 1990s and 2000s, indicating a need for reform. IIAs signed in 2025 showed a notable shift towards agreements between developing and developed countries, with 47% being broader economic treaties.",
+      "checked": "2026-12-11T21:56:05.342853+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "7e262d7375ddbe": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/other-publications/governing-intersection-artificial-intelligence-and-quantum-computing-applying-export-controls-and",
+      "pdf_url": "https://www.sipri.org/file/15746/download?token=5VfWozeQ",
+      "pages": [
+        7,
+        9,
+        10
+      ],
+      "summary": "This report examines how international governance is needed to manage the risks associated with the intersection of artificial intelligence (AI) and quantum computing, which are emerging technologies with the potential to transform scientific fields and economic activities. The convergence of these technologies could lead to rapid advancements and novel applications, including in military and security contexts. Current governance measures, such as export controls and research and innovation security measures, are being applied to regulate and oversee AI and quantum computing, though challenges remain in their effective implementation and coordination. The report highlights the need for coordinated measures to strengthen these governance tools, including mapping national ecosystems, targeted outreach, and developing guidance. Key risks include the development of new military capabilities and the potential for these technologies to support weapons of mass destruction.",
+      "checked": "2026-12-11T21:56:05.342853+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
     }
   }
