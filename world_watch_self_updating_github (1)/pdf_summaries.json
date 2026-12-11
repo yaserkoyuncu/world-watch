@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-10T20:15:49.461674+00:00",
+  "last_checked": "2026-12-11T21:26:41.025237+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -34,7 +34,7 @@
       "status": "pdf_only",
       "pdf_url": "https://data.consilium.europa.eu/doc/document/ST-12388-2025-INIT/en/pdf",
       "report_url": "https://commission.europa.eu/strategy-and-policy/strategic-foresight/2025-strategic-foresight-report_en",
-      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_9": {
@@ -141,7 +141,7 @@
       "status": "unavailable",
       "reason": "ValueError: file exceeds pilot size limit, ValueError: PDF title or edition could not be matched",
       "report_url": "https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report",
-      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
       "pipeline_version": 4
     },
     "4840927b368056": {
@@ -277,21 +277,21 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Powering-healthcare",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Powering-healthcare-with-renewable-energy-Lessons-for-developing-countries",
-      "checked": "2026-11-26T20:53:24.997778+00:00",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
       "pipeline_version": 4
     },
     "14db10a820a444": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Solutions-for-build",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Solutions-for-building-a-new-power-system-The-role-of-grids-storage-and-hydropower-ZH",
-      "checked": "2026-11-26T20:53:24.997778+00:00",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
       "pipeline_version": 4
     },
     "0339358921b6ff": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Solutions-for-build",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Solutions-for-building-a-new-power-system-The-role-of-grids-storage-and-hydropower",
-      "checked": "2026-11-26T20:53:24.997778+00:00",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
       "pipeline_version": 4
     },
     "cee22595bf3480": {
@@ -328,14 +328,14 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/726b4727-ac22-432d-96e7-563210b8fb32/content",
       "report_url": "https://www.who.int/publications/i/item/9789240126480",
-      "checked": "2026-11-27T14:21:59.877260+00:00",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
       "pipeline_version": 4
     },
     "a02aa84f8b27fb": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/b4805598-aacb-4d78-a46d-c748542a962f/content",
       "report_url": "https://www.who.int/publications/i/item/B09875",
-      "checked": "2026-11-27T14:21:59.877260+00:00",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
       "pipeline_version": 4
     },
     "a1073751e11099": {
@@ -723,7 +723,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html",
       "report_url": "https://www.oecd.org/en/topics/economic-outlook.html",
-      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
       "pipeline_version": 4
     },
     "f378471be8148a": {
@@ -1143,6 +1143,26 @@
       "reason": "ReadTimeout: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=9)",
       "report_url": "https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/mckinsey-global-tech-agenda-2026",
       "checked": "2026-12-10T20:15:49.461674+00:00",
+      "pipeline_version": 4
+    },
+    "7e262d7375ddbe": {
+      "status": "ready",
+      "pdf_url": "https://www.sipri.org/file/15746/download?token=5VfWozeQ",
+      "section": "Executive summary",
+      "page": 7,
+      "excerpt": "Artificial intelligence (AI) and quantum computing are emerging technologies with the potential to transform a wide range of scientific fields and economic …",
+      "report_url": "https://www.sipri.org/publications/2026/other-publications/governing-intersection-artificial-intelligence-and-quantum-computing-applying-export-controls-and",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
+      "pipeline_version": 4
+    },
+    "76a8fa8e0a2ec0": {
+      "status": "ready",
+      "pdf_url": "https://unctad.org/system/files/official-document/diaepcbinf2026d5_en.pdf",
+      "section": "HIGHLIGHTS",
+      "page": 1,
+      "excerpt": "IIA Issues Note International Investment Agreements the new cases were brought against developing countries – higher than the historical average. …",
+      "report_url": "https://unctad.org/publication/international-investment-agreements-and-investor-state-disputes-latest-developments",
+      "checked": "2026-12-11T21:26:41.025237+00:00",
       "pipeline_version": 4
     }
   }
