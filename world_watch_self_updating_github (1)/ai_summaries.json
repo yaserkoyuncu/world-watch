@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-11T21:56:05.342853+00:00",
+  "last_checked": "2026-12-12T20:42:41.559073+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -446,6 +446,36 @@
       ],
       "summary": "This report examines how international governance is needed to manage the risks associated with the intersection of artificial intelligence (AI) and quantum computing, which are emerging technologies with the potential to transform scientific fields and economic activities. The convergence of these technologies could lead to rapid advancements and novel applications, including in military and security contexts. Current governance measures, such as export controls and research and innovation security measures, are being applied to regulate and oversee AI and quantum computing, though challenges remain in their effective implementation and coordination. The report highlights the need for coordinated measures to strengthen these governance tools, including mapping national ecosystems, targeted outreach, and developing guidance. Key risks include the development of new military capabilities and the potential for these technologies to support weapons of mass destruction.",
       "checked": "2026-12-11T21:56:05.342853+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "163660f085bb14": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report",
+      "pdf_url": "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report.pdf",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "summary": "The CPMI's updated harmonised ISO 20022 data requirements aim to streamline cross-border payments by promoting consistent and structured data transmission. These requirements, developed by a joint task force, address fragmentation in messaging standards, which hinders interoperability and increases costs. By aligning with ISO 20022, which offers richer and more structured data, the CPMI seeks to enhance the speed, cost, and transparency of cross-border transactions, in line with G20 objectives. Despite the benefits, variability in how ISO 20022 is applied globally poses challenges. The CPMI collaborates with industry groups to harmonize its use, aiming to overcome these obstacles and encourage wider adoption by the end of 2027.",
+      "checked": "2026-12-12T20:42:41.559073+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "68cfa5987f95d4": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/other-publications/land-governance-social-cohesion-and-conflict-prevention-senegal",
+      "pdf_url": "https://peacemaker.un.org/sites/default/files/document/files/2022/07/gnextractiveindustriesandconflict2012y.pdf",
+      "pages": [
+        8,
+        9,
+        10
+      ],
+      "summary": "The report highlights that extractive industries (EI) can trigger, escalate, or sustain conflicts due to poor community engagement, unequal benefit distribution, excessive economic and environmental impacts, mismanaged funds, inadequate institutional frameworks, and unresolved natural resources in peace agreements. To prevent these conflicts, the UN and EU should focus on engaging communities, ensuring equitable benefits, mitigating negative impacts, managing revenues transparently, strengthening legal frameworks, and incorporating EI into peace processes. The document proposes an intervention framework that includes assessing conflict dynamics, aligning key actors, and designing responsive strategies. Additional resources are available for practitioners to implement these strategies effectively.",
+      "checked": "2026-12-12T20:42:41.559073+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
