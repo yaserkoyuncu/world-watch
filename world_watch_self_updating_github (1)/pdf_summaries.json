@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-11T21:26:41.025237+00:00",
+  "last_checked": "2026-12-12T20:08:22.944349+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -68,14 +68,14 @@
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-11/1126_mapping_the_military_ai_industry.pdf",
       "report_url": "https://www.sipri.org/publications/2026/other-publications/mapping-military-artificial-intelligence-industry-actors-influence-and-policymaking",
-      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
       "pipeline_version": 4
     },
     "509db34eecfae2": {
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-11/1020360_hdp_research_policy_paper_0.pdf",
       "report_url": "https://www.sipri.org/publications/2026/research-reports/hdp-nexus-programming-sahel-partnering-social-cohesion-changing-geopolitical-and-aid-landscape",
-      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
       "pipeline_version": 4
     },
     "2571cba5d0ae9e": {
@@ -339,17 +339,20 @@
       "pipeline_version": 4
     },
     "a1073751e11099": {
-      "status": "unavailable",
-      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://unctad.org/publication/global-trade-update-november-202",
+      "status": "ready",
+      "pdf_url": "https://unctad.org/system/files/official-document/ditcinf2026d10_en.pdf",
+      "section": "HIGHLIGHTS",
+      "page": 1,
+      "excerpt": "1 The world is on track to exceed the Paris Agreement's 1.5°C goal, threatening economies and development, especially the most vulnerable. …",
       "report_url": "https://unctad.org/publication/global-trade-update-november-2026",
-      "checked": "2026-11-27T14:21:59.877260+00:00",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
       "pipeline_version": 4
     },
     "37f586255b1e51": {
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.worldbank.org/en/programs/debt-statistics",
-      "checked": "2026-11-27T14:21:59.877260+00:00",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
       "pipeline_version": 4
     },
     "7a984dba67c5a5": {
@@ -366,7 +369,7 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/476050d2-f507-4554-b536-cb5d1863cd71/content",
       "report_url": "https://www.who.int/publications/i/item/B09970",
-      "checked": "2026-11-27T14:21:59.877260+00:00",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
       "pipeline_version": 4
     },
     "be7cfc7fe39350": {
@@ -808,7 +811,7 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/5e5fb024-d0c2-4dd8-8832-6a6ea343828c/content",
       "report_url": "https://www.who.int/publications/i/item/9789292800734",
-      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
       "pipeline_version": 4
     },
     "dd4372d801d8c1": {
@@ -825,14 +828,14 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.who.int/data/inequality-monitor",
-      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
       "pipeline_version": 4
     },
     "7369bd26f8f53a": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/d895078b-b45b-4b2c-b216-b82c07b2d4f7/content",
       "report_url": "https://www.who.int/data/data-collection-tools/harmonized-health-facility-assessment/introduction",
-      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
       "pipeline_version": 4
     },
     "7c2f08b0fcd942": {
@@ -1163,6 +1166,23 @@
       "excerpt": "IIA Issues Note International Investment Agreements the new cases were brought against developing countries – higher than the historical average. …",
       "report_url": "https://unctad.org/publication/international-investment-agreements-and-investor-state-disputes-latest-developments",
       "checked": "2026-12-11T21:26:41.025237+00:00",
+      "pipeline_version": 4
+    },
+    "68cfa5987f95d4": {
+      "status": "pdf_only",
+      "pdf_url": "https://peacemaker.un.org/sites/default/files/document/files/2022/07/gnextractiveindustriesandconflict2012y.pdf",
+      "report_url": "https://www.sipri.org/publications/2026/other-publications/land-governance-social-cohesion-and-conflict-prevention-senegal",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
+      "pipeline_version": 4
+    },
+    "163660f085bb14": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report.pdf",
+      "section": "Executive summary",
+      "page": 4,
+      "excerpt": "The Committee on Payments and Market Infrastructures’ (CPMI’s) harmonised ISO 20022 data requirements for the enhanced processing of cross-border payments (“harmonisation requirements”) …",
+      "report_url": "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report",
+      "checked": "2026-12-12T20:08:22.944349+00:00",
       "pipeline_version": 4
     }
   }
