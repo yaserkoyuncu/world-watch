@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-11T07:36:42.960622Z",
+  "last_checked": "2026-12-12T02:28:34.075081Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
@@ -8,6 +8,36 @@
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "163660f085bb14",
+      "date": "2026-12-12",
+      "date_kind": "detection",
+      "detected_date": "2026-12-12",
+      "category": "Economy & Political Economy",
+      "source": "BIS",
+      "title": "CPMI Papers 26 Feb 2026 Harmonised ISO 20022 data requirements for enhancing cross-border payments - updated report The CPMI's harmonised ISO 20022 data requirements for cross-border payments (harmonisation requirements) are a key milestone... CPMI",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "bis"
+    },
+    {
+      "id": "68cfa5987f95d4",
+      "date": "2026-12-12",
+      "date_kind": "detection",
+      "detected_date": "2026-12-12",
+      "category": "Geopolitics & Security",
+      "source": "SIPRI",
+      "title": "Land Governance for Social Cohesion and Conflict Prevention in Senegal",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://www.sipri.org/publications/2026/other-publications/land-governance-social-cohesion-and-conflict-prevention-senegal",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "sipri"
+    },
     {
       "id": "76a8fa8e0a2ec0",
       "date": "2026-12-11",
