@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "last_checked": "2026-12-12T20:08:22.944349+00:00",
+  "last_checked": "2026-12-13T19:32:05.436179+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
       "reason": "ValueError: not a PDF",
       "report_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/ltcma/",
-      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_2": {
       "status": "unavailable",
       "reason": "DependencyError: cryptography>=3.1 is required for AES algorithm",
       "report_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
-      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_3": {
@@ -82,7 +82,7 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.sipri.org/publications/2026/partner-publications/climate-peace-and-security-fact-sheet-somalia-2026",
-      "checked": "2026-12-06T13:57:27.670711+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "22bec4b602c907": {
@@ -386,14 +386,14 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications/fm/issues/2026/10/05/fiscal",
       "report_url": "https://www.imf.org/en/publications/fm/issues/2026/10/05/fiscal-monitor-october-2026",
-      "checked": "2026-11-28T13:37:12.164732+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "e5208877a4e58e": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/8a101af1-4724-47a2-871f-addb6e1f8c11/content",
       "report_url": "https://www.who.int/publications/i/item/9789240124653",
-      "checked": "2026-11-28T13:37:12.164732+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "a62e18604cd09c": {
@@ -410,7 +410,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications/weo/issues/2026/07/08/world",
       "report_url": "https://www.imf.org/en/publications/weo/issues/2026/07/08/world-economic-outlook-update-july-2026",
-      "checked": "2026-11-28T13:37:12.164732+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "u20260616-wb-gep": {
@@ -437,7 +437,7 @@
       "status": "pdf_only",
       "pdf_url": "https://setr.stanford.edu/sites/default/files/2026-02/SETR2026_web-260219.pdf",
       "report_url": "https://setr.stanford.edu/",
-      "checked": "2026-11-28T13:37:12.164732+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "20c9a672cc488f": {
@@ -464,7 +464,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://cetas.turing.ac.uk/publications/ai-and-robotics",
       "report_url": "https://cetas.turing.ac.uk/publications/ai-and-robotics",
-      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "frontier_seed_anthropic_economic_2026": {
@@ -481,7 +481,7 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://metr.org/frontier-risk-report",
-      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_6": {
@@ -653,7 +653,7 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.blackrock.com/gls-download/literature/whitepaper/bii-global-outlook-2027.pdf",
-      "checked": "2026-12-03T04:20:59.623568+00:00",
+      "checked": "2026-12-13T19:32:05.436179+00:00",
       "pipeline_version": 4
     },
     "f577ddcc20b468": {
