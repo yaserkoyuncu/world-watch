@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-13T19:32:05.436179+00:00",
+  "last_checked": "2026-12-14T21:40:00.999376+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -20,14 +20,14 @@
       "status": "unavailable",
       "reason": "ValueError: not a PDF, ValueError: PDF title or edition could not be matched",
       "report_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
-      "checked": "2026-11-30T16:12:58.158185+00:00",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_7": {
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
-      "checked": "2026-11-30T16:12:58.158185+00:00",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_16": {
@@ -148,7 +148,7 @@
       "status": "pdf_only",
       "pdf_url": "https://unctad.org/system/files/official-document/diaepcbinf2026d4_en.pdf",
       "report_url": "https://unctad.org/publication/foreign-investment-screening-legal-design-administrative-models-and-emerging-practice",
-      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
       "pipeline_version": 4
     },
     "3d08c5d2370d18": {
@@ -246,7 +246,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/, HTTPError: 403 Client Error: Forbidden for url:",
       "report_url": "https://www.iea.org/reports/world-energy-outlook-2026",
-      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
       "pipeline_version": 4
     },
     "3424e0c6fd93a9": {
@@ -486,16 +486,16 @@
     },
     "strategic_seed_6": {
       "status": "unavailable",
-      "reason": "ValueError: not a PDF",
+      "reason": "No matching public PDF",
       "report_url": "https://www.msci.com/research-and-insights/paper/investment-trends-in-focus-midyear-update-2026",
-      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_12": {
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://silverinstitute.org/silver-market-set-for-sixth-consecutive-annual-deficit-in-2026/",
-      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_14": {
@@ -918,14 +918,14 @@
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-12/fs_2612_top_100_2025.pdf",
       "report_url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025",
-      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
       "pipeline_version": 4
     },
     "775609e258a956": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/947e1824-b204-427c-b758-cb7a9d38932d/content",
       "report_url": "https://www.who.int/publications/i/item/9789240126893",
-      "checked": "2026-12-07T16:19:19.629690+00:00",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
       "pipeline_version": 4
     },
     "3d13c2c2cecb16": {
@@ -1183,6 +1183,20 @@
       "excerpt": "The Committee on Payments and Market Infrastructures’ (CPMI’s) harmonised ISO 20022 data requirements for the enhanced processing of cross-border payments (“harmonisation requirements”) …",
       "report_url": "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report",
       "checked": "2026-12-12T20:08:22.944349+00:00",
+      "pipeline_version": 4
+    },
+    "5d4d00c71b9f51": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://acleddata.com/series/conflict-watchlist-2027",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
+      "pipeline_version": 4
+    },
+    "e3f1d49aedac30": {
+      "status": "unavailable",
+      "reason": "No matching public PDF",
+      "report_url": "https://www.weforum.org/publications/world-economic-forum-annual-report-2025-2026",
+      "checked": "2026-12-14T21:40:00.999376+00:00",
       "pipeline_version": 4
     }
   }
