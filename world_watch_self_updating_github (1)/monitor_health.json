@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-13T09:06:05.477641Z",
+  "last_checked": "2026-12-14T00:54:29.243904Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 30,
-    "failed": 15,
+    "ok": 33,
+    "failed": 12,
     "total": 45
   },
   "discovery": {
-    "ok": 39,
-    "failed": 36,
+    "ok": 36,
+    "failed": 39,
     "total": 75
   },
   "monitors": [
@@ -272,9 +272,10 @@
     {
       "monitor": "World Migration Report",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
+      "ok": true,
+      "latest": "2026",
       "url": "https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/",
+      "method": "reader-block",
       "warnings": [
         "direct https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/: 403 Client Error: Forbidden for url: https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/"
       ]
@@ -330,8 +331,11 @@
     {
       "monitor": "State of Food Security and Nutrition in the World",
       "kind": "series",
-      "ok": false,
-      "error": "reader https://www.fao.org/publications/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world/2025/en: 403 Client Error: Forbidden for url: https://r.jina.ai/https://www.fao.org/publications/fao-flagship-publications/the-st"
+      "ok": true,
+      "latest": "2026",
+      "url": "https://www.fao.org/publications/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world/2025/en",
+      "method": "reader-block",
+      "warnings": []
     },
     {
       "monitor": "Global Education Monitoring Report",
@@ -392,12 +396,11 @@
     {
       "monitor": "Corruption Perceptions Index",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
-      "url": "https://www.transparency.org/en/cpi/2025",
-      "warnings": [
-        "direct https://www.transparency.org/en/cpi/2025: 403 Client Error: Forbidden for url: https://www.transparency.org/en/cpi/2025"
-      ]
+      "ok": true,
+      "latest": "2025",
+      "url": "https://www.transparency.org/en/press/corruption-perceptions-index-2025-decline-leadership-undermining-global-fight",
+      "method": "reader-link",
+      "warnings": []
     },
     {
       "monitor": "World Press Freedom Index",
@@ -670,8 +673,8 @@
     {
       "monitor": "IOM discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 15,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -727,12 +730,14 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 3,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     {
       "monitor": "V-Dem Institute discovery",
@@ -1015,7 +1020,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 4,
-      "new_candidates": 0,
+      "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -1053,12 +1058,14 @@
     {
       "monitor": "European Commission discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 6,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://commission.europa.eu/strategy-and-policy/strategic-foresight_en: 503 Server Error: Service Unavailable for url: https://commission.europa.eu/strategy-and-policy/strategic-foresight_en"
+      ]
     },
     {
       "monitor": "OECD Strategic Foresight discovery",

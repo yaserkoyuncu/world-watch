@@ -1,13 +1,28 @@
 {
-  "last_checked": "2026-12-13T09:06:05.477641Z",
+  "last_checked": "2026-12-14T00:54:29.243904Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 0,
+  "new_items_this_run": 1,
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "5d4d00c71b9f51",
+      "date": "2026-12-14",
+      "date_kind": "detection",
+      "detected_date": "2026-12-14",
+      "category": "International Relations & Geopolitical Risk",
+      "source": "ACLED",
+      "title": "Conflict Watchlist 2027",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://acleddata.com/series/conflict-watchlist-2027",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "acled_ir"
+    },
     {
       "id": "163660f085bb14",
       "date": "2026-12-12",
