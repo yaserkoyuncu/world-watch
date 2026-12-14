@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-14T00:54:29.243904Z",
+  "last_checked": "2026-12-14T19:16:05.265980Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
@@ -8,6 +8,21 @@
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "e3f1d49aedac30",
+      "date": "2026-12-14",
+      "date_kind": "detection",
+      "detected_date": "2026-12-14",
+      "category": "Economy & Political Economy",
+      "source": "World Economic Forum",
+      "title": "Latest edition Annual Report 2025–2026",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://www.weforum.org/publications/world-economic-forum-annual-report-2025-2026",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "wef"
+    },
     {
       "id": "5d4d00c71b9f51",
       "date": "2026-12-14",
