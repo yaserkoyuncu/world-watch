@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-13T19:54:06.658865+00:00",
+  "last_checked": "2026-12-14T22:30:42.016966+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -476,6 +476,36 @@
       ],
       "summary": "The report highlights that extractive industries (EI) can trigger, escalate, or sustain conflicts due to poor community engagement, unequal benefit distribution, excessive economic and environmental impacts, mismanaged funds, inadequate institutional frameworks, and unresolved natural resources in peace agreements. To prevent these conflicts, the UN and EU should focus on engaging communities, ensuring equitable benefits, mitigating negative impacts, managing revenues transparently, strengthening legal frameworks, and incorporating EI into peace processes. The document proposes an intervention framework that includes assessing conflict dynamics, aligning key actors, and designing responsive strategies. Additional resources are available for practitioners to implement these strategies effectively.",
       "checked": "2026-12-12T20:42:41.559073+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "7369bd26f8f53a": {
+      "status": "ready",
+      "report_url": "https://www.who.int/data/data-collection-tools/harmonized-health-facility-assessment/introduction",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/d895078b-b45b-4b2c-b216-b82c07b2d4f7/content",
+      "pages": [
+        4,
+        23,
+        64
+      ],
+      "summary": "The report outlines guidelines for enhancing a Master Facility List (MFL), emphasizing governance and stakeholder engagement. It includes a facilitator guide and learning objectives for training modules, covering topics like defining governance, identifying leadership roles, and addressing challenges. Participants rated sessions on usefulness and recommendations for improvement, indicating areas needing further development. Key elements for MFL governance were identified, alongside potential obstacles.",
+      "checked": "2026-12-14T22:30:42.016966+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "22bec4b602c907": {
+      "status": "ready",
+      "report_url": "https://unctad.org/publication/trade-and-development-report-2026",
+      "pdf_url": "https://unctad.org/system/files/official-document/tdr2026_en.pdf",
+      "pages": [
+        15,
+        17,
+        18
+      ],
+      "summary": "Overview: The 2026 Trade and Development Report predicts slower global growth at 2.6% in 2026 and 2.7% in 2027, compared to 2.9% in 2025. Despite inflationary pressures, trade remains resilient, driven by AI products, though growth is precarious. Developing nations face divergent outcomes, with import-dependent economies bearing the brunt of energy shocks. Development aid is declining due to financial volatility, with a notable shift away from developing regions. The report highlights the importance of supply-side measures over monetary and fiscal tightening to address inflation caused by energy and supply constraints. It also stresses the need for macroprudential frameworks to adapt to AI exposure and suggests integrating portfolio flow scenarios in stress testing.",
+      "checked": "2026-12-14T22:30:42.016966+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
