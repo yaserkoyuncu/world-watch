@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-14T22:30:42.016966+00:00",
+  "last_checked": "2026-12-16T01:07:28.082592+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -506,6 +506,35 @@
       ],
       "summary": "Overview: The 2026 Trade and Development Report predicts slower global growth at 2.6% in 2026 and 2.7% in 2027, compared to 2.9% in 2025. Despite inflationary pressures, trade remains resilient, driven by AI products, though growth is precarious. Developing nations face divergent outcomes, with import-dependent economies bearing the brunt of energy shocks. Development aid is declining due to financial volatility, with a notable shift away from developing regions. The report highlights the importance of supply-side measures over monetary and fiscal tightening to address inflation caused by energy and supply constraints. It also stresses the need for macroprudential frameworks to adapt to AI exposure and suggests integrating portfolio flow scenarios in stress testing.",
       "checked": "2026-12-14T22:30:42.016966+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "3b991a83be8abf": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/sipri-policy-briefs/when-peacekeepers-leave-protection-displacement-and-transition-south-kivu",
+      "pdf_url": "https://globalprotectioncluster.org/sites/default/files/2024-08/global_protection_update_july_2024_final.pdf",
+      "pages": [
+        3,
+        12,
+        21
+      ],
+      "summary": "Overview: The Protection Cluster Operations in South Kivu, along with other regions, have produced numerous Protection Analysis Updates since January 2022, highlighting various protection risks. However, the withdrawal of UN missions in contexts like South Sudan and Congo has complicated the protection of civilians, leading to system shocks and increased complexity. Efforts are underway to adapt tools and practices to ensure peacekeeping remains effective, focusing on early warning systems, strategic communications, and capacity building.\n\n- Protection Clusters in South Kivu and elsewhere are facing challenges due to the withdrawal of UN missions, impacting the continuity of protection efforts.\n- The Global Protection Cluster is transforming the Global Protection Risks Tracker to provide a more reliable and comparative measure of protection risk severity across countries.\n- These changes aim to enhance the effectiveness of peacekeeping missions and support the protection of civilians in contexts where UN missions are transitioning or withdrawing.",
+      "checked": "2026-12-16T01:07:28.082592+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "99a0ddc2911241": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/sipri-background-papers/exploring-potential-artificial-intelligence-strengthen-strategic-stability",
+      "pdf_url": "https://www.sipri.org/sites/default/files/2019-05/sipri1905-ai-strategic-stability-nuclear-risk.pdf",
+      "pages": [
+        13,
+        14
+      ],
+      "summary": "This report explores how artificial intelligence (AI) could affect strategic stability in the nuclear domain. Experts warn that while AI has the potential to significantly improve military operations, including in the nuclear sphere, it also poses significant risks due to its unpredictability and vulnerability to cyberattacks. The main concern is that AI could lead to miscalculations in strategic stability, as adversaries might misinterpret each other's capabilities and intentions. The report concludes that while AI presents both opportunities and threats, states must prioritize developing a deeper understanding of AI's limitations and how to mitigate these risks. However, some fear that the allure of AI's potential benefits could tempt states to reduce safety and reliability standards, potentially leading to dangerous scenarios. The report calls for an international dialogue involving NATO, Russia, and other nuclear powers to address these issues, emphasizing the importance of civil society participation in these discussions.",
+      "checked": "2026-12-16T01:07:28.082592+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
