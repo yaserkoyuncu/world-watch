@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-16T00:46:12.481267+00:00",
+  "last_checked": "2026-12-16T15:39:05.674706+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -560,14 +560,14 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.ubs.com/global/en/wealthmanagement/insights/2026/gl",
       "report_url": "https://www.ubs.com/global/en/wealthmanagement/insights/2026/global-investment-returns-yearbook.html",
-      "checked": "2026-11-30T16:12:58.158185+00:00",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
       "pipeline_version": 4
     },
     "u20260114-wef": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/global-risks-report-2026/",
       "report_url": "https://www.weforum.org/publications/global-risks-report-2026/",
-      "checked": "2026-11-30T16:12:58.158185+00:00",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
       "pipeline_version": 4
     },
     "7b87eac5496591": {
@@ -753,14 +753,14 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/ioms-migration-research-guid",
       "report_url": "https://publications.iom.int/books/ioms-migration-research-guide",
-      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
       "pipeline_version": 4
     },
     "2f4e78edaf2d4a": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/migration-policy-practice-vo",
       "report_url": "https://publications.iom.int/books/migration-policy-practice-vol-xv-number-2-november-2026",
-      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
       "pipeline_version": 4
     },
     "079f52e365f52d": {
@@ -842,14 +842,14 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/the-future-of-jobs-report-",
       "report_url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027",
-      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
       "pipeline_version": 4
     },
     "1eb0c61bdf0f7c": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications/access-to-remedy-f",
       "report_url": "https://www.transparency.org/en/publications/access-to-remedy-for-people-harmed-by-corruption",
-      "checked": "2026-12-05T13:46:22.219654+00:00",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
       "pipeline_version": 4
     },
     "f162006f3f3b17": {
@@ -1231,6 +1231,34 @@
       "reason": "DependencyError: cryptography>=3.1 is required for AES algorithm",
       "report_url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
       "checked": "2026-12-16T00:46:12.481267+00:00",
+      "pipeline_version": 4
+    },
+    "35e431a7c5f14b": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.bis.org/publications/annual-report-1941.pdf",
+      "report_url": "https://www.bis.org/publications/annual-report-1941",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
+      "pipeline_version": 4
+    },
+    "4354ce4d48c959": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.bis.org/publications/annual-report-1942.pdf",
+      "report_url": "https://www.bis.org/publications/annual-report-1942",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
+      "pipeline_version": 4
+    },
+    "13a21df1115c33": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.bis.org/publications/annual-report-1944.pdf",
+      "report_url": "https://www.bis.org/publications/annual-report-1944",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
+      "pipeline_version": 4
+    },
+    "8a372db0c2af1c": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.bis.org/publications/annual-report-1943.pdf",
+      "report_url": "https://www.bis.org/publications/annual-report-1943",
+      "checked": "2026-12-16T15:39:05.674706+00:00",
       "pipeline_version": 4
     }
   }
