@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-14T21:40:00.999376+00:00",
+  "last_checked": "2026-12-16T00:46:12.481267+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -155,14 +155,14 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/374842d2-a555-4d52-9c9e-149a034e4e80/content",
       "report_url": "https://www.who.int/publications/i/item/9789290316343",
-      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
       "pipeline_version": 4
     },
     "c934833a2f4313": {
       "status": "pdf_only",
       "pdf_url": "https://unctad.org/system/files/official-document/unctad_oecd2026d33_summary_en.pdf",
       "report_url": "https://unctad.org/publication/unctad-oecd-report-g20-investment-measures-33rd-report",
-      "checked": "2026-12-08T15:57:15.819106+00:00",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
       "pipeline_version": 4
     },
     "8c798bdc8b9768": {
@@ -502,7 +502,7 @@
       "status": "unavailable",
       "reason": "ValueError: file exceeds pilot size limit",
       "report_url": "https://www.cfr.org/reports/conflicts-watch-2026",
-      "checked": "2026-11-29T13:48:03.305580+00:00",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
       "pipeline_version": 4
     },
     "90e90b9821455b": {
@@ -527,23 +527,23 @@
     },
     "strategic_seed_15": {
       "status": "unavailable",
-      "reason": "ValueError: not a PDF",
+      "reason": "No matching public PDF",
       "report_url": "https://acleddata.com/conflict-index-2026-watchlist",
-      "checked": "2026-11-30T16:12:58.158185+00:00",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_13": {
       "status": "pdf_only",
-      "pdf_url": "https://platinuminvestment.com/files/841343/WPIC_Platinum_Quarterly_Q3_2026.pdf",
+      "pdf_url": "https://platinuminvestment.com/files/841343/WPIC_Platinum_Quarterly_Q3_2026_JA.pdf",
       "report_url": "https://platinuminvestment.com/index.php/supply-and-demand/platinum-quarterly",
-      "checked": "2026-11-30T16:12:58.158185+00:00",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_4": {
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.goldmansachs.com/insights/goldman-sachs-research/global-markets-outlook-growing-pains/",
-      "checked": "2026-11-30T16:12:58.158185+00:00",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_11": {
@@ -1197,6 +1197,40 @@
       "reason": "No matching public PDF",
       "report_url": "https://www.weforum.org/publications/world-economic-forum-annual-report-2025-2026",
       "checked": "2026-12-14T21:40:00.999376+00:00",
+      "pipeline_version": 4
+    },
+    "3b991a83be8abf": {
+      "status": "pdf_only",
+      "pdf_url": "https://globalprotectioncluster.org/sites/default/files/2024-08/global_protection_update_july_2024_final.pdf",
+      "report_url": "https://www.sipri.org/publications/2026/sipri-policy-briefs/when-peacekeepers-leave-protection-displacement-and-transition-south-kivu",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "pipeline_version": 4
+    },
+    "99a0ddc2911241": {
+      "status": "ready",
+      "pdf_url": "https://www.sipri.org/sites/default/files/2019-05/sipri1905-ai-strategic-stability-nuclear-risk.pdf",
+      "section": "Executive Summary",
+      "page": 13,
+      "excerpt": "Artificial intelligence (AI) is undergoing a major renaissance. …",
+      "report_url": "https://www.sipri.org/publications/2026/sipri-background-papers/exploring-potential-artificial-intelligence-strengthen-strategic-stability",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "pipeline_version": 4
+    },
+    "9e33120905b758": {
+      "status": "ready",
+      "pdf_url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2026_policy-brief-196.pdf",
+      "section": "Key Messages",
+      "page": 1,
+      "excerpt": "» Population ageing is unfolding in societies that are highly unequal. …",
+      "report_url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2026_policy-brief-196.pdf",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "pipeline_version": 4
+    },
+    "04a98a678c6171": {
+      "status": "unavailable",
+      "reason": "DependencyError: cryptography>=3.1 is required for AES algorithm",
+      "report_url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
+      "checked": "2026-12-16T00:46:12.481267+00:00",
       "pipeline_version": 4
     }
   }
