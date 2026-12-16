@@ -1,50 +1,43 @@
 {
-  "last_checked": "2026-12-16T09:30:10.364812Z",
+  "last_checked": "2026-12-16T22:38:13.711373Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 36,
-    "failed": 9,
+    "ok": 33,
+    "failed": 12,
     "total": 45
   },
   "discovery": {
-    "ok": 36,
-    "failed": 39,
+    "ok": 37,
+    "failed": 38,
     "total": 75
   },
   "monitors": [
     {
       "monitor": "World Economic Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "October 2026",
-      "url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
-      "method": "reader-link",
-      "warnings": [
-        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications"
-      ]
+      "ok": false,
+      "error": "Older edition returned; retained last known edition",
+      "url": "https://www.imf.org/en/publications/weo/issues/2026/07/08/world-economic-outlook-update-july-2026",
+      "warnings": []
     },
     {
       "monitor": "Global Financial Stability Report",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
-      "url": "https://www.imf.org/en/publications/gfsr/issues/2026/04/14/global-financial-stability-report-april-2026",
-      "warnings": [
-        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications",
-        "direct https://www.imf.org/en/publications/gfsr/issues/2026/04/14/global-financial-stability-report-april-2026: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications/gfsr/issues/2026/04/14/global-financial-stabili"
-      ]
+      "ok": true,
+      "latest": "April 2026",
+      "url": "https://www.imf.org/en/publications/gfsr/issues/2026/04/14/global-financial-stability-report-april-2026?cid=ca-com-compd-pubs_belt-sm26-GFSREA2026001",
+      "method": "reader-link",
+      "warnings": []
     },
     {
       "monitor": "Fiscal Monitor",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
-      "url": "https://www.imf.org/en/publications/fm/issues/2026/04/15/fiscal-monitor-april-2026",
-      "warnings": [
-        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications",
-        "direct https://www.imf.org/en/publications/fm/issues/2026/04/15/fiscal-monitor-april-2026: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications/fm/issues/2026/04/15/fiscal-monitor-april-2026"
-      ]
+      "ok": true,
+      "latest": "April 2026",
+      "url": "https://www.imf.org/en/publications/fm/issues/2026/04/15/fiscal-monitor-april-2026?cid=ca-com-compd-pubs_belt-sm26-FMOEA2026001",
+      "method": "reader-link",
+      "warnings": []
     },
     {
       "monitor": "Global Economic Prospects",
@@ -64,13 +57,8 @@
     {
       "monitor": "OECD Economic Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "December 2026",
-      "url": "https://www.oecd.org/en/topics/economic-outlook.html",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
-      ]
+      "ok": false,
+      "error": "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
     },
     {
       "monitor": "Annual Economic Report",
@@ -157,13 +145,13 @@
       "monitor": "Technology Trends Outlook",
       "kind": "series",
       "ok": false,
-      "error": "direct https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech/: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=22) | direct https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-top-trends-in-tech: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=22)"
+      "error": "reader https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech/: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://www.mckinsey.com/capabilities/tech-and-ai/our- | direct https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech/: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=22) | reader https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-top-trends-in-te"
     },
     {
       "monitor": "State of AI",
       "kind": "series",
       "ok": false,
-      "error": "direct https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai/: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=22) | direct https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=22)"
+      "error": "reader https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai/: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://www.mckinsey.com/capabilities/quantumblack/our | direct https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai/: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=22) | reader https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai: 422 Client Error: U"
     },
     {
       "monitor": "Tech Trends",
@@ -180,9 +168,9 @@
       "ok": true,
       "latest": "2026",
       "url": "https://kpmg.com/content/dam/kpmgsites/uk/pdf/2026/01/global-tech-report-2026.pdf",
-      "method": "direct-link",
+      "method": "reader-link",
       "warnings": [
-        "reader https://kpmg.com/uk/en/insights/technology/kpmg-global-tech-report.html: 403 Client Error: Forbidden for url: https://r.jina.ai/https://kpmg.com/uk/en/insights/technology/kpmg-global-tech-repor"
+        "direct https://kpmg.com/uk/en/insights/technology/kpmg-global-tech-report.html: HTTPSConnectionPool(host='kpmg.com', port=443): Read timed out. (read timeout=22)"
       ]
     },
     {
@@ -253,7 +241,7 @@
       "ok": true,
       "latest": "2025",
       "url": "https://globalcarbonbudget.org/gcb-2025/",
-      "method": "reader-block",
+      "method": "direct-title",
       "warnings": []
     },
     {
@@ -277,10 +265,9 @@
     {
       "monitor": "World Migration Report",
       "kind": "series",
-      "ok": true,
-      "latest": "2026",
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
       "url": "https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/",
-      "method": "reader-block",
       "warnings": [
         "direct https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/: 403 Client Error: Forbidden for url: https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/"
       ]
@@ -288,20 +275,14 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2025",
-      "url": "https://www.unhcr.org/media/global-trends-report-2025",
-      "method": "direct-title",
-      "warnings": []
+      "ok": false,
+      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
     },
     {
       "monitor": "Mid-Year Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2026",
-      "url": "https://www.unhcr.org/us/mid-year-trends",
-      "method": "direct-heading",
-      "warnings": []
+      "ok": false,
+      "error": "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends | direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
     },
     {
       "monitor": "Human Development Report",
@@ -427,14 +408,12 @@
     {
       "monitor": "IMF discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
-      "new_candidates": 0,
+      "ok": true,
+      "candidates": 5,
+      "new_candidates": 3,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications"
-      ]
+      "warnings": []
     },
     {
       "monitor": "World Bank discovery",
@@ -462,10 +441,10 @@
       "monitor": "BIS discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 5,
-      "new_candidates": 5,
+      "candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
-      "queued": 1,
+      "queued": 0,
       "warnings": []
     },
     {
@@ -473,7 +452,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 20,
-      "new_candidates": 0,
+      "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -482,7 +461,7 @@
       "monitor": "WTO discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 1,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -502,11 +481,13 @@
       "monitor": "World Economic Forum discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 15,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.weforum.org/publications/: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/"
+      ]
     },
     {
       "monitor": "Munich Security Conference discovery",
@@ -522,8 +503,8 @@
       "monitor": "SIPRI discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 12,
-      "new_candidates": 0,
+      "candidates": 11,
+      "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -582,6 +563,7 @@
       "suppressed": 0,
       "queued": 0,
       "warnings": [
+        "reader https://www.mckinsey.com/capabilities/tech-and-ai/our-insights: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://www.mckinsey.com/capabilities/tech-and-ai/our-insights",
         "direct https://www.mckinsey.com/capabilities/tech-and-ai/our-insights: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=22)"
       ]
     },
@@ -683,8 +665,8 @@
     {
       "monitor": "IOM discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 16,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -701,7 +683,8 @@
       "suppressed": 0,
       "queued": 0,
       "warnings": [
-        "direct https://www.unhcr.org/us/publications: 404 Client Error: Not Found for url: https://www.unhcr.org/us/publications"
+        "direct https://www.unhcr.org/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/publications",
+        "direct https://www.unhcr.org/us/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications"
       ]
     },
     {
@@ -739,12 +722,14 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 3,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     {
       "monitor": "V-Dem Institute discovery",
@@ -1025,8 +1010,8 @@
     {
       "monitor": "ACLED discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -1131,8 +1116,8 @@
     {
       "monitor": "International AI Safety Report discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 5,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
