@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-15T15:24:38.783827Z",
+  "last_checked": "2026-12-16T09:30:10.364812Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 32,
-    "failed": 13,
+    "ok": 36,
+    "failed": 9,
     "total": 45
   },
   "discovery": {
-    "ok": 35,
-    "failed": 40,
+    "ok": 36,
+    "failed": 39,
     "total": 75
   },
   "monitors": [
@@ -64,8 +64,13 @@
     {
       "monitor": "OECD Economic Outlook",
       "kind": "series",
-      "ok": false,
-      "error": "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
+      "ok": true,
+      "latest": "December 2026",
+      "url": "https://www.oecd.org/en/topics/economic-outlook.html",
+      "method": "reader-block",
+      "warnings": [
+        "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
+      ]
     },
     {
       "monitor": "Annual Economic Report",
@@ -79,15 +84,11 @@
     {
       "monitor": "Trade and Development Report",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
-      "url": "https://unctad.org/publication/trade-and-development-report-2025",
-      "warnings": [
-        "direct https://unctad.org/topic/macroeconomics/trade-development-report: 403 Client Error: Forbidden for url: https://unctad.org/topic/macroeconomics/trade-development-report",
-        "direct https://unctad.org/publication/trade-and-development-report-2025: 403 Client Error: Forbidden for url: https://unctad.org/publication/trade-and-development-report-2025",
-        "direct https://unctad.org/publications: 403 Client Error: Forbidden for url: https://unctad.org/publications",
-        "direct https://unctad.org/unctad-publications: 403 Client Error: Forbidden for url: https://unctad.org/unctad-publications"
-      ]
+      "ok": true,
+      "latest": "2026",
+      "url": "https://unctad.org/publication/trade-and-development-report-2026",
+      "method": "direct-link",
+      "warnings": []
     },
     {
       "monitor": "Global Trade Outlook and Statistics",
@@ -109,8 +110,8 @@
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.weforum.org/publications/global-risks-report-2026/",
-      "method": "reader-block",
+      "url": "https://www.weforum.org/publications/global-risks-report-2026",
+      "method": "reader-link",
       "warnings": []
     },
     {
@@ -287,14 +288,20 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": false,
-      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
+      "ok": true,
+      "latest": "2025",
+      "url": "https://www.unhcr.org/media/global-trends-report-2025",
+      "method": "direct-title",
+      "warnings": []
     },
     {
       "monitor": "Mid-Year Trends",
       "kind": "series",
-      "ok": false,
-      "error": "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends | direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
+      "ok": true,
+      "latest": "2026",
+      "url": "https://www.unhcr.org/us/mid-year-trends",
+      "method": "direct-heading",
+      "warnings": []
     },
     {
       "monitor": "Human Development Report",
@@ -346,9 +353,11 @@
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.unesco.org/gem-report/en/articles/dialogue-2026-gem-report-comparative-and-international-education-community-oxford-university",
-      "method": "direct-link",
-      "warnings": []
+      "url": "https://www.unesco.org/gem-report/equity-and-access",
+      "method": "reader-link",
+      "warnings": [
+        "direct https://www.unesco.org/gem-report/en/publication/equity-and-access: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     {
       "monitor": "Global Multidimensional Poverty Index",
@@ -424,8 +433,7 @@
       "suppressed": 0,
       "queued": 0,
       "warnings": [
-        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications",
-        "direct https://www.elibrary.imf.org/: 405 Client Error: Not Allowed for url: https://www.elibrary.imf.org/"
+        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications"
       ]
     },
     {
@@ -454,30 +462,27 @@
       "monitor": "BIS discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 2,
+      "candidates": 5,
+      "new_candidates": 5,
+      "suppressed": 0,
+      "queued": 1,
+      "warnings": []
+    },
+    {
+      "monitor": "UNCTAD discovery",
+      "kind": "discovery",
+      "ok": true,
+      "candidates": 20,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
     },
     {
-      "monitor": "UNCTAD discovery",
-      "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
-      "new_candidates": 0,
-      "suppressed": 0,
-      "queued": 0,
-      "warnings": [
-        "direct https://unctad.org/publications: 403 Client Error: Forbidden for url: https://unctad.org/publications",
-        "direct https://unctad.org/unctad-publications: 403 Client Error: Forbidden for url: https://unctad.org/unctad-publications"
-      ]
-    },
-    {
       "monitor": "WTO discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 4,
+      "candidates": 1,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -496,14 +501,12 @@
     {
       "monitor": "World Economic Forum discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 15,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.weforum.org/publications/: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/"
-      ]
+      "warnings": []
     },
     {
       "monitor": "Munich Security Conference discovery",
@@ -520,7 +523,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 12,
-      "new_candidates": 2,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -564,7 +567,7 @@
       "monitor": "Georgetown CSET discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 8,
+      "candidates": 7,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -672,7 +675,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 28,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -698,8 +701,7 @@
       "suppressed": 0,
       "queued": 0,
       "warnings": [
-        "direct https://www.unhcr.org/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/publications",
-        "direct https://www.unhcr.org/us/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications"
+        "direct https://www.unhcr.org/us/publications: 404 Client Error: Not Found for url: https://www.unhcr.org/us/publications"
       ]
     },
     {
@@ -819,7 +821,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 1,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -983,8 +985,8 @@
     {
       "monitor": "CSIS discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 1,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
