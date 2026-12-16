@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-16T01:07:28.082592+00:00",
+  "last_checked": "2026-12-16T15:57:19.650513+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -537,6 +537,28 @@
       "checked": "2026-12-16T01:07:28.082592+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "35e431a7c5f14b": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/annual-report-1941",
+      "pdf_url": "https://www.bis.org/publications/annual-report-1941.pdf",
+      "pages": [
+        3,
+        20,
+        195
+      ],
+      "summary": "The Bank for International Settlements reported significant growth in deposits from central banks, rising from 469.9 million Swiss gold francs to 495.8 million by March 1941, despite ongoing international tensions. Profits were used to fund a 6% dividend, with 5% allocated to the Legal Reserve. Food imports faced challenges due to Soviet acquisitions, crop failures, and decreased animal populations, affecting both production and exports.",
+      "checked": "2026-12-16T15:57:19.650513+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "4354ce4d48c959": {
+      "status": "unavailable",
+      "checked": "2026-12-16T15:57:19.650513+00:00",
+      "reason": "HTTPSConnectionPool(host='www.bis.org', port=443): Read timed out.",
+      "report_url": "https://www.bis.org/publications/annual-report-1942",
       "pipeline_version": 4
     }
   }
