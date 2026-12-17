@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-17T09:51:14.441063Z",
+  "last_checked": "2026-12-17T19:45:02.733916Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
@@ -8,6 +8,21 @@
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "a42ae2b747b414",
+      "date": "2026-12-17",
+      "date_kind": "detection",
+      "detected_date": "2026-12-17",
+      "category": "Health, Food & Education",
+      "source": "WHO",
+      "title": "Comparison of the World Health Organization (WHO) Child Growth Standards and the National Center for Health Statistics/WHO international growth reference: implications for child health programmes.",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://www.who.int/comparison-of-the-world-health-organization-(who)-child-growth-standards-and-the-national-center-for-health-statistics-who-international-growth-reference--implications-for-child-health-programmes",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "who"
+    },
     {
       "id": "c81e0d390360a9",
       "date": "2026-12-17",
