@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-16T15:57:19.650513+00:00",
+  "last_checked": "2026-12-17T11:39:38.977996+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -559,6 +559,35 @@
       "checked": "2026-12-16T15:57:19.650513+00:00",
       "reason": "HTTPSConnectionPool(host='www.bis.org', port=443): Read timed out.",
       "report_url": "https://www.bis.org/publications/annual-report-1942",
+      "pipeline_version": 4
+    },
+    "c81e0d390360a9": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/other-publications/information-manipulation-interference-and-warfare-lessons-georgia-and-ukraine",
+      "pdf_url": "https://www.sipri.org/file/15780/download?token=NusWoJul",
+      "pages": [
+        7,
+        8
+      ],
+      "summary": "The report discusses how Russia uses information manipulation and interference to undermine democratic processes and threaten national sovereignty, particularly in Georgia and Ukraine. These activities are seen as part of a broader strategy to destabilize the European Union and NATO member states. Key findings include:\n\n- Russia employs a multifaceted approach involving various actors, including government officials, intelligence agencies, and private entities, to manipulate information and support its military objectives.\n\n- In both Georgia and Ukraine, Russia's information manipulation and interference have been closely linked to military aggression, posing significant threats to democratic integrity and regional security.\n\n- Georgia exemplifies the early application of Russian informational threats during the 2008 conflict, leading to subsequent strategic adaptations. Despite democratic backsliding, Georgia remains resilient in its information environment.\n\n- Ukraine faces persistent Russian information manipulation, exacerbated by the ongoing war.",
+      "checked": "2026-12-17T11:39:38.977996+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "1d334214ea918e": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/annual-report-1945",
+      "pdf_url": "https://www.bis.org/publications/annual-report-1945.pdf",
+      "pages": [
+        4,
+        21,
+        163
+      ],
+      "summary": "The report covers various economic aspects including foreign exchange rates, payment agreements, and international trade. It highlights significant changes in gold prices and production, noting South Africa's increased reliance on gold exports and its role in repaying war debts. The report also discusses labor force utilization and economic conditions in New Zealand, Australia, and South Africa. Notably, it mentions the Board of Directors, including notable figures like Ernst Weber, Baron Brinckl, and Maurizio Rooth, though it notes that the German and Japanese memberships were pending legal clarification. Additionally, it outlines the Bank's operations and the surplus allocation.\n\n- Significant fluctuations in gold prices and production are noted, particularly in South Africa's case.\n- Labor force utilization varies significantly among countries, with New Zealand requiring only 28% of its workforce for food production and export.",
+      "checked": "2026-12-17T11:39:38.977996+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
     }
   }
