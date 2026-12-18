@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-17T11:39:38.977996+00:00",
+  "last_checked": "2026-12-18T11:16:43.646425+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -586,6 +586,35 @@
       ],
       "summary": "The report covers various economic aspects including foreign exchange rates, payment agreements, and international trade. It highlights significant changes in gold prices and production, noting South Africa's increased reliance on gold exports and its role in repaying war debts. The report also discusses labor force utilization and economic conditions in New Zealand, Australia, and South Africa. Notably, it mentions the Board of Directors, including notable figures like Ernst Weber, Baron Brinckl, and Maurizio Rooth, though it notes that the German and Japanese memberships were pending legal clarification. Additionally, it outlines the Bank's operations and the surplus allocation.\n\n- Significant fluctuations in gold prices and production are noted, particularly in South Africa's case.\n- Labor force utilization varies significantly among countries, with New Zealand requiring only 28% of its workforce for food production and export.",
       "checked": "2026-12-17T11:39:38.977996+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "a42ae2b747b414": {
+      "status": "ready",
+      "report_url": "https://www.who.int/comparison-of-the-world-health-organization-(who)-child-growth-standards-and-the-national-center-for-health-statistics-who-international-growth-reference--implications-for-child-health-programmes",
+      "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A5C0C8A7DB9FAA20E933E882C7059007/S1368980006001534a.pdf/comparison-of-the-world-health-organization-who-child-growth-standards-and-the-national-center-for-health-statisticswho-international-growth-reference-implications-for-child-health-programmes.pdf",
+      "pages": [
+        3,
+        4,
+        6
+      ],
+      "summary": "The WHO Child Growth Standards show higher prevalence of underweight and wasting in infants compared to the National Center for Health Statistics (NCHS) reference, especially during the first six months of life. These differences are attributed to the composition of the study populations and measurement intervals. The WHO standards indicate a higher prevalence of overweight in the Dominican Republic, suggesting a more positive growth trajectory. However, the WHO standards also suggest an increase in stunting and wasting rates throughout childhood when compared to the NCHS reference, indicating a need for caution in interpreting growth data. The WHO standards offer expanded charts to facilitate assessments in specific nutritional contexts, such as assessing stunted newborns or tall 2-year-olds.",
+      "checked": "2026-12-18T11:16:43.646425+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "2b32746eef644c": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/partner-publications/climate-peace-and-security-fact-sheet-syria-2026",
+      "pdf_url": "https://www.sipri.org/file/15763/download?token=bm570TSr",
+      "pages": [
+        3,
+        4
+      ],
+      "summary": "Overview: The 2026 fact sheet highlights ongoing climate-related challenges in Syria, including water scarcity, drought, and flooding, which exacerbate existing tensions and conflicts. Localized violence persists, driven by both armed groups and climate stressors, leading to displacement and economic hardship. Climate impacts, such as soil contamination by explosive ordnance, further hinder recovery efforts. Governance issues, including power concentration and marginalization of certain groups, pose significant risks to reconstruction. The UN and international partners emphasize the need for inclusive decision-making and equitable climate adaptation initiatives to mitigate security risks.\n\n• Climate Stressors: Intense competition over limited water resources due to drought has led to community tensions and conflicts, particularly in areas like Rif Damascus. Flooding events, such as those in the Euphrates River Basin, have displaced populations and disrupted humanitarian aid, highlighting the vulnerability of communities to climate-induced disasters.",
+      "checked": "2026-12-18T11:16:43.646425+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
