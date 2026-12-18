@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-17T11:16:23.881339+00:00",
+  "last_checked": "2026-12-18T10:48:45.408700+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -192,14 +192,14 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/-/media/files/publications/weo/2026/october, HTTPError: 403 Client Error: Forbidden for url:",
       "report_url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
-      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
       "pipeline_version": 4
     },
     "c6ddf01f53a3ab": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/74971059-e7f6-427f-9c9d-fc1da1dcba80/content",
       "report_url": "https://www.who.int/publications/i/item/B09982",
-      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
       "pipeline_version": 4
     },
     "2d66dc5604c0c0": {
@@ -253,7 +253,7 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/1c3f1876-1d44-44ec-8207-cd565ba3a7b4/content",
       "report_url": "https://www.who.int/publications/i/item/9789240126343",
-      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
       "pipeline_version": 4
     },
     "bdf2833a48ad4c": {
@@ -270,7 +270,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Scaling-domestic-bi",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Scaling-domestic-biogas-to-meet-cooking-energy-demand-and-climate-ambitions",
-      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
       "pipeline_version": 4
     },
     "2eae81c5fbbcda": {
@@ -767,7 +767,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/migration-policy-insights-20",
       "report_url": "https://publications.iom.int/books/migration-policy-insights-2025-focus-evidence-impact-strengthening-trust-migration-governance",
-      "checked": "2026-12-04T05:35:33.372893+00:00",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
       "pipeline_version": 4
     },
     "2061398d89ac10": {
@@ -1073,14 +1073,14 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/global-saving-and-investin",
       "report_url": "https://www.weforum.org/publications/global-saving-and-investing-report",
-      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
       "pipeline_version": 4
     },
     "3d2a9020eacb81": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/framework-analysing-climate-",
       "report_url": "https://publications.iom.int/books/framework-analysing-climate-mobility-global-north-focus-mountain-regions-and-switzerland",
-      "checked": "2026-12-09T18:27:37.035463+00:00",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
       "pipeline_version": 4
     },
     "460e3cc2b89bf2": {
@@ -1104,7 +1104,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.gold.org/download/file/21475/Gold_Outlook_2027.pdf, HTTPError: 403 Client Error: Forbidden for url: ",
       "report_url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
-      "checked": "2026-12-10T20:15:49.461674+00:00",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
       "pipeline_version": 4
     },
     "e1362cac23acd6": {
@@ -1290,6 +1290,20 @@
       "pdf_url": "https://www.bis.org/publications/annual-report-1945.pdf",
       "report_url": "https://www.bis.org/publications/annual-report-1945",
       "checked": "2026-12-17T11:16:23.881339+00:00",
+      "pipeline_version": 4
+    },
+    "a42ae2b747b414": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A5C0C8A7DB9FAA20E933E882C7059007/S1368980006001534a.pdf/comparison-of-the-world-health-organization-who-child-growth-standards-and-the-national-center-for-health-statisticswho-international-growth-reference-implications-for-child-health-programmes.pdf",
+      "report_url": "https://www.who.int/comparison-of-the-world-health-organization-(who)-child-growth-standards-and-the-national-center-for-health-statistics-who-international-growth-reference--implications-for-child-health-programmes",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
+      "pipeline_version": 4
+    },
+    "e66c7606c5e51c": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/regional-migration-governanc",
+      "report_url": "https://publications.iom.int/books/regional-migration-governance-middle-east-and-north-africa-mapping-report-2025",
+      "checked": "2026-12-18T10:48:45.408700+00:00",
       "pipeline_version": 4
     }
   }
