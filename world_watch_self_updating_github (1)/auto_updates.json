@@ -1,13 +1,28 @@
 {
-  "last_checked": "2026-12-18T00:35:35.852751Z",
+  "last_checked": "2026-12-18T09:36:42.837607Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 0,
+  "new_items_this_run": 1,
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "e66c7606c5e51c",
+      "date": "2026-12-18",
+      "date_kind": "detection",
+      "detected_date": "2026-12-18",
+      "category": "Demography & Society",
+      "source": "IOM",
+      "title": "Regional Migration Governance in the Middle East and North Africa: Mapping report 2025",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://publications.iom.int/books/regional-migration-governance-middle-east-and-north-africa-mapping-report-2025",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "iom"
+    },
     {
       "id": "a42ae2b747b414",
       "date": "2026-12-17",
