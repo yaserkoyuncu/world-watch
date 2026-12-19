@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-19T14:59:30.166091Z",
+  "last_checked": "2026-12-19T19:06:55.648683Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 33,
-    "failed": 12,
+    "ok": 32,
+    "failed": 13,
     "total": 45
   },
   "discovery": {
-    "ok": 32,
-    "failed": 43,
+    "ok": 35,
+    "failed": 40,
     "total": 75
   },
   "monitors": [
@@ -179,8 +179,10 @@
       "ok": true,
       "latest": "2026",
       "url": "https://kpmg.com/content/dam/kpmgsites/uk/pdf/2026/01/global-tech-report-2026.pdf",
-      "method": "reader-link",
-      "warnings": []
+      "method": "direct-link",
+      "warnings": [
+        "reader https://kpmg.com/uk/en/insights/technology/kpmg-global-tech-report.html: 403 Client Error: Forbidden for url: https://r.jina.ai/https://kpmg.com/uk/en/insights/technology/kpmg-global-tech-repor"
+      ]
     },
     {
       "monitor": "Global Innovation Index",
@@ -250,7 +252,7 @@
       "ok": true,
       "latest": "2025",
       "url": "https://globalcarbonbudget.org/gcb-2025/",
-      "method": "reader-block",
+      "method": "direct-title",
       "warnings": []
     },
     {
@@ -285,20 +287,14 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2025",
-      "url": "https://www.unhcr.org/media/global-trends-report-2025",
-      "method": "direct-title",
-      "warnings": []
+      "ok": false,
+      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
     },
     {
       "monitor": "Mid-Year Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2026",
-      "url": "https://www.unhcr.org/us/mid-year-trends",
-      "method": "direct-heading",
-      "warnings": []
+      "ok": false,
+      "error": "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends | direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
     },
     {
       "monitor": "Human Development Report",
@@ -406,12 +402,11 @@
     {
       "monitor": "Corruption Perceptions Index",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
-      "url": "https://www.transparency.org/en/cpi/2025",
-      "warnings": [
-        "direct https://www.transparency.org/en/cpi/2025: 403 Client Error: Forbidden for url: https://www.transparency.org/en/cpi/2025"
-      ]
+      "ok": true,
+      "latest": "2025",
+      "url": "https://www.transparency.org/en/press/corruption-perceptions-index-2025-decline-leadership-undermining-global-fight",
+      "method": "reader-link",
+      "warnings": []
     },
     {
       "monitor": "World Press Freedom Index",
@@ -431,7 +426,8 @@
       "suppressed": 0,
       "queued": 0,
       "warnings": [
-        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications"
+        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications",
+        "direct https://www.elibrary.imf.org/: 405 Client Error: Not Allowed for url: https://www.elibrary.imf.org/"
       ]
     },
     {
@@ -461,7 +457,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 1,
-      "new_candidates": 0,
+      "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -483,7 +479,7 @@
       "monitor": "WTO discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 1,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -502,12 +498,14 @@
     {
       "monitor": "World Economic Forum discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 15,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.weforum.org/publications/: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/"
+      ]
     },
     {
       "monitor": "Munich Security Conference discovery",
@@ -702,7 +700,8 @@
       "suppressed": 0,
       "queued": 0,
       "warnings": [
-        "direct https://www.unhcr.org/us/publications: 404 Client Error: Not Found for url: https://www.unhcr.org/us/publications"
+        "direct https://www.unhcr.org/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/publications",
+        "direct https://www.unhcr.org/us/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications"
       ]
     },
     {
@@ -740,14 +739,12 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 3,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ]
+      "warnings": []
     },
     {
       "monitor": "V-Dem Institute discovery",
@@ -824,14 +821,12 @@
     {
       "monitor": "Vanguard discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 1,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html: 403 Client Error: Forbidden for url: https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html"
-      ]
+      "warnings": []
     },
     {
       "monitor": "BlackRock Investment Institute discovery",
@@ -1032,8 +1027,8 @@
     {
       "monitor": "ACLED discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -1138,8 +1133,8 @@
     {
       "monitor": "International AI Safety Report discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 5,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,

@@ -1,10 +1,10 @@
 {
-  "last_checked": "2026-12-19T14:59:30.166091Z",
+  "last_checked": "2026-12-19T19:06:55.648683Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 0,
+  "new_items_this_run": 1,
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
@@ -24,6 +24,21 @@
       "edition": "October 2026",
       "previous_edition": "April 2026",
       "confidence": "high"
+    },
+    {
+      "id": "a0966487d05995",
+      "date": "2026-12-19",
+      "date_kind": "detection",
+      "detected_date": "2026-12-19",
+      "category": "Economy & Political Economy",
+      "source": "BIS",
+      "title": "Publication 11 Jul 2022 Options for access to and interoperability of CBDCs for cross-border payments Joint report to the G20 by the Bank for International Settlements' Committee on Payments and Market Infrastructures, the BIS...",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://www.bis.org/publications/options-access-and-interoperability-cbdcs-cross-border-payments",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "bis"
     },
     {
       "id": "5449a736ac3b8c",
