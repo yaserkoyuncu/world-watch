@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-18T11:16:43.646425+00:00",
+  "last_checked": "2026-12-19T10:45:19.864094+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -617,6 +617,36 @@
       "checked": "2026-12-18T11:16:43.646425+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "5449a736ac3b8c": {
+      "status": "ready",
+      "report_url": "https://www.sipri.org/publications/2026/eu-non-proliferation-and-disarmament-papers/3d-printed-ammunition-technical-feasibility-and-eu-policy-challenges",
+      "pdf_url": "https://www.sipri.org/sites/default/files/2026-12/eunpdc_no_103.pdf",
+      "pages": [
+        3,
+        8,
+        12
+      ],
+      "summary": "The report finds that while the technical feasibility of 3D-printed ammunition is feasible, concerns lie in the spread of knowledge through open-source platforms and decentralized networks. Legal frameworks vary significantly across EU member states, leading to inconsistencies in how digital blueprints and component acquisitions are regulated. Recent legislative efforts in some countries, such as criminalizing preparatory activities, offer potential precedents for strengthening legal protections. Future policy recommendations should focus on updating operational guidelines and forensic practices to address evolving AM technologies and ensure better detection and investigation of 3D-printed ammunition. Existing EU cooperation forums, like EMPACT, and international instruments, such as the GFA, provide valuable references for addressing the security implications of additive manufacturing.\n\n- Open-source platforms facilitate the gradual diffusion of technical knowledge, posing challenges to regulatory efforts.",
+      "checked": "2026-12-19T10:45:19.864094+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "ce166deef3fb23": {
+      "status": "ready",
+      "report_url": "https://www.who.int/publications/i/item/9789240080737",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/23e2eb5c-a043-4d6e-b38b-fed350da6fe7/content",
+      "pages": [
+        18,
+        19,
+        20
+      ],
+      "summary": "The report emphasizes the urgent need for reform in mental health legislation to align with human rights standards, particularly the Convention on the Rights of Persons with Disabilities (CRPD). It highlights that existing laws often fail to address social determinants of mental health, leading to discrimination and human rights violations. Key recommendations include promoting person-centred and community-based services, challenging stigma, and eliminating coercive practices. The Guidance provides a checklist for evaluating legislation against a rights-based approach, focusing on areas like equality, legal capacity, informed consent, and community-based care. It advocates for a shift away from a biomedical paradigm towards a support paradigm that prioritizes individual autonomy and community inclusion.",
+      "checked": "2026-12-19T10:45:19.864094+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
     }
   }
