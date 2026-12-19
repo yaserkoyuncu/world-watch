@@ -1,13 +1,30 @@
 {
-  "last_checked": "2026-12-18T19:45:46.511133Z",
+  "last_checked": "2026-12-19T00:29:41.814510Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 2,
-  "new_flagship_editions_this_run": 0,
+  "new_items_this_run": 1,
+  "new_flagship_editions_this_run": 1,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "b76b7cd057e21e",
+      "date": "2026-12-19",
+      "date_kind": "detection",
+      "detected_date": "2026-12-19",
+      "category": "Economy & Political Economy",
+      "source": "IMF",
+      "title": "Fiscal Monitor — October 2026",
+      "summary": "Edition-aware monitor detected a newer Fiscal Monitor: October 2026, replacing April 2026.",
+      "url": "https://www.imf.org/en/publications/fm/issues/2026/10/05/fiscal-monitor-october-2026",
+      "type": "Major flagship update",
+      "automatic": true,
+      "series_id": "imf_fiscal",
+      "edition": "October 2026",
+      "previous_edition": "April 2026",
+      "confidence": "high"
+    },
     {
       "id": "5449a736ac3b8c",
       "date": "2026-12-18",
@@ -1917,23 +1934,6 @@
       "discovery_source": "who",
       "date_kind": "detection",
       "detected_date": "2026-11-04"
-    },
-    {
-      "id": "b76b7cd057e21e",
-      "date": "2026-11-02",
-      "category": "Economy & Political Economy",
-      "source": "IMF",
-      "title": "Fiscal Monitor — October 2026",
-      "summary": "Edition-aware monitor detected a newer Fiscal Monitor: October 2026, replacing April 2026.",
-      "url": "https://www.imf.org/en/publications/fm/issues/2026/10/05/fiscal-monitor-october-2026",
-      "type": "Major flagship update",
-      "automatic": true,
-      "series_id": "imf_fiscal",
-      "edition": "October 2026",
-      "previous_edition": "April 2026",
-      "confidence": "high",
-      "date_kind": "detection",
-      "detected_date": "2026-11-02"
     },
     {
       "id": "e5208877a4e58e",
