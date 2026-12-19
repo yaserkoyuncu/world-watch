@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-18T10:48:45.408700+00:00",
+  "last_checked": "2026-12-19T10:19:47.992564+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -34,7 +34,7 @@
       "status": "pdf_only",
       "pdf_url": "https://data.consilium.europa.eu/doc/document/ST-12388-2025-INIT/en/pdf",
       "report_url": "https://commission.europa.eu/strategy-and-policy/strategic-foresight/2025-strategic-foresight-report_en",
-      "checked": "2026-12-11T21:26:41.025237+00:00",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_9": {
@@ -141,7 +141,7 @@
       "status": "unavailable",
       "reason": "ValueError: file exceeds pilot size limit, ValueError: PDF title or edition could not be matched",
       "report_url": "https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report",
-      "checked": "2026-12-11T21:26:41.025237+00:00",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
       "pipeline_version": 4
     },
     "4840927b368056": {
@@ -277,21 +277,21 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Powering-healthcare",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Powering-healthcare-with-renewable-energy-Lessons-for-developing-countries",
-      "checked": "2026-12-11T21:26:41.025237+00:00",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
       "pipeline_version": 4
     },
     "14db10a820a444": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Solutions-for-build",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Solutions-for-building-a-new-power-system-The-role-of-grids-storage-and-hydropower-ZH",
-      "checked": "2026-12-11T21:26:41.025237+00:00",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
       "pipeline_version": 4
     },
     "0339358921b6ff": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Solutions-for-build",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Solutions-for-building-a-new-power-system-The-role-of-grids-storage-and-hydropower",
-      "checked": "2026-12-11T21:26:41.025237+00:00",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
       "pipeline_version": 4
     },
     "cee22595bf3480": {
@@ -328,14 +328,14 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/726b4727-ac22-432d-96e7-563210b8fb32/content",
       "report_url": "https://www.who.int/publications/i/item/9789240126480",
-      "checked": "2026-12-11T21:26:41.025237+00:00",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
       "pipeline_version": 4
     },
     "a02aa84f8b27fb": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/b4805598-aacb-4d78-a46d-c748542a962f/content",
       "report_url": "https://www.who.int/publications/i/item/B09875",
-      "checked": "2026-12-11T21:26:41.025237+00:00",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
       "pipeline_version": 4
     },
     "a1073751e11099": {
@@ -726,7 +726,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html",
       "report_url": "https://www.oecd.org/en/topics/economic-outlook.html",
-      "checked": "2026-12-11T21:26:41.025237+00:00",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
       "pipeline_version": 4
     },
     "f378471be8148a": {
@@ -1304,6 +1304,20 @@
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://publications.iom.int/books/regional-migration-governanc",
       "report_url": "https://publications.iom.int/books/regional-migration-governance-middle-east-and-north-africa-mapping-report-2025",
       "checked": "2026-12-18T10:48:45.408700+00:00",
+      "pipeline_version": 4
+    },
+    "5449a736ac3b8c": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.sipri.org/sites/default/files/2026-12/eunpdc_no_103.pdf",
+      "report_url": "https://www.sipri.org/publications/2026/eu-non-proliferation-and-disarmament-papers/3d-printed-ammunition-technical-feasibility-and-eu-policy-challenges",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "pipeline_version": 4
+    },
+    "ce166deef3fb23": {
+      "status": "pdf_only",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/23e2eb5c-a043-4d6e-b38b-fed350da6fe7/content",
+      "report_url": "https://www.who.int/publications/i/item/9789240080737",
+      "checked": "2026-12-19T10:19:47.992564+00:00",
       "pipeline_version": 4
     }
   }
