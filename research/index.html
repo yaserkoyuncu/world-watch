@@ -2,13 +2,13 @@
 <style>
 *{box-sizing:border-box}body{--bg:#0b0e14;--panel:#121722;--edge:#273146;--ink:#f1f5fb;--dim:#a2afc3;--blue:#86baff;--mint:#79deb9;--accent:#1a2b44;margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,sans-serif}body.light{--bg:#f2f5fa;--panel:#fff;--edge:#ced8e5;--ink:#122034;--dim:#52617b;--blue:#185496;--mint:#097153;--accent:#dfecff}
 main{width:min(1390px,94%);margin:auto;padding:24px 0}header,.row,nav,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{margin-bottom:22px}b{font-weight:650}h1{font-size:25px;margin:0;letter-spacing:-1px}small,.sub{color:var(--dim);font-size:12px}button,select,input,a{color:inherit;font:inherit}button,select,input{background:var(--panel);border:1px solid var(--edge);border-radius:9px;padding:9px 12px;min-width:0;max-width:100%}a{color:var(--blue);text-decoration:none}button,select,summary{cursor:pointer}button:hover,select:hover,.on{color:var(--blue);border-color:var(--blue);background:var(--accent)}a:hover{text-decoration:underline}.push{margin-left:auto}nav{border-bottom:1px solid var(--edge);padding-bottom:15px;margin-bottom:20px}nav button{font-weight:600}#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:21px}#stats div,article,details{background:var(--panel);border:1px solid var(--edge);padding:16px 20px;border-radius:13px}strong{display:block;font-size:26px;letter-spacing:-1px}.layout{display:grid;grid-template-columns:248px 1fr;gap:24px}aside button{display:flex;justify-content:space-between;width:100%;text-align:left;border-color:transparent;background:transparent;align-items:center;font-size:13px;gap:8px}aside small{padding-left:12px;letter-spacing:1.5px}aside{min-width:0}section{min-width:0}#q{flex:1 1 235px}#count{margin:15px 0;color:var(--dim)}article{margin-bottom:11px;overflow-wrap:anywhere}h2{margin:9px 0 6px;font-size:19px;font-weight:600;line-height:1.32;letter-spacing:-.3px}h2 a{color:var(--ink)}.j{color:var(--blue);font-weight:600}.badge{font-size:12px;padding:3px 7px;background:var(--accent);border-radius:5px;color:var(--blue)}.mint{color:var(--mint)}footer{margin-top:14px}footer button{padding:5px 10px;font-size:13px}details{margin:12px 0;color:var(--dim)}summary{color:var(--ink)}.logo{color:var(--mint)}#more{display:block;margin:15px auto}#more[hidden]{display:none}#status{font-size:12px;color:var(--dim)}@media(max-width:800px){.layout{display:block}#stats{grid-template-columns:repeat(2,1fr);gap:7px}#stats div,article{padding:12px}aside{display:flex;overflow:auto;margin-bottom:12px}aside button{white-space:nowrap;width:auto}aside small:first-child{display:none}h2{font-size:17px}header{gap:7px}#status{order:5;width:100%}nav{gap:6px}button,select{padding:8px;font-size:13px}.row{gap:6px}h1{font-size:22px}}
-</style>
+.record,#watch{padding:16px 0;margin-top:12px;border-top:1px solid var(--edge);line-height:1.7}.record p{max-width:82ch}#watch{margin:0 0 20px;border:1px solid var(--edge);border-radius:12px;background:var(--panel);padding:16px}#watch p{color:var(--dim);max-width:82ch}#term{flex:1 1 200px}#chips{margin-top:12px}#chips button{overflow-wrap:anywhere}.why{margin-top:10px;color:var(--mint);font-size:13px}</style>
 <main><header><svg class="logo" width="42" height="42" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2"><circle cx="20" cy="20" r="16"/><path d="M31 31l10 10M10 24l7-7 6 5 7-10"/><circle cx="30" cy="12" r="2" fill="currentColor"/></svg><div><h1>Research Watch</h1><small>Social sciences & research methods</small></div><span class="push" id="status">Loading publications…</span><button onclick="refresh()">Refresh</button><button aria-label="Switch theme" onclick="localStorage.rwLight=document.body.classList.toggle('light')">◐</button></header>
 <div id="stats"></div><nav id="tabs"></nav>
-<div class="layout"><aside id="fields"></aside><section>
+<div id="watch" hidden><b>Follow researchers and topics</b><p>Match new and recent papers in this feed by author name, ORCID or title phrase. Use a surname for broader coverage or ORCID for precision when supplied. Matches also move up in Recommended. Your choices stay in this browser.</p><form class="row" onsubmit="follow(event)"><select id="kind" aria-label="Follow by"><option>Author</option><option>ORCID</option><option>Title phrase</option></select><input id="term" required maxlength="120" placeholder="Name, ORCID or phrase" aria-label="Watch term"><button class="on">Follow</button></form><div id="feedback" role="status"></div><div id="chips" class="row"></div></div><div class="layout"><aside id="fields"></aside><section>
 <div class="row"><input type="search" id="q" placeholder="Search titles, journals, authors or DOI" aria-label="Search publications"><select id="index" aria-label="Citation index"><option value="">All indexes</option><option>SSCI</option><option>ESCI</option><option>SCIE</option><option>AHCI</option><option>Scopus</option><option>Unverified</option></select><select id="quart" aria-label="Quartile"><option value="">All quartiles</option><option>Q1</option><option>Q2</option><option>Q3</option><option>Q4</option><option>Unverified</option></select><select id="days" aria-label="Publication period"><option value="120">120 days</option><option value="30">30 days</option><option value="7">7 days</option><option value="1">Today</option></select></div>
 <div class="row" style="margin-top:10px"><label><input id="strict" type="checkbox"> Publisher JCR ranks only</label><label><input id="unread" type="checkbox"> Unread</label><button class="push" onclick="reset()">Reset filters</button></div>
-<details><summary>How to read the journal labels</summary><p>Index labels come from linked journal directory records checked 20 December 2026. Coverage can change. Scopus is displayed only where separately checked. Unverified means no matching record here.</p><p>JCR 2025 labels use the publisher’s category ranks divided by category size. ≈ indicates an approximate best quartile based on a third-party percentile, with no confirmed JCR year. It may differ by year, ties or category. Use the checkbox to exclude estimates. Check <a href="https://mjl.clarivate.com/" target="_blank">Master Journal List</a> and <a href="https://jcr.clarivate.com/" target="_blank">Journal Citation Reports</a> for formal evaluation.</p><p>Crossref supplies records from selected journals and title searches. The publication date is the earliest complete date supplied. Field matches and recommendations use journal and title rules. Saved papers and reading history stay in this browser.</p></details>
+<details><summary>How to read the journal labels</summary><p>Index labels are available for the initial 26 journals and come from linked journal directory records checked 20 December 2026. Coverage can change. Scopus is displayed only where separately checked. Unverified means no matching record here.</p><p>JCR 2025 labels use the publisher’s category ranks divided by category size. ≈ indicates an approximate best quartile based on a third-party percentile, with no confirmed JCR year. It may differ by year, ties or category. Use the checkbox to exclude estimates. Check <a href="https://mjl.clarivate.com/" target="_blank">Master Journal List</a> and <a href="https://jcr.clarivate.com/" target="_blank">Journal Citation Reports</a> for formal evaluation.</p><p>Crossref supplies records from selected journals and title searches. The publication date is the earliest complete date supplied. Field matches and recommendations use journal and title rules. Saved papers, followed terms and reading history stay in this browser. Opening Abstract & citations sends the DOI to Crossref. Counts are compared with the previous lookup on this device.</p></details>
 <div class="row"><div id="count"></div><button class="push" id="mark" onclick="markAll()">Mark results read</button></div><div id="list"></div><button id="more" onclick="limit+=30;draw()">Show more</button></section></div></main>
 <script>
 const $=id=>document.getElementById(id), esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
@@ -24,17 +24,65 @@ let [id,name,idx,rank,url]=m,b=publisher[id],q=b?'Q1':'Q'+(1+Number(rank<75)+Num
 if(id==='1047-1987')idx+=' Scopus'
 return {idx,q,b,label:'<a target="_blank" class="badge" href="https://wos-journal.info/journalid/'+url+'">'+idx+'</a>'+(b?'<a class="mint" target="_blank" href="https://www.cambridge.org/core/journals/'+b[0]+'">JCR 2025 · '+q+' · '+b[1]+'</a>':'<small>≈ '+q+' · Best percentile '+rank+'%</small>')}
 }
-function match(p){let m=metric(p);return (!$('index').value||m.idx.split(' ').includes($('index').value))&&(!$('quart').value||m.q===$('quart').value)&&(!$('strict').checked||m.b)&&[p.title,p.j,p.a,p.id].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase())}
-function score(p){return p.f.length+2*p.f.filter(i=>[1,3,5,7,12].includes(i)).length+3*Number(/language model|mixed.method|thematic synthesis|digital trace|survey experiment|causal inference/i.test(p.title))}
+function match(p){let m=metric(p);return (!$('index').value||m.idx.split(' ').includes($('index').value))&&(!$('quart').value||m.q===$('quart').value)&&(!$('strict').checked||m.b)&&norm([p.title,p.j,p.a,p.id,...(p.names||[]),...(p.orcids||[])].join(' ')).includes(norm($('q').value))}
+const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').trim()
+let watches=JSON.parse(localStorage.rwWatches||'[]')
+function reasons(p){
+ return watches.filter(w=>{
+  const values=w.type==='Author'?(p.names||[p.a]):w.type==='ORCID'?(p.orcids||[]):[p.title]
+  return values.some(v=>norm(v).includes(norm(w.value)))
+ })
+}
+function follow(e){
+ e.preventDefault()
+ let type=$('kind').value,value=$('term').value.trim()
+ if(type==='ORCID')value=value.replace(/^https?:\/\/orcid.org\//i,'')
+ if(!value)return
+ if(type==='ORCID'&&!/^\d{4}-\d{4}-\d{4}-\d{3}[\dx]$/i.test(value))return $('feedback').textContent='Use the ORCID format 0000-0000-0000-000X.'
+ if(!watches.some(w=>w.type===type&&norm(w.value)===norm(value)))watches.push({type,value})
+ $('term').value='';$('feedback').textContent='';updateWatches()
+}
+function updateWatches(){localStorage.rwWatches=JSON.stringify(watches);limit=30;draw()}
+function watchPanel(){
+ $('watch').hidden=view!==4
+ $('chips').innerHTML=watches.map((w,i)=>'<button onclick="watches.splice('+i+',1);updateWatches()">'+w.type+' · '+esc(w.value)+' ×</button>').join('')
+}
+const cache=new Map()
+async function inspectPaper(btn,i){
+ let panel=btn.closest('article').querySelector('.record'),p=results[i]
+ panel.hidden=!panel.hidden
+ btn.setAttribute('aria-expanded',!panel.hidden)
+ if(panel.hidden||panel.hasChildNodes())return
+ panel.textContent='Checking Crossref…'
+ try{
+ let data=cache.get(p.id)
+ if(!data){
+ const r=await fetch('https://api.crossref.org/works/'+encodeURIComponent(p.id),{signal:AbortSignal.timeout(15000)})
+ if(!r.ok)throw Error()
+ data=(await r.json()).message
+ cache.set(p.id,data)
+ }
+ let abstract=(data.abstract||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').replace(/^\s*abstract\s*/i,'').trim()
+ let count=data['is-referenced-by-count']
+ let previous=JSON.parse(localStorage.rwCounts||'{}'),old=previous[p.id],delta=old==null||count==null?0:count-old
+ if(count!=null){previous[p.id]=count;localStorage.rwCounts=JSON.stringify(previous)}
+ panel.innerHTML='<b>Crossref citations · '+(Number.isInteger(count)?count:'Unavailable')+(delta?' ('+(delta>0?'+':'')+delta+' since last check)':'')+'</b><p></p><small>Publisher metadata via Crossref · Citation coverage varies.</small>'
+ panel.querySelector('p').textContent=abstract||'No abstract deposited. Select the paper title to visit the publisher.'
+ }catch{panel.innerHTML='<span>Could not retrieve this record. </span><button>Retry</button>';panel.querySelector('button').onclick=()=>{panel.replaceChildren();panel.hidden=true;inspectPaper(btn,i)}}
+}
+
+function score(p){return 20*reasons(p).length+ p.f.length+2*p.f.filter(i=>[1,3,5,7,12].includes(i)).length+3*Number(/language model|mixed.method|thematic synthesis|digital trace|survey experiment|causal inference/i.test(p.title))}
 function draw(){
 if(!D)return
-let papers=view===2?Object.values(saved):D.papers
+watchPanel()
+let papers=view===2?Object.values(saved).map(p=>D.papers.find(r=>r.id===p.id)||p):D.papers
+if(view===4)papers=papers.filter(p=>reasons(p).length)
 let cutoff=new Date(Date.now()-($('days').value-1)*86400000).toISOString().slice(0,10)
 let filtered=papers.filter(p=>match(p)&&(!read.has(p.id)||!$('unread').checked)&&(p.d>=cutoff||view===2&&$('days').value==='120'))
-$('tabs').innerHTML=['Latest','Recommended','My list','Journals & sources'].map((s,i)=>'<button class="'+(view===i?'on':'')+'" onclick="view='+i+';limit=30;draw()">'+s+'</button>').join('')
+$('tabs').innerHTML=['Latest','Recommended','My list','Journals & sources','Following'].map((s,i)=>'<button class="'+(view===i?'on':'')+'" onclick="view='+i+';limit=30;draw()">'+s+'</button>').join('')
 $('stats').innerHTML=[[D.papers.length,'Publications'],[D.papers.filter(p=>p.d>=new Date(Date.now()-6*86400000).toISOString().slice(0,10)).length,'Published in 7 days'],[D.sources.filter(x=>x[1]).length,'Journals monitored'],[Object.keys(saved).length,'Saved papers']].map(([n,l])=>'<div><small>'+l+'</small><strong>'+n+'</strong></div>').join('')
 $('fields').innerHTML='<small>FIELDS</small>'+['All fields',...D.fields].map((n,i)=>'<button class="'+(field===i-1?'on':'')+'" onclick="field='+(i-1)+';limit=30;draw()">'+esc(n)+' <small>'+filtered.filter(p=>!i||p.f.includes(i-1)).length+'</small></button>').join('')
-results=filtered.filter(p=>field===-1||p.f.includes(field))
+results=filtered.filter(p=>(field===-1||p.f.includes(field)))
 if(view===1)results.sort((a,b)=>score(b)-score(a)||b.d.localeCompare(a.d))
 $('mark').hidden=view===3||!results.length
 $('more').hidden=view===3||results.length<=limit
@@ -43,16 +91,16 @@ let rows=D.sources.filter(([j,s])=>{let m=metrics.find(x=>x[0]===s);return match
 $('count').textContent=rows.length+' sources · counts from last check'
 $('list').innerHTML=rows.map(([j,s,n])=>{let name=metrics.find(x=>x[0]===s)?.[1]||j;return '<article><b>'+esc(name)+'</b><p class="sub">'+(s?'ISSN '+esc(s):'Title search')+' · '+(n===null?'Check failed':n+' matches')+'</p><div class="row">'+(s?metric({s,j:name}).label:'')+'</div></article>'}).join('')||'No matching sources.'
 return}
-$('count').textContent=results.length+' papers · '+(view===1?'Prioritizing methods, AI and cross-field matches':'Newest first')
-$('list').innerHTML=results.slice(0,limit).map((p,i)=>'<article><div class="row"><span class="j">'+esc(p.j)+'</span><small class="push">'+esc(p.d)+(read.has(p.id)?' · Read':'')+'</small></div><h2><a target="_blank" href="https://doi.org/'+esc(encodeURI(p.id))+'">'+esc(p.title)+' ↗</a></h2><div class="sub">'+esc(p.a)+'</div><div class="row" style="margin:12px 0">'+metric(p).label+'</div><footer><small>'+p.f.map(k=>esc(D.fields[k])).join(' · ')+'</small><button class="push" onclick="save('+i+')">'+(saved[p.id]?'★ Saved':'☆ Save')+'</button><button onclick="toggle('+i+')">'+(read.has(p.id)?'Unread':'Mark read')+'</button><button onclick="ris('+i+')">RIS ↓</button></footer></article>').join('')||'<article>No papers match this view. Try a wider date range or reset the filters.</article>'
+$('count').textContent=results.length+' papers · '+(view===1?'Watchlist matches, methods and cross-field papers':'Newest first')
+$('list').innerHTML=results.slice(0,limit).map((p,i)=>'<article><div class="row"><span class="j">'+esc(p.j)+'</span><small class="push">'+esc(p.d)+(read.has(p.id)?' · Read':'')+'</small></div><h2><a target="_blank" href="https://doi.org/'+esc(encodeURI(p.id))+'">'+esc(p.title)+' ↗</a></h2><div class="sub">'+esc(p.names?.join(', ')||p.a)+'</div><div class="row" style="margin:12px 0">'+metric(p).label+'</div>'+(reasons(p).length?'<div class="why">Following · '+esc(reasons(p).map(w=>w.value).join(' · '))+'</div>':'')+'<footer><small>'+p.f.map(k=>esc(D.fields[k])).join(' · ')+'</small><button class="push" aria-expanded="false" onclick="inspectPaper(this,'+i+')">Abstract & citations</button><button onclick="save('+i+')">'+(saved[p.id]?'★ Saved':'☆ Save')+'</button><button onclick="toggle('+i+')">'+(read.has(p.id)?'Unread':'Mark read')+'</button><button onclick="ris('+i+')">RIS ↓</button></footer><div class="record" hidden></div></article>').join('')||'<article>No papers match this view. Check your filters or add another watch term.</article>'
 }
-function ris(i){let p=results[i],a=document.createElement('a');a.href=URL.createObjectURL(new Blob([['TY  - JOUR','TI  - '+p.title,'JO  - '+p.j,'PY  - '+p.d.slice(0,4),'DO  - '+p.id,'UR  - https://doi.org/'+p.id,'ER  - '].join('\r\n')],{type:'application/x-research-info-systems'}));a.download='publication.ris';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+function ris(i){let p=results[i],a=document.createElement('a');a.href=URL.createObjectURL(new Blob([['TY  - JOUR','TI  - '+p.title,...(p.ris||p.names||[]).map(n=>'AU  - '+n),'JO  - '+p.j,'PY  - '+p.d.slice(0,4),'DO  - '+p.id,'UR  - https://doi.org/'+p.id,'ER  - '].join('\r\n')],{type:'application/x-research-info-systems'}));a.download='publication.ris';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 function save(i){let p=results[i];if(saved[p.id])delete saved[p.id];else saved[p.id]=p;localStorage.rwSaved=JSON.stringify(saved);draw()}
 function sync(){localStorage.rwRead=JSON.stringify([...read]);draw()}
 function toggle(i){let id=results[i].id;read.has(id)?read.delete(id):read.add(id);sync()}
 function markAll(){results.forEach(p=>read.add(p.id));sync()}
-function reset(){field=-1;limit=30;document.querySelectorAll('input,select').forEach(e=>e.tagName==='SELECT'?e.selectedIndex=0:e.type==='checkbox'?e.checked=false:e.value='');draw()}
-document.querySelectorAll('input,select').forEach(e=>e.oninput=()=>{limit=30;draw()})
+function reset(){field=-1;limit=30;document.querySelectorAll('section input,section select').forEach(e=>e.tagName==='SELECT'?e.selectedIndex=0:e.type==='checkbox'?e.checked=false:e.value='');draw()}
+document.querySelectorAll('section input,section select').forEach(e=>e.oninput=()=>{limit=30;draw()})
 async function refresh(){try{let r=await fetch('feed.json',{cache:'no-store'});if(!r.ok)throw Error();D=await r.json();draw();$('status').textContent='Crossref · '+new Date(D.updated).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})}catch(e){$('status').textContent='Feed unavailable · retry refresh';console.error(e)}}
 refresh();setInterval(refresh,900000)
 </script></html>
