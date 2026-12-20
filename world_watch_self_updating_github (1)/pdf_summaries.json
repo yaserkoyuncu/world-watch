@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-19T10:19:47.992564+00:00",
+  "last_checked": "2026-12-20T10:25:08.274101+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -68,14 +68,14 @@
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-11/1126_mapping_the_military_ai_industry.pdf",
       "report_url": "https://www.sipri.org/publications/2026/other-publications/mapping-military-artificial-intelligence-industry-actors-influence-and-policymaking",
-      "checked": "2026-12-12T20:08:22.944349+00:00",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
       "pipeline_version": 4
     },
     "509db34eecfae2": {
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-11/1020360_hdp_research_policy_paper_0.pdf",
       "report_url": "https://www.sipri.org/publications/2026/research-reports/hdp-nexus-programming-sahel-partnering-social-cohesion-changing-geopolitical-and-aid-landscape",
-      "checked": "2026-12-12T20:08:22.944349+00:00",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
       "pipeline_version": 4
     },
     "2571cba5d0ae9e": {
@@ -1172,7 +1172,7 @@
       "status": "pdf_only",
       "pdf_url": "https://peacemaker.un.org/sites/default/files/document/files/2022/07/gnextractiveindustriesandconflict2012y.pdf",
       "report_url": "https://www.sipri.org/publications/2026/other-publications/land-governance-social-cohesion-and-conflict-prevention-senegal",
-      "checked": "2026-12-12T20:08:22.944349+00:00",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
       "pipeline_version": 4
     },
     "163660f085bb14": {
@@ -1318,6 +1318,58 @@
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/23e2eb5c-a043-4d6e-b38b-fed350da6fe7/content",
       "report_url": "https://www.who.int/publications/i/item/9789240080737",
       "checked": "2026-12-19T10:19:47.992564+00:00",
+      "pipeline_version": 4
+    },
+    "6da4cb896bf626": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Dec/Planning-for-electr",
+      "report_url": "https://www.irena.org/Publications/2026/Dec/Planning-for-electrification-with-renewables-The-evolving-role-of-electricity-demand-profiles",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "pipeline_version": 4
+    },
+    "f2dd0ec210013b": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Dec/Delivery-models-for",
+      "report_url": "https://www.irena.org/Publications/2026/Dec/Delivery-models-for-renewables-based-mini-grids",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "pipeline_version": 4
+    },
+    "c3f228a7144889": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/reports/national-climate-resilience-assessm",
+      "report_url": "https://www.iea.org/reports/national-climate-resilience-assessment-for-kenya",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "pipeline_version": 4
+    },
+    "d1d0b66df92a41": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/reports/developing-blended-finance-pathways",
+      "report_url": "https://www.iea.org/reports/developing-blended-finance-pathways-for-renewable-energy-in-southeast-asia",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "pipeline_version": 4
+    },
+    "b0d0a797067ce5": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/reports/demand-and-supply-side-measures-for",
+      "report_url": "https://www.iea.org/reports/demand-and-supply-side-measures-for-the-industry-transition",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "pipeline_version": 4
+    },
+    "5361739ad329f9": {
+      "status": "unavailable",
+      "reason": "ValueError: PDF title or edition could not be matched",
+      "report_url": "https://www.bis.org/publications/annual-report-2018",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "pipeline_version": 4
+    },
+    "a0966487d05995": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/options-access-and-interoperability-cbdcs-cross-border-payments.pdf",
+      "section": "Executive summary",
+      "page": 5,
+      "excerpt": "In October 2020, the G20 endorsed a roadmap to enhance cross -border payments, developed by the Financial Stability Board (FSB) in coordination …",
+      "report_url": "https://www.bis.org/publications/options-access-and-interoperability-cbdcs-cross-border-payments",
+      "checked": "2026-12-20T10:25:08.274101+00:00",
       "pipeline_version": 4
     }
   }
