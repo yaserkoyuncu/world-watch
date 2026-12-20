@@ -122,6 +122,8 @@ jobs:
 
           mkdir -p _site/research
           cp research/index.html research/feed.json _site/research/
+          mkdir -p _site/research/discovery
+          cp research/discovery/{search.js,tokens.json,vectors.bin,LICENSE.txt} _site/research/discovery/
           touch _site/.nojekyll
 
           echo "Website files:"
