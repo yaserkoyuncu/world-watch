@@ -1,0 +1,13 @@
+// A controlled methods vocabulary shared by two independent search pages.
+const trTerms=[
+ ['karma yontem','mixed methods'],['karma desen','mixed methods'],['butunlestirme','integration'],['celisen','conflicting'],['nitel arastirma','qualitative research'],['nitel veri','qualitative data'],['nitel','qualitative'],['nicel','quantitative'],['yanitlamama','nonresponse'],['cevapsizlik','nonresponse'],['anket','survey'],['orneklem','sampling'],['olcme degismezligi','measurement invariance'],['olcum degismezligi','measurement invariance'],['olcme hatasi','measurement error'],['olcek','scale'],['gecerlik','validity'],['guvenirlik','reliability'],['madde tepki kurami','item response theory'],['veri toplama','data collection'],['eksik veri','missing data'],['kayip veri','missing data'],['nedensel cikarim','causal inference'],['nedensellik','causality'],['tahminci','estimator'],['benzetim','simulation'],['duyarlilik analizi','sensitivity analysis'],['kumeleme','clustering'],['duygu analizi','sentiment analysis'],['metin madenciligi','text mining'],['dogal dil isleme','natural language processing'],['buyuk dil modelleri','large language models'],['yapay zeka','artificial intelligence AI'],['insan','human'],['kodlama','coding'],['buyuk veri','big data'],['gorusme','interview'],['mulakat','interview'],['tematik analiz','thematic analysis'],['meta sentez','qualitative synthesis'],['sistematik derleme','systematic review'],['sistematik literatur','systematic literature'],['gomulu teori','grounded theory'],['veri doygunlugu','data saturation'],['dusunumsellik','reflexivity'],['surec izleme','process tracing'],['surec takibi','process tracing'],['uluslararasi iliskiler','international relations'],['siyaset bilimi','political science'],['siyasal','political'],['secim','election'],['karsilastirmali','comparative'],['hesaplamali sosyal bilim','computational social science'],['sosyal bilim','social science'],['demografi','demography'],['nufus','population'],['dogurganlik','fertility'],['goc','migration'],['hanehalki','household'],['sosyal medya','social media'],['dijital iz','digital trace'],['arastirma etigi','research ethics'],['arastirma','research'],['yontem','method'],['karsilastirma','comparison'],['metodoloji','methodology'],['regresyon','regression'],['istatistik','statistics'],['yaklasim','approach']
+]
+function trNorm(t){return String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/[^a-z0-9]+/g,' ').trim()}
+function bilingual8(t){
+ let q=' '+trNorm(t)+' ',found=[]
+ for(const [tr,en] of trTerms){
+  const r=new RegExp(' '+tr+'[a-z]*\\b','g')
+  if(r.test(q)){found.push(en);q=q.replace(r,' ')}
+ }
+ return found.length?found.join(' ')+' '+q.trim():t
+}

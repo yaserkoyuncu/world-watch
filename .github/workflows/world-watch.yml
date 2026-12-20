@@ -29,7 +29,7 @@ jobs:
   update:
     if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 28
     permissions:
       contents: write
       pages: read
@@ -85,6 +85,18 @@ jobs:
         timeout-minutes: 6
         run: python research/collect.py
 
+      - name: Refresh TR Dizin methods independently
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python research/turkiye/monitor.py
+
+      - name: Check datasets and funding notices
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python research/resources/watch.py
+
       - name: Save monitoring results
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         shell: bash
@@ -92,7 +104,7 @@ jobs:
           git config user.name "world-watch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add research/feed.json
+          git add research/feed.json research/turkiye/methods.json research/resources/watch.json
           git add "$PROJECT_DIR/auto_updates.json"
           git add "$PROJECT_DIR/monitor_state.json"
           git add "$PROJECT_DIR/monitor_health.json"
@@ -123,7 +135,12 @@ jobs:
           mkdir -p _site/research
           cp research/index.html research/feed.json _site/research/
           mkdir -p _site/research/discovery
-          cp research/discovery/{search.js,tokens.json,vectors.bin,LICENSE.txt} _site/research/discovery/
+          cp research/discovery/{search.js,bilingual.js,tokens.json,vectors.bin,LICENSE.txt} _site/research/discovery/
+          mkdir -p _site/research/turkiye _site/research/resources
+          cp research/turkiye/{index.html,methods.json} _site/research/turkiye/
+          cp research/resources/{index.html,watch.json,local_reader.py} _site/research/resources/
+          python research/turkiye/test_monitor.py
+          python research/turkiye/isolate.py _site/research/feed.json
           touch _site/.nojekyll
 
           echo "Website files:"

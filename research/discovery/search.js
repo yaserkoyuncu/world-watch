@@ -82,7 +82,7 @@ async function ask6(s,seed=''){
  try{
   await engine6.load()
   if(seq!==request6)return
-  ranks6=engine6.ranked(s)
+  ranks6=engine6.ranked(bilingual8(s))
   $('busy6').textContent='Ranked by title similarity and methods terminology · Model2Vec'
  }catch{
   if(seq!==request6)return
@@ -110,7 +110,7 @@ function panel6(){
  $('ask6').hidden=mode6!=='search'
  const info=$('info6')
  if(mode6==='search'){
-  info.innerHTML=active6?(seed6?'Similar to “'+esc(active6)+'”':'Showing up to 75 related journal titles. Similarity does not establish agreement.'):'<p>Ask a question in English. An 8 MB model runs in this browser. Try one of these searches.</p><div class="row">'+['Can an AI reproduce human decisions when coding interviews?','How do researchers reconcile conflicting qualitative and quantitative findings?','Who is missed when people refuse to answer questionnaires?','Can satellite imagery measure economic activity?'].map(t=>'<button onclick="ask6(this.textContent)">'+t+'</button>').join('')+'</div>'
+  info.innerHTML=active6?(seed6?'Similar to “'+esc(active6)+'”':'Showing up to 75 related journal titles. Similarity does not establish agreement.'):'<p>Search in English or use Turkish methods terminology. An 8 MB model runs in this browser. Try one of these searches.</p><div class="row">'+['Can an AI reproduce human decisions when coding interviews?','How do researchers reconcile conflicting qualitative and quantitative findings?','Who is missed when people refuse to answer questionnaires?','Can satellite imagery measure economic activity?'].map(t=>'<button onclick="ask6(this.textContent)">'+t+'</button>').join('')+'</div>'
  }else if(mode6==='gaps')info.innerHTML=gaps6()
  else if(mode6==='surprise')info.innerHTML='Six unread papers outside your most familiar fields. Matches use method cues, journal fields and your reading history. <button onclick="rotate6++;draw()">Another six</button>'
  else info.innerHTML='<p>Saved papers count most. Read papers count lightly. Dismissals lower similar field scores. This browser applies the changes to Recommended and future daily lists. Dismissed papers remain searchable in Latest.</p><div class="row">'+taste6.map((v,k)=>[v,k]).filter(([v])=>Math.abs(v)>.05).sort((a,b)=>b[0]-a[0]).map(([v,k])=>'<span class="badge">'+(v>0?'↑ ':'↓ ')+esc(D.fields[k])+'</span>').join('')+'</div><p>Dismissed papers in this feed are shown below. Use Undo to restore one.</p>'

@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Watch · Resources</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0e14;color:#f1f5fb;font:15px/1.6 system-ui,sans-serif}main{width:min(1120px,94%);margin:30px auto}a{color:#86baff;text-decoration:none}a:hover{text-decoration:underline}nav,header,.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:18px 0}header{justify-content:space-between;border-bottom:1px solid #273146;padding-bottom:18px}h1{letter-spacing:-1px;font-size:27px;margin:0}h2{font-size:18px;margin:6px 0}h2 a{color:#f1f5fb}article{background:#121722;border:1px solid #273146;border-radius:12px;padding:18px;overflow-wrap:anywhere}small,p,li{color:#b6c4d9}button,select,input,.link{background:#141d2c;border:1px solid #324056;color:inherit;padding:9px 13px;max-width:100%;min-width:0;border-radius:8px;font:inherit;font-size:14px}button,select,.link{cursor:pointer}.link,.on,button:hover{border-color:#79deb9;color:#79deb9}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(355px,100%),1fr));gap:14px}.grid article small{display:block}.tag{color:#79deb9;font-size:13px}.warn{color:#ffd18c}#q{flex:1 1 220px}code{color:#79deb9;overflow-wrap:anywhere}#reader{max-width:800px}#more{margin-top:16px}
+</style>
+<main><header><h1>Research resources</h1><a href="../">Research Watch ↗</a></header>
+<nav><button onclick="tab(0)">Datasets & replication</button><button onclick="tab(1)">Fellowships & funding</button><button onclick="tab(2)">Local PDF review</button></nav>
+<section id="datasets">
+<p>DataCite datasets and replication materials. Dates reflect DOI registration. The replication filter uses the title and does not verify the contents of a package.</p>
+<div class="row"><input type="search" id="q" placeholder="Search titles and repositories" aria-label="Search titles and repositories"><select id="topic" aria-label="Topic"><option value="">All topics</option></select><label><input type="checkbox" id="rep"> Replication only</label></div><p id="stats">Loading…</p><div class="grid" id="records"></div><button id="more" onclick="limit+=24;render()">Show more</button></section>
+<section id="funding" hidden><p>Checks for changes in dates and application wording on official program pages. A change can be a routine edit. Check the linked call for deadlines and eligibility.</p><div class="grid" id="funds"></div></section>
+<section id="reader" hidden><article><h2>Review a paper locally</h2><p>Use your computer to read text from every PDF page with a locally installed Ollama model. The reader writes one Markdown report next to each PDF. It keeps an excerpt only if it can match the text to the stated PDF page after normalizing whitespace. This checks the quote, not the model’s interpretation.</p><ol><li>Start Ollama with a local model installed. You also need Python 3.10 or newer and Poppler’s <code>pdftotext</code> on your PATH.</li><li>Download the script and open PowerShell in the download folder.</li><li>Run <code>python local_reader.py</code> and select one or more text PDFs. You can choose an installed model with <code>python local_reader.py --model llama3.2:3b</code>.</li></ol><p>Scans require OCR first. Tables and complex layouts can be misread. The report marks processing errors. Read the original page before relying on a claim. No files are uploaded to Research Watch.</p><a class="link" download href="local_reader.py">Download local_reader.py</a></article></section></main>
+<script>
+const $=s=>document.getElementById(s),esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
+let data,limit=24
+function tab(n){['datasets','funding','reader'].forEach((s,i)=>{$(s).hidden=n!==i;document.querySelectorAll('nav button')[i].classList.toggle('on',n===i)});location.hash=['data','funding','reader'][n]}
+function render(){
+ if(!data)return
+ const items=data.data.filter(r=>(!$('topic').value||r.group===$('topic').value)&&(!$('rep').checked||r.replication)&&[r.title,r.repo,r.doi].join(' ').toLowerCase().includes($('q').value.toLowerCase().trim()))
+ $('stats').textContent=items.length+' records · Last check '+data.attempted+' · '+data.checks.length+' of 6 searches succeeded'
+ $('records').innerHTML=items.slice(0,limit).map(r=>'<article><div class="tag">'+esc(r.group)+(r.replication?' · Replication':'')+'</div><h2><a target="_blank" rel="noopener" href="https://doi.org/'+esc(encodeURI(r.doi))+'">'+esc(r.title)+' ↗</a></h2><small>'+esc(r.repo)+' · '+esc(r.date)+'</small></article>').join('')||'No records match the filters.'
+ $('more').hidden=items.length<=limit
+ $('funds').innerHTML=Object.entries(data.funding).map(([name,v])=>'<article><div class="'+(v.ok?'tag':'warn')+'">'+(v.ok?'Checked '+v.checked:'Latest check unavailable')+'</div><h2><a href="'+esc(v.url)+'" target="_blank" rel="noopener">'+esc(name)+' ↗</a></h2><small>'+(v.changed?'Last change detected '+v.changed:v.checked?'No change detected since baseline':'Open the program page directly.')+'</small></article>').join('')
+}
+tab(location.hash==='#reader'?2:location.hash==='#funding'?1:0)
+document.querySelectorAll('input,select').forEach(el=>el.oninput=()=>{limit=24;render()})
+fetch('watch.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{data=d;$('topic').innerHTML+=[...new Set(d.data.map(x=>x.group))].sort().map(t=>'<option>'+esc(t)+'</option>').join('');render()}).catch(()=>$('stats').textContent=$('funds').textContent='Resource feed unavailable.')
+</script></html>
