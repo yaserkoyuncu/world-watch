@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-19T23:52:14.042946Z",
+  "last_checked": "2026-12-20T09:23:17.874207Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 32,
-    "failed": 13,
+    "ok": 31,
+    "failed": 14,
     "total": 45
   },
   "discovery": {
-    "ok": 35,
-    "failed": 40,
+    "ok": 36,
+    "failed": 39,
     "total": 75
   },
   "monitors": [
@@ -179,10 +179,8 @@
       "ok": true,
       "latest": "2026",
       "url": "https://kpmg.com/content/dam/kpmgsites/uk/pdf/2026/01/global-tech-report-2026.pdf",
-      "method": "direct-link",
-      "warnings": [
-        "reader https://kpmg.com/uk/en/insights/technology/kpmg-global-tech-report.html: 403 Client Error: Forbidden for url: https://r.jina.ai/https://kpmg.com/uk/en/insights/technology/kpmg-global-tech-repor"
-      ]
+      "method": "reader-link",
+      "warnings": []
     },
     {
       "monitor": "Global Innovation Index",
@@ -276,10 +274,9 @@
     {
       "monitor": "World Migration Report",
       "kind": "series",
-      "ok": true,
-      "latest": "2026",
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
       "url": "https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/",
-      "method": "reader-block",
       "warnings": [
         "direct https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/: 403 Client Error: Forbidden for url: https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/"
       ]
@@ -402,8 +399,8 @@
       "kind": "series",
       "ok": true,
       "latest": "2025",
-      "url": "https://www.transparency.org/en/cpi/2025",
-      "method": "reader-block",
+      "url": "https://www.transparency.org/en/press/corruption-perceptions-index-2025-decline-leadership-undermining-global-fight",
+      "method": "reader-link",
       "warnings": []
     },
     {
@@ -454,8 +451,8 @@
       "monitor": "BIS discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 1,
-      "new_candidates": 0,
+      "candidates": 5,
+      "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -496,8 +493,8 @@
     {
       "monitor": "World Economic Forum discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -645,21 +642,22 @@
     {
       "monitor": "IEA discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 4,
-      "new_candidates": 3,
+      "ok": false,
+      "candidates": 0,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": [
-        "direct https://www.iea.org/reports: 403 Client Error: Forbidden for url: https://www.iea.org/reports"
+        "direct https://www.iea.org/reports: 403 Client Error: Forbidden for url: https://www.iea.org/reports",
+        "direct https://www.iea.org/reports/: 403 Client Error: Forbidden for url: https://www.iea.org/reports/"
       ]
     },
     {
       "monitor": "IRENA discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
-      "new_candidates": 0,
+      "ok": true,
+      "candidates": 23,
+      "new_candidates": 2,
       "suppressed": 0,
       "queued": 0,
       "warnings": [
@@ -736,12 +734,14 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 3,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     {
       "monitor": "V-Dem Institute discovery",
@@ -786,14 +786,12 @@
     {
       "monitor": "Transparency International discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 27,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.transparency.org/en/publications: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications"
-      ]
+      "warnings": []
     },
     {
       "monitor": "Reporters Without Borders discovery",
