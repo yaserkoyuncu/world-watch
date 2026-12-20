@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-19T10:45:19.864094+00:00",
+  "last_checked": "2026-12-20T10:47:39.110884+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -647,6 +647,36 @@
       "checked": "2026-12-19T10:45:19.864094+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "a0966487d05995": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/options-access-and-interoperability-cbdcs-cross-border-payments",
+      "pdf_url": "https://www.bis.org/publications/options-access-and-interoperability-cbdcs-cross-border-payments.pdf",
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "summary": "This report explores options for accessing and interoperability of CBDCs for cross-border payments, focusing on five criteria: do no harm, enhancing efficiency, increasing resilience, assuring coexistence and interoperability with non-CBDC systems, and enhancing financial inclusion. It identifies three ways to achieve interoperability: compatibility, interlinking, and a single system. The report highlights that while broad access to CBDC systems can be challenging, especially in terms of governance, decision-making, and risk management, interlinking or a single system may offer greater improvements to cross-border payments. However, these solutions are likely to be implemented where the benefits outweigh the challenges, potentially leaving out critical use cases like remittances. International cooperation and coordination are crucial for overcoming these challenges and ensuring that CBDCs can effectively enhance cross-border payments.",
+      "checked": "2026-12-20T10:47:39.110884+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "13a21df1115c33": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/annual-report-1944",
+      "pdf_url": "https://www.bis.org/publications/annual-report-1944.pdf",
+      "pages": [
+        3,
+        20,
+        317
+      ],
+      "summary": "The report reviews government finance, money markets, and central banking developments during World War II, comparing economic conditions across various countries. It notes significant monetary expansions in some nations, particularly Sweden, leading to higher nominal incomes but similar real income growth. The BIS's board of directors includes prominent figures from different European countries, reflecting its global scope. Notably, the executive officers include international banking leaders like Thomas H. McKittrick and Roger Auboin.\n\n- Significant monetary expansions were observed in some countries, notably Sweden, contributing to higher nominal incomes despite similar real income growth.\n- The BIS's board comprises influential figures from various European nations, emphasizing its global reach and importance.\n- Key executive positions include international banking leaders such as Thomas H. McKittrick and Roger Auboin, highlighting the bank's leadership.",
+      "checked": "2026-12-20T10:47:39.110884+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
     }
   }
