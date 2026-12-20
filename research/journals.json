@@ -1,0 +1,2703 @@
+{
+ "0049-089X": {
+  "field": 0,
+  "name": "Social Science Research",
+  "oaid": "S59311786",
+  "aliases": [
+   "0049-089X",
+   "1096-0317"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0038-0385": {
+  "field": 0,
+  "name": "Sociology",
+  "oaid": "S79135273",
+  "aliases": [
+   "0038-0385",
+   "1469-8684"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15604"
+  ]
+ },
+ "0003-1224": {
+  "field": 0,
+  "name": "American Sociological Review",
+  "oaid": "S157620343",
+  "aliases": [
+   "0003-1224",
+   "1939-8271"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15049"
+  ]
+ },
+ "0002-9602": {
+  "field": 0,
+  "name": "American Journal of Sociology",
+  "oaid": "S122471516",
+  "aliases": [
+   "0002-9602",
+   "1537-5390"
+  ],
+  "indexes": [],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13463"
+  ]
+ },
+ "0037-7732": {
+  "field": 0,
+  "name": "Social Forces",
+  "oaid": "S130611943",
+  "aliases": [
+   "0037-7732",
+   "1534-7605"
+  ],
+  "indexes": [],
+  "focus": true,
+  "core": false
+ },
+ "0038-0261": {
+  "field": 0,
+  "name": "The Sociological Review",
+  "oaid": "S181098927",
+  "aliases": [
+   "0038-0261",
+   "1467-954X"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0007-1315": {
+  "field": 0,
+  "name": "British Journal of Sociology",
+  "oaid": "S173252385",
+  "aliases": [
+   "0007-1315",
+   "1468-4446"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15776"
+  ]
+ },
+ "0266-7215": {
+  "field": 0,
+  "name": "European Sociological Review",
+  "oaid": "S159327246",
+  "aliases": [
+   "0266-7215",
+   "1468-2672"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "14257"
+  ]
+ },
+ "1094-4281": {
+  "field": 0,
+  "name": "Organizational Research Methods",
+  "oaid": "S133599136",
+  "aliases": [
+   "1094-4281",
+   "1552-7425"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "19570"
+  ]
+ },
+ "0049-1241": {
+  "field": 0,
+  "name": "Sociological Methods & Research",
+  "oaid": "S9536269",
+  "aliases": [
+   "0049-1241",
+   "1552-8294"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13573"
+  ]
+ },
+ "1364-5579": {
+  "field": 0,
+  "name": "International Journal of Social Research Methodology",
+  "oaid": "S125130336",
+  "aliases": [
+   "1364-5579",
+   "1464-5300"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15444"
+  ]
+ },
+ "1573-7845": {
+  "field": 0,
+  "name": "Quality & Quantity",
+  "oaid": "S102399824",
+  "aliases": [
+   "0033-5177",
+   "1573-7845"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true
+ },
+ "0081-1750": {
+  "field": 0,
+  "name": "Sociological Methodology",
+  "oaid": "S181883320",
+  "aliases": [
+   "0081-1750",
+   "1467-9531"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "7077"
+  ]
+ },
+ "0193-841X": {
+  "field": 0,
+  "name": "Evaluation Review",
+  "oaid": "S18835586",
+  "aliases": [
+   "0145-4692",
+   "0193-841X",
+   "1552-3926"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "18764"
+  ]
+ },
+ "1356-3890": {
+  "field": 0,
+  "name": "Evaluation",
+  "oaid": "S13632289",
+  "aliases": [
+   "1356-3890",
+   "1461-7153"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "16893"
+  ]
+ },
+ "0149-7189": {
+  "field": 0,
+  "name": "Evaluation and Program Planning",
+  "oaid": "S1842953",
+  "aliases": [
+   "0149-7189",
+   "1873-7870"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "19399"
+  ]
+ },
+ "1098-2140": {
+  "field": 0,
+  "name": "American Journal of Evaluation",
+  "oaid": "S25376279",
+  "aliases": [
+   "1098-2140",
+   "1557-0878"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "20678"
+  ]
+ },
+ "1747-0161": {
+  "field": 0,
+  "name": "Research Ethics",
+  "oaid": "S2764801657",
+  "aliases": [
+   "1747-0161",
+   "2047-6094"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "ESCI"
+   ],
+   "23664"
+  ]
+ },
+ "0013-1644": {
+  "field": 0,
+  "name": "Educational and Psychological Measurement",
+  "oaid": "S176831015",
+  "aliases": [
+   "0013-1644",
+   "1552-3888"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI",
+    "SCIE"
+   ],
+   "16165"
+  ]
+ },
+ "0146-6216": {
+  "field": 0,
+  "name": "Applied Psychological Measurement",
+  "oaid": "S94663699",
+  "aliases": [
+   "0146-6216",
+   "1552-3497"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "20645"
+  ]
+ },
+ "1070-5511": {
+  "field": 0,
+  "name": "Structural Equation Modeling: A Multidisciplinary Journal",
+  "oaid": "S78020522",
+  "aliases": [
+   "1070-5511",
+   "1532-8007"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0033-3123": {
+  "field": 0,
+  "name": "Psychometrika",
+  "oaid": "S186480540",
+  "aliases": [
+   "0033-3123",
+   "1860-0980"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SCIE",
+    "SSCI"
+   ],
+   "18335"
+  ]
+ },
+ "1082-989X": {
+  "field": 0,
+  "name": "Psychological Methods",
+  "oaid": "S45419345",
+  "aliases": [
+   "1082-989X",
+   "1939-1463"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15187"
+  ]
+ },
+ "1743-727X": {
+  "field": 0,
+  "name": "International Journal of Research & Method in Education",
+  "oaid": "S114106686",
+  "aliases": [
+   "1743-727X",
+   "1743-7288"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "1759-2887": {
+  "field": 0,
+  "name": "Research Synthesis Methods",
+  "oaid": "S205768342",
+  "aliases": [
+   "1759-2879",
+   "1759-2887"
+  ],
+  "indexes": [
+   "medline"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SCIE"
+   ],
+   "17382"
+  ]
+ },
+ "1471-2288": {
+  "field": 0,
+  "name": "BMC Medical Research Methodology",
+  "oaid": "S185874209",
+  "aliases": [
+   "1471-2288"
+  ],
+  "indexes": [
+   "doaj",
+   "medline"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0303-8300": {
+  "field": 0,
+  "name": "Social Indicators Research",
+  "oaid": "S112952035",
+  "aliases": [
+   "0303-8300",
+   "1573-0921"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "16498"
+  ]
+ },
+ "1558-6898": {
+  "field": 1,
+  "name": "Journal of Mixed Methods Research",
+  "oaid": "S3162283",
+  "aliases": [
+   "1558-6898",
+   "1558-6901"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "9287"
+  ]
+ },
+ "0894-4393": {
+  "field": 2,
+  "name": "Social Science Computer Review",
+  "oaid": "S127118166",
+  "aliases": [
+   "0894-4393",
+   "1552-8286"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true
+ },
+ "2053-9517": {
+  "field": 2,
+  "name": "Big Data & Society",
+  "oaid": "S2736409588",
+  "aliases": [
+   "2053-9517"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": false,
+  "core": true
+ },
+ "2432-2717": {
+  "field": 2,
+  "name": "Journal of Computational Social Science",
+  "oaid": "S4210196583",
+  "aliases": [
+   "2432-2725",
+   "2432-2717"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "ESCI"
+   ],
+   "6395"
+  ]
+ },
+ "1461-4448": {
+  "field": 2,
+  "name": "New Media & Society",
+  "oaid": "S88603889",
+  "aliases": [
+   "1461-4448",
+   "1461-7315"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13036"
+  ]
+ },
+ "1369-118X": {
+  "field": 2,
+  "name": "Information Communication & Society",
+  "oaid": "S70010600",
+  "aliases": [
+   "1369-118X",
+   "1468-4462"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13235"
+  ]
+ },
+ "2056-3051": {
+  "field": 2,
+  "name": "Social Media + Society",
+  "oaid": "S2764570952",
+  "aliases": [
+   "2056-3051"
+  ],
+  "indexes": [
+   "doaj",
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "1083-6101": {
+  "field": 2,
+  "name": "Journal of Computer-Mediated Communication",
+  "oaid": "S30594836",
+  "aliases": [
+   "1083-6101"
+  ],
+  "indexes": [
+   "doaj",
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0747-5632": {
+  "field": 2,
+  "name": "Computers in Human Behavior",
+  "oaid": "S204030396",
+  "aliases": [
+   "0747-5632",
+   "1873-7692"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "19439"
+  ]
+ },
+ "0378-8733": {
+  "field": 2,
+  "name": "Social Networks",
+  "oaid": "S26186134",
+  "aliases": [
+   "0378-8733",
+   "1879-2111"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "14193"
+  ]
+ },
+ "2364-8228": {
+  "field": 2,
+  "name": "Applied Network Science",
+  "oaid": "S3035517252",
+  "aliases": [
+   "2364-8228"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "ESCI"
+   ],
+   "10242"
+  ]
+ },
+ "2193-1127": {
+  "field": 2,
+  "name": "EPJ Data Science",
+  "oaid": "S2504380752",
+  "aliases": [
+   "2193-1127"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SCIE",
+    "SSCI"
+   ],
+   "14988"
+  ]
+ },
+ "1869-5450": {
+  "field": 2,
+  "name": "Social Network Analysis and Mining",
+  "oaid": "S2764891196",
+  "aliases": [
+   "1869-5450",
+   "1869-5469"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0093-6502": {
+  "field": 2,
+  "name": "Communication Research",
+  "oaid": "S28604305",
+  "aliases": [
+   "0093-6502",
+   "1552-3810"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "1058-4609": {
+  "field": 2,
+  "name": "Political Communication",
+  "oaid": "S27211427",
+  "aliases": [
+   "1058-4609",
+   "1091-7675"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "7039"
+  ]
+ },
+ "0021-9916": {
+  "field": 2,
+  "name": "Journal of Communication",
+  "oaid": "S107737141",
+  "aliases": [
+   "0021-9916",
+   "1460-2466"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0951-5666": {
+  "field": 3,
+  "name": "AI & Society",
+  "oaid": "S4210190517",
+  "aliases": [
+   "0951-5666",
+   "1435-5655"
+  ],
+  "indexes": [],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "ESCI"
+   ],
+   "12489"
+  ]
+ },
+ "2730-5953": {
+  "field": 3,
+  "name": "AI and Ethics",
+  "oaid": "S4210170699",
+  "aliases": [
+   "2730-5953",
+   "2730-5961"
+  ],
+  "indexes": [],
+  "focus": true,
+  "core": false
+ },
+ "2666-920X": {
+  "field": 3,
+  "name": "Computers and Education: Artificial Intelligence",
+  "oaid": "S4210183364",
+  "aliases": [
+   "2666-920X"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "2949-8821": {
+  "field": 3,
+  "name": "Computers in Human Behavior: Artificial Humans",
+  "oaid": "S4387287529",
+  "aliases": [
+   "2949-8821"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0033-362X": {
+  "field": 4,
+  "name": "Public Opinion Quarterly",
+  "oaid": "S135539873",
+  "aliases": [
+   "0033-362X",
+   "1537-5331"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true
+ },
+ "2325-0984": {
+  "field": 4,
+  "name": "Journal of Survey Statistics and Methodology",
+  "oaid": "S4210204360",
+  "aliases": [
+   "2325-0984",
+   "2325-0992"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true
+ },
+ "0282-423X": {
+  "field": 4,
+  "name": "Journal of Official Statistics",
+  "oaid": "S79505318",
+  "aliases": [
+   "0282-423X",
+   "2001-7367"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SCIE",
+    "SSCI"
+   ],
+   "643"
+  ]
+ },
+ "1470-7853": {
+  "field": 4,
+  "name": "International Journal of Market Research",
+  "oaid": "S162526994",
+  "aliases": [
+   "1470-7853",
+   "2515-2173"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0891-2017": {
+  "field": 5,
+  "name": "Computational Linguistics",
+  "oaid": "S155526855",
+  "aliases": [
+   "0891-2017",
+   "1530-9312"
+  ],
+  "indexes": [
+   "doaj",
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SCIE",
+    "AHCI",
+    "SSCI"
+   ],
+   "444"
+  ]
+ },
+ "1574-020X": {
+  "field": 5,
+  "name": "Language Resources and Evaluation",
+  "oaid": "S4306424877",
+  "aliases": [
+   "1574-020X",
+   "1574-0218"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SCIE"
+   ],
+   "19741"
+  ]
+ },
+ "2055-7671": {
+  "field": 5,
+  "name": "Digital Scholarship in the Humanities",
+  "oaid": "S2734814886",
+  "aliases": [
+   "2055-7671",
+   "2055-768X"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "1468-7941": {
+  "field": 6,
+  "name": "Qualitative Research",
+  "oaid": "S136099329",
+  "aliases": [
+   "1468-7941",
+   "1741-3109"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "16156"
+  ]
+ },
+ "1049-7323": {
+  "field": 6,
+  "name": "Qualitative Health Research",
+  "oaid": "S32648145",
+  "aliases": [
+   "1049-7323",
+   "1552-7557"
+  ],
+  "indexes": [
+   "medline"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "14087"
+  ]
+ },
+ "1609-4069": {
+  "field": 6,
+  "name": "International Journal of Qualitative Methods",
+  "oaid": "S4210182004",
+  "aliases": [
+   "1609-4069"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13439"
+  ]
+ },
+ "1077-8004": {
+  "field": 6,
+  "name": "Qualitative Inquiry",
+  "oaid": "S208038180",
+  "aliases": [
+   "1077-8004",
+   "1552-7565"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "19907"
+  ]
+ },
+ "1478-0887": {
+  "field": 6,
+  "name": "Qualitative Research in Psychology",
+  "oaid": "S51001188",
+  "aliases": [
+   "1478-0887",
+   "1478-0895"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15221"
+  ]
+ },
+ "1466-1381": {
+  "field": 6,
+  "name": "Ethnography",
+  "oaid": "S158932249",
+  "aliases": [
+   "1466-1381",
+   "1741-2714"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "21176"
+  ]
+ },
+ "0951-8398": {
+  "field": 6,
+  "name": "International Journal of Qualitative Studies in Education",
+  "oaid": "S107428359",
+  "aliases": [
+   "0951-8398",
+   "1366-5898"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "ESCI"
+   ],
+   "3929"
+  ]
+ },
+ "1745-7823": {
+  "field": 6,
+  "name": "Ethnography & Education",
+  "oaid": "S174998657",
+  "aliases": [
+   "1745-7823",
+   "1745-7831"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0014-1844": {
+  "field": 6,
+  "name": "Ethnos",
+  "oaid": "S43131466",
+  "aliases": [
+   "0014-1844",
+   "1469-588X"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0891-2416": {
+  "field": 6,
+  "name": "Journal of Contemporary Ethnography",
+  "oaid": "S17740374",
+  "aliases": [
+   "0098-3039",
+   "0891-2416",
+   "1552-5414"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "21049"
+  ]
+ },
+ "2046-4053": {
+  "field": 6,
+  "name": "Systematic Reviews",
+  "oaid": "S82452678",
+  "aliases": [
+   "2046-4053"
+  ],
+  "indexes": [
+   "doaj",
+   "medline"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0070-3370": {
+  "field": 8,
+  "name": "Demography",
+  "oaid": "S30543418",
+  "aliases": [
+   "0070-3370",
+   "1533-7790"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": false,
+  "core": true
+ },
+ "0032-4728": {
+  "field": 8,
+  "name": "Population Studies",
+  "oaid": "S202512192",
+  "aliases": [
+   "0032-4728",
+   "1477-4747"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "16740"
+  ]
+ },
+ "0098-7921": {
+  "field": 8,
+  "name": "Population and Development Review",
+  "oaid": "S32314625",
+  "aliases": [
+   "0098-7921",
+   "1728-4457"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15227"
+  ]
+ },
+ "1435-9871": {
+  "field": 8,
+  "name": "Demographic Research",
+  "oaid": "S184793761",
+  "aliases": [
+   "1435-9871",
+   "2363-7064"
+  ],
+  "indexes": [
+   "doaj",
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true
+ },
+ "0168-6577": {
+  "field": 8,
+  "name": "European Journal of Population / Revue européenne de Démographie",
+  "oaid": "S4210206495",
+  "aliases": [
+   "0168-6577",
+   "1572-9885"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15777"
+  ]
+ },
+ "0199-0039": {
+  "field": 8,
+  "name": "Population and Environment",
+  "oaid": "S131032111",
+  "aliases": [
+   "0199-0039",
+   "1573-7810"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "14032"
+  ]
+ },
+ "1544-8444": {
+  "field": 8,
+  "name": "Population Space and Place",
+  "oaid": "S79946630",
+  "aliases": [
+   "1544-8444",
+   "1544-8452"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "17230"
+  ]
+ },
+ "0167-5923": {
+  "field": 8,
+  "name": "Population Research and Policy Review",
+  "oaid": "S190460170",
+  "aliases": [
+   "0167-5923",
+   "1573-7829"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "19362"
+  ]
+ },
+ "0020-7985": {
+  "field": 8,
+  "name": "International Migration",
+  "oaid": "S61710699",
+  "aliases": [
+   "0020-7985",
+   "1468-2435"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "19021"
+  ]
+ },
+ "0197-9183": {
+  "field": 8,
+  "name": "International Migration Review",
+  "oaid": "S90857023",
+  "aliases": [
+   "0197-9183",
+   "1747-7379"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "14452"
+  ]
+ },
+ "1369-183X": {
+  "field": 8,
+  "name": "Journal of Ethnic and Migration Studies",
+  "oaid": "S149872823",
+  "aliases": [
+   "1369-183X",
+   "1469-9451"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15352"
+  ]
+ },
+ "2214-594X": {
+  "field": 8,
+  "name": "Comparative Migration Studies",
+  "oaid": "S2738228134",
+  "aliases": [
+   "2214-594X",
+   "2214-8590"
+  ],
+  "indexes": [
+   "doaj",
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13853"
+  ]
+ },
+ "0022-2445": {
+  "field": 8,
+  "name": "Journal of Marriage and the Family",
+  "oaid": "S146344",
+  "aliases": [
+   "0022-2445",
+   "1741-3737"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0192-513X": {
+  "field": 8,
+  "name": "Journal of Family Issues",
+  "oaid": "S82455696",
+  "aliases": [
+   "0192-513X",
+   "1552-5481"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "1322-9400": {
+  "field": 8,
+  "name": "Journal of Family Studies",
+  "oaid": "S89175547",
+  "aliases": [
+   "1322-9400",
+   "1839-3543"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0363-1990": {
+  "field": 8,
+  "name": "Journal of Family History",
+  "oaid": "S22422391",
+  "aliases": [
+   "0363-1990",
+   "1552-5473"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "2352-8273": {
+  "field": 8,
+  "name": "SSM - Population Health",
+  "oaid": "S2764672113",
+  "aliases": [
+   "2352-8273"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SCIE"
+   ],
+   "14278"
+  ]
+ },
+ "1079-5014": {
+  "field": 8,
+  "name": "The Journals of Gerontology Series B",
+  "oaid": "S2735447094",
+  "aliases": [
+   "1079-5014",
+   "1758-5368"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0021-9320": {
+  "field": 8,
+  "name": "Journal of Biosocial Science",
+  "oaid": "S167809449",
+  "aliases": [
+   "0021-9320",
+   "1469-7599"
+  ],
+  "indexes": [
+   "doaj",
+   "medline"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "2035-5556": {
+  "field": 8,
+  "name": "Genus",
+  "oaid": "S3035070908",
+  "aliases": [
+   "0016-6987",
+   "2035-5556"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "2054-0892": {
+  "field": 8,
+  "name": "Journal of Demographic Economics",
+  "oaid": "S4210218653",
+  "aliases": [
+   "2054-0892",
+   "2054-0906"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "1555"
+  ]
+ },
+ "0306-3127": {
+  "field": 9,
+  "name": "Social Studies of Science",
+  "oaid": "S68632876",
+  "aliases": [
+   "0036-8539",
+   "0306-3127",
+   "1460-3659"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": false,
+  "core": true
+ },
+ "0138-9130": {
+  "field": 9,
+  "name": "Scientometrics",
+  "oaid": "S148561398",
+  "aliases": [
+   "0138-9130",
+   "1588-2861"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true
+ },
+ "0958-2029": {
+  "field": 9,
+  "name": "Research Evaluation",
+  "oaid": "S16793705",
+  "aliases": [
+   "0958-2029",
+   "1471-5449"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "16814"
+  ]
+ },
+ "1751-1577": {
+  "field": 9,
+  "name": "Journal of Informetrics",
+  "oaid": "S205292342",
+  "aliases": [
+   "1751-1577",
+   "1875-5879"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SCIE"
+   ],
+   "13909"
+  ]
+ },
+ "2641-3337": {
+  "field": 9,
+  "name": "Quantitative Science Studies",
+  "oaid": "S4210195326",
+  "aliases": [
+   "2641-3337"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "ESCI"
+   ],
+   "8818"
+  ]
+ },
+ "0048-7333": {
+  "field": 9,
+  "name": "Research Policy",
+  "oaid": "S9731383",
+  "aliases": [
+   "0048-7333",
+   "1873-7625"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "17352"
+  ]
+ },
+ "0302-3427": {
+  "field": 9,
+  "name": "Science and Public Policy",
+  "oaid": "S4210168539",
+  "aliases": [
+   "0302-3427",
+   "1471-5430"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0162-2439": {
+  "field": 9,
+  "name": "Science Technology & Human Values",
+  "oaid": "S2181421",
+  "aliases": [
+   "0162-2439",
+   "1552-8251"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0950-5431": {
+  "field": 9,
+  "name": "Science as Culture",
+  "oaid": "S190143089",
+  "aliases": [
+   "0950-5431",
+   "1470-1189"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0307-5079": {
+  "field": 9,
+  "name": "Studies in Higher Education",
+  "oaid": "S162196882",
+  "aliases": [
+   "0307-5079",
+   "1470-174X"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0018-1560": {
+  "field": 9,
+  "name": "Higher Education",
+  "oaid": "S94908168",
+  "aliases": [
+   "0018-1560",
+   "1573-174X"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0898-9621": {
+  "field": 9,
+  "name": "Accountability in Research",
+  "oaid": "S36233454",
+  "aliases": [
+   "0898-9621",
+   "1545-5815"
+  ],
+  "indexes": [
+   "medline"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0963-6625": {
+  "field": 9,
+  "name": "Public Understanding of Science",
+  "oaid": "S124907306",
+  "aliases": [
+   "0963-6625",
+   "1361-6609"
+  ],
+  "indexes": [
+   "erih-plus",
+   "medline"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "2330-1635": {
+  "field": 9,
+  "name": "Journal of the Association for Information Science and Technology",
+  "oaid": "S4210197613",
+  "aliases": [
+   "2330-1635",
+   "2330-1643"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0162-1459": {
+  "field": 10,
+  "name": "Journal of the American Statistical Association",
+  "oaid": "S4394736638",
+  "aliases": [
+   "0162-1459",
+   "1537-274X"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true
+ },
+ "0964-1998": {
+  "field": 10,
+  "name": "Journal of the Royal Statistical Society Series A (Statistics in Society)",
+  "oaid": "S185328345",
+  "aliases": [
+   "0964-1998",
+   "1467-985X"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true
+ },
+ "1369-7412": {
+  "field": 10,
+  "name": "Journal of the Royal Statistical Society Series B (Statistical Methodology)",
+  "oaid": "S145009937",
+  "aliases": [
+   "1369-7412",
+   "1467-9868"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0035-9254": {
+  "field": 10,
+  "name": "Journal of the Royal Statistical Society Series C (Applied Statistics)",
+  "oaid": "S2764642956",
+  "aliases": [
+   "0035-9254",
+   "1467-9876"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0006-3444": {
+  "field": 10,
+  "name": "Biometrika",
+  "oaid": "S172180718",
+  "aliases": [
+   "0006-3444",
+   "1464-3510"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0883-4237": {
+  "field": 10,
+  "name": "Statistical Science",
+  "oaid": "S12967704",
+  "aliases": [
+   "0883-4237",
+   "2168-8745"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "1932-6157": {
+  "field": 10,
+  "name": "The Annals of Applied Statistics",
+  "oaid": "S112778392",
+  "aliases": [
+   "1932-6157",
+   "1941-7330"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0090-5364": {
+  "field": 10,
+  "name": "The Annals of Statistics",
+  "oaid": "S119757635",
+  "aliases": [
+   "0090-5364",
+   "2168-8966"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "1061-8600": {
+  "field": 10,
+  "name": "Journal of Computational and Graphical Statistics",
+  "oaid": "S76159266",
+  "aliases": [
+   "1061-8600",
+   "1537-2715"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SCIE"
+   ],
+   "19403"
+  ]
+ },
+ "0003-1305": {
+  "field": 10,
+  "name": "The American Statistician",
+  "oaid": "S4179095",
+  "aliases": [
+   "0003-1305",
+   "1537-2731"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "1936-0975": {
+  "field": 10,
+  "name": "Bayesian Analysis",
+  "oaid": "S127898559",
+  "aliases": [
+   "1931-6690",
+   "1936-0975"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0304-4076": {
+  "field": 10,
+  "name": "Journal of Econometrics",
+  "oaid": "S127742747",
+  "aliases": [
+   "0304-4076",
+   "1872-6895"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0735-0015": {
+  "field": 10,
+  "name": "Journal of Business and Economic Statistics",
+  "oaid": "S18095783",
+  "aliases": [
+   "0735-0015",
+   "1537-2707"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0306-7734": {
+  "field": 10,
+  "name": "International Statistical Review",
+  "oaid": "S17395904",
+  "aliases": [
+   "0306-7734",
+   "1751-5823"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0962-2802": {
+  "field": 10,
+  "name": "Statistical Methods in Medical Research",
+  "oaid": "S150263959",
+  "aliases": [
+   "0962-2802",
+   "1477-0334"
+  ],
+  "indexes": [
+   "medline"
+  ],
+  "focus": true,
+  "core": false,
+  "wos": [
+   [
+    "SCIE"
+   ],
+   "17799"
+  ]
+ },
+ "2073-4859": {
+  "field": 10,
+  "name": "The R Journal",
+  "oaid": "S2489169438",
+  "aliases": [
+   "2073-4859"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false
+ },
+ "0048-3931": {
+  "field": 11,
+  "name": "Philosophy of the Social Sciences",
+  "oaid": "S188481820",
+  "aliases": [
+   "0048-3931",
+   "1552-7441"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true
+ },
+ "0031-8248": {
+  "field": 11,
+  "name": "Philosophy of Science",
+  "oaid": "S147691735",
+  "aliases": [
+   "0031-8248",
+   "1539-767X",
+   "1540-4684"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0007-0882": {
+  "field": 11,
+  "name": "The British Journal for the Philosophy of Science",
+  "oaid": "S107049385",
+  "aliases": [
+   "0007-0882",
+   "1464-3537"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0925-4560": {
+  "field": 11,
+  "name": "Journal for General Philosophy of Science",
+  "oaid": "S144298576",
+  "aliases": [
+   "0925-4560",
+   "0044-2216",
+   "1572-8587"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0165-0106": {
+  "field": 11,
+  "name": "Erkenntnis",
+  "oaid": "S63151042",
+  "aliases": [
+   "0165-0106",
+   "1572-8420"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": true,
+  "core": false
+ },
+ "0269-1728": {
+  "field": 11,
+  "name": "Social Epistemology",
+  "oaid": "S113020877",
+  "aliases": [
+   "0269-1728",
+   "1464-5297"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "AHCI",
+    "SSCI"
+   ],
+   "20378"
+  ]
+ },
+ "0735-2751": {
+  "field": 11,
+  "name": "Sociological Theory",
+  "oaid": "S60621485",
+  "aliases": [
+   "0735-2751",
+   "1467-9558"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "14895"
+  ]
+ },
+ "0304-2421": {
+  "field": 11,
+  "name": "Theory and Society",
+  "oaid": "S118419795",
+  "aliases": [
+   "0304-2421",
+   "1573-7853"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0952-6951": {
+  "field": 11,
+  "name": "History of the Human Sciences",
+  "oaid": "S74612419",
+  "aliases": [
+   "0952-6951",
+   "1461-720X"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "2053-1680": {
+  "field": 12,
+  "name": "Research & Politics",
+  "oaid": "S2738497388",
+  "aliases": [
+   "2053-1680"
+  ],
+  "indexes": [
+   "doaj"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13927"
+  ]
+ },
+ "1047-1987": {
+  "field": 12,
+  "name": "Political Analysis",
+  "oaid": "S29331042",
+  "aliases": [
+   "1047-1987",
+   "1476-4989"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "17430"
+  ]
+ },
+ "2052-2630": {
+  "field": 12,
+  "name": "Journal of Experimental Political Science",
+  "oaid": "S4210184980",
+  "aliases": [
+   "2052-2630",
+   "2052-2649"
+  ],
+  "indexes": [
+   "doaj",
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "ESCI"
+   ],
+   "5993"
+  ]
+ },
+ "2049-8470": {
+  "field": 12,
+  "name": "Political Science Research and Methods",
+  "oaid": "S2764571748",
+  "aliases": [
+   "2049-8470",
+   "2049-8489"
+  ],
+  "indexes": [
+   "doaj",
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13082"
+  ]
+ },
+ "0022-3433": {
+  "field": 12,
+  "name": "Journal of Peace Research",
+  "oaid": "S71119591",
+  "aliases": [
+   "0022-3433",
+   "1460-3578"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "14858"
+  ]
+ },
+ "0020-8183": {
+  "field": 12,
+  "name": "International Organization",
+  "oaid": "S160686149",
+  "aliases": [
+   "0020-8183",
+   "1531-5088"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true
+ },
+ "0022-0027": {
+  "field": 12,
+  "name": "Journal of Conflict Resolution",
+  "oaid": "S20177303",
+  "aliases": [
+   "0022-0027",
+   "1552-8766"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15911"
+  ]
+ },
+ "0020-8833": {
+  "field": 12,
+  "name": "International Studies Quarterly",
+  "oaid": "S91639875",
+  "aliases": [
+   "0020-8833",
+   "1468-2478"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "16817"
+  ]
+ },
+ "0003-0554": {
+  "field": 12,
+  "name": "American Political Science Review",
+  "oaid": "S176007004",
+  "aliases": [
+   "0003-0554",
+   "1537-5943"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "19614"
+  ]
+ },
+ "0304-4130": {
+  "field": 12,
+  "name": "European Journal of Political Research",
+  "oaid": "S135158421",
+  "aliases": [
+   "0304-4130",
+   "1475-6765"
+  ],
+  "indexes": [
+   "doaj",
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "9269"
+  ]
+ },
+ "1354-0661": {
+  "field": 12,
+  "name": "European Journal of International Relations",
+  "oaid": "S40975480",
+  "aliases": [
+   "1354-0661",
+   "1460-3713"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "16471"
+  ]
+ },
+ "0020-5850": {
+  "field": 12,
+  "name": "International Affairs",
+  "oaid": "S79519963",
+  "aliases": [
+   "0020-5850",
+   "1468-2346",
+   "1473-7981",
+   "1473-799X"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13288"
+  ]
+ },
+ "0092-5853": {
+  "field": 12,
+  "name": "American Journal of Political Science",
+  "oaid": "S90314269",
+  "aliases": [
+   "0092-5853",
+   "1540-5907"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13750"
+  ]
+ },
+ "0022-3816": {
+  "field": 12,
+  "name": "The Journal of Politics",
+  "oaid": "S95650557",
+  "aliases": [
+   "0022-3816",
+   "1468-2508"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": true,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15773"
+  ]
+ },
+ "1537-5927": {
+  "field": 12,
+  "name": "Perspectives on Politics",
+  "oaid": "S173657377",
+  "aliases": [
+   "1537-5927",
+   "1541-0986"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13427"
+  ]
+ },
+ "0010-4140": {
+  "field": 12,
+  "name": "Comparative Political Studies",
+  "oaid": "S105556297",
+  "aliases": [
+   "0010-4140",
+   "1552-3829"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "14459"
+  ]
+ },
+ "0010-4159": {
+  "field": 12,
+  "name": "Comparative Politics",
+  "oaid": "S2764871768",
+  "aliases": [
+   "0010-4159",
+   "2151-6227"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "18612"
+  ]
+ },
+ "0305-0629": {
+  "field": 12,
+  "name": "International Interactions",
+  "oaid": "S194428652",
+  "aliases": [
+   "0305-0629",
+   "1547-7444"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "0260-2105": {
+  "field": 12,
+  "name": "Review of International Studies",
+  "oaid": "S131264395",
+  "aliases": [
+   "0260-2105",
+   "1469-9044"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "16554"
+  ]
+ },
+ "1743-8586": {
+  "field": 12,
+  "name": "Foreign Policy Analysis",
+  "oaid": "S142883598",
+  "aliases": [
+   "1743-8586",
+   "1743-8594"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "1354-0688": {
+  "field": 12,
+  "name": "Party Politics",
+  "oaid": "S6959732",
+  "aliases": [
+   "1354-0688",
+   "1460-3683"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "17720"
+  ]
+ },
+ "0140-2382": {
+  "field": 12,
+  "name": "West European Politics",
+  "oaid": "S179028992",
+  "aliases": [
+   "0140-2382",
+   "1743-9655"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "14321"
+  ]
+ },
+ "0032-3217": {
+  "field": 12,
+  "name": "Political Studies",
+  "oaid": "S90283396",
+  "aliases": [
+   "0032-3217",
+   "1467-9248"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "17652"
+  ]
+ },
+ "0190-9320": {
+  "field": 12,
+  "name": "Political Behavior",
+  "oaid": "S110036823",
+  "aliases": [
+   "0190-9320",
+   "1573-6687"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "13657"
+  ]
+ },
+ "0963-6412": {
+  "field": 12,
+  "name": "Security Studies",
+  "oaid": "S200906791",
+  "aliases": [
+   "0963-6412",
+   "1556-1852"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "16268"
+  ]
+ },
+ "0738-8942": {
+  "field": 12,
+  "name": "Conflict Management and Peace Science",
+  "oaid": "S142977025",
+  "aliases": [
+   "0738-8942",
+   "1549-9219"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "19801"
+  ]
+ },
+ "0305-8298": {
+  "field": 12,
+  "name": "Millennium Journal of International Studies",
+  "oaid": "S157446210",
+  "aliases": [
+   "0305-8298",
+   "1477-9021"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "18045"
+  ]
+ },
+ "1351-0347": {
+  "field": 12,
+  "name": "Democratization",
+  "oaid": "S110268115",
+  "aliases": [
+   "1351-0347",
+   "1743-890X"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false
+ },
+ "1478-9299": {
+  "field": 12,
+  "name": "Political Studies Review",
+  "oaid": "S1390998",
+  "aliases": [
+   "1478-9299",
+   "1478-9302"
+  ],
+  "indexes": [],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15836"
+  ]
+ },
+ "0261-3794": {
+  "field": 12,
+  "name": "Electoral Studies",
+  "oaid": "S124584455",
+  "aliases": [
+   "0261-3794",
+   "1873-6890"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "18859"
+  ]
+ },
+ "0962-6298": {
+  "field": 12,
+  "name": "Political Geography",
+  "oaid": "S202534398",
+  "aliases": [
+   "0962-6298",
+   "1873-5096"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "15011"
+  ]
+ },
+ "0192-5121": {
+  "field": 12,
+  "name": "International Political Science Review",
+  "oaid": "S9856456",
+  "aliases": [
+   "0192-5121",
+   "1460-373X"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "18464"
+  ]
+ },
+ "1554-0626": {
+  "field": 12,
+  "name": "Quarterly Journal of Political Science",
+  "oaid": "S44648735",
+  "aliases": [
+   "1554-0626",
+   "1554-0634"
+  ],
+  "indexes": [
+   "erih-plus"
+  ],
+  "focus": false,
+  "core": false,
+  "wos": [
+   [
+    "SSCI"
+   ],
+   "17100"
+  ]
+ }
+}
