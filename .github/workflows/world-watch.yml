@@ -9,6 +9,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "research/**"
       - ".github/workflows/world-watch.yml"
       - "world_watch_self_updating_github (1)/index.html"
       - "world_watch_self_updating_github (1)/updater.py"
@@ -78,6 +79,12 @@ jobs:
           cd "$PROJECT_DIR"
           python updater.py
 
+      - name: Refresh Research Watch metadata
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        timeout-minutes: 6
+        run: python research/collect.py
+
       - name: Save monitoring results
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         shell: bash
@@ -85,6 +92,7 @@ jobs:
           git config user.name "world-watch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          git add research/feed.json
           git add "$PROJECT_DIR/auto_updates.json"
           git add "$PROJECT_DIR/monitor_state.json"
           git add "$PROJECT_DIR/monitor_health.json"
@@ -112,6 +120,8 @@ jobs:
           cp "$PROJECT_DIR/pdf_summaries.json" _site/
           cp "$PROJECT_DIR/ai_summaries.json" _site/
 
+          mkdir -p _site/research
+          cp research/index.html research/feed.json _site/research/
           touch _site/.nojekyll
 
           echo "Website files:"
