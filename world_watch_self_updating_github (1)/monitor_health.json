@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-20T09:23:17.874207Z",
+  "last_checked": "2026-12-20T19:19:49.250263Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
@@ -8,8 +8,8 @@
     "total": 45
   },
   "discovery": {
-    "ok": 36,
-    "failed": 39,
+    "ok": 34,
+    "failed": 41,
     "total": 75
   },
   "monitors": [
@@ -249,8 +249,8 @@
       "kind": "series",
       "ok": true,
       "latest": "2025",
-      "url": "https://globalcarbonbudget.org/gcb-2025/",
-      "method": "direct-title",
+      "url": "https://globalcarbonbudget.org/datahub/the-latest-gcb-data-2025/",
+      "method": "reader-block",
       "warnings": []
     },
     {
@@ -451,8 +451,8 @@
       "monitor": "BIS discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 5,
-      "new_candidates": 1,
+      "candidates": 3,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -655,9 +655,9 @@
     {
       "monitor": "IRENA discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 23,
-      "new_candidates": 2,
+      "ok": false,
+      "candidates": 0,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": [
@@ -677,8 +677,8 @@
     {
       "monitor": "IOM discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 16,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -734,14 +734,12 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 3,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ]
+      "warnings": []
     },
     {
       "monitor": "V-Dem Institute discovery",
@@ -786,12 +784,14 @@
     {
       "monitor": "Transparency International discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 27,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.transparency.org/en/publications: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications"
+      ]
     },
     {
       "monitor": "Reporters Without Borders discovery",
@@ -1022,8 +1022,8 @@
     {
       "monitor": "ACLED discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 4,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -1128,8 +1128,8 @@
     {
       "monitor": "International AI Safety Report discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 5,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
