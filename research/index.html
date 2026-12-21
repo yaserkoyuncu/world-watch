@@ -9,8 +9,12 @@ main{width:min(1390px,94%);margin:auto;padding:24px 0}header,.row,nav,footer{dis
 #collections button[aria-selected=true]{color:var(--mint);border-color:currentColor}
 #turkishFrame{display:block;width:100%;border:0;min-height:240px}
 @media(max-width:500px){#collections button{flex:auto;padding:10px 4px;font-size:13px}}
+body.embedded main{width:100%;max-width:none;margin:0;padding:0;display:flow-root}
+.embedded header,.embedded #collections,.embedded #turkish{display:none}
+.embedded #focus7{margin:var(--top) auto 0;max-height:var(--height)}
+
 </style>
-<main><header><svg class="logo" width="42" height="42" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2"><circle cx="20" cy="20" r="16"/><path d="M31 31l10 10M10 24l7-7 6 5 7-10"/><circle cx="30" cy="12" r="2" fill="currentColor"/></svg><div><h1>Research Watch</h1><small>Yaser Ko</small></div><span class="push"></span><span id="status">Loading publications…</span><button onclick="refreshCollection()">Refresh</button><button aria-label="Switch theme" onclick="localStorage.rwLight=document.body.classList.toggle('light')">◐</button></header>
+<main><header><svg class="logo" width="42" height="42" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2"><circle cx="20" cy="20" r="16"/><path d="M31 31l10 10M10 24l7-7 6 5 7-10"/><circle cx="30" cy="12" r="2" fill="currentColor"/></svg><div><h1>Research Watch</h1><small>Yaser Ko</small></div><span class="push"></span><span hidden id="trStatus" role="status">Loading TR Dizin…</span><span id="status">Loading publications…</span><button onclick="refreshCollection()">Refresh</button><button aria-label="Switch theme" onclick="watchStorage.rwLight=document.body.classList.toggle('light')">◐</button></header>
 <nav role="tablist" aria-label="Publication collections" id="collections">
 <button id="intlTab" role="tab" aria-selected="true" aria-controls="international">International</button>
 <button id="trTab" role="tab" aria-selected="false" aria-controls="turkish" tabindex="-1">Türkiye · TR Dizin</button>
@@ -48,20 +52,28 @@ main{width:min(1390px,94%);margin:auto;padding:24px 0}header,.row,nav,footer{dis
 <div class="row" style="margin-top:10px"><select id="access" aria-label="Access"><option value="">All access types</option><option value="open">Open access</option><option value="pdf">Open PDF</option></select><label><input type="checkbox" id="novel5"> Outside Zotero</label><label><input type="checkbox" id="methods"> Methods in title</label><label><input id="strict" type="checkbox"> Publisher JCR ranks only</label><label><input id="unread" type="checkbox"> Unread</label><button class="push" onclick="reset()">Reset filters</button></div>
 <details><summary>How to read the journal labels</summary><p>WoS index labels are directory snapshots checked 20–21 December 2026. ERIH PLUS, DOAJ and MEDLINE labels come from OpenAlex source records. Click a badge to inspect its source. Coverage can change. Scopus is displayed only where separately checked. Unverified means no matching record here.</p><p>JCR 2025 labels use the publisher’s category ranks divided by category size. ≈ indicates an approximate best quartile based on a third-party percentile, with no confirmed JCR year. It may differ by year, ties or category. Use the checkbox to exclude estimates. Check <a href="https://mjl.clarivate.com/" target="_blank">Master Journal List</a> and <a href="https://jcr.clarivate.com/" target="_blank">Journal Citation Reports</a> for formal evaluation.</p><p>Crossref supplies recent records from selected journals and title searches. The 40 core journals and topic searches are scheduled four times daily. Other journals rotate over four runs. Each journal check samples up to 25 recent articles. A zero can also reflect indexing delays. Preprints have a separate view and may change before peer review. OpenAlex links point to reported open copies. Availability and version can vary. The publication date is the earliest complete date supplied. Methods in title finds explicit cues such as measurement error, joint displays, validation or process tracing. It can include applications of those methods. Field matches and recommendations use journal and title rules. Saved papers, followed terms and reading history stay in this browser. Opening Abstract & citations sends the DOI to Crossref. Counts are compared with the previous lookup on this device.</p></details>
 <div class="row"><div id="count"></div><button id="batch5" onclick="batch5(results)">Export results · RIS</button><button class="push" id="mark" onclick="markAll()">Mark results read</button></div><div id="list"></div><button id="more" onclick="limit+=30;draw()">Show more</button></section></div></div></main>
-<script src="discovery/bilingual.js"></script><script src="discovery/search.js"></script>
+<script>
+const trMode=!!window.frameElement&&new URLSearchParams(location.search).get('embed')==='tr'
+const keyTR=k=>'trDashboard.'+k
+const watchStorage=trMode?new Proxy({},{
+ get:(_,k)=>k==='removeItem'?name=>window.localStorage.removeItem(keyTR(name)):window.localStorage.getItem(keyTR(k)),
+ set:(_,k,v)=>{window.localStorage.setItem(keyTR(k),v);return true}
+}):window.localStorage
+</script>
+<script src="discovery/bilingual.js"></script><script src="discovery/search.js?v=10"></script>
 <script>
 const $=id=>document.getElementById(id), esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
 const metrics=[["1364-5579","International Journal of Social Research Methodology","SSCI","83.6","15444"],["0049-1241","Sociological Methods & Research","SSCI","98.2","13573"],["0081-1750","Sociological Methodology","SSCI","84.7","7077"],["1558-6898","Journal of Mixed Methods Research","SSCI","93.5","9287"],["0894-4393","Social Science Computer Review","SSCI SCIE","94.2","13851"],["2053-9517","Big Data & Society","SSCI","98.5","19480"],["0033-362X","Public Opinion Quarterly","SSCI","96","13647"],["2325-0984","Journal of Survey Statistics and Methodology","SSCI SCIE","75.3","17916"],["1468-7941","Qualitative Research","SSCI","88","16156"],["1049-7323","Qualitative Health Research","SSCI","89.8","14087"],["0070-3370","Demography","SSCI","94.1","14099"],["0032-4728","Population Studies","SSCI","68.6","16740"],["0098-7921","Population and Development Review","SSCI","98","15227"],["1435-9871","Demographic Research","SSCI","62.7","19063"],["0306-3127","Social Studies of Science","SSCI AHCI","94.6","16855"],["0138-9130","Scientometrics","SSCI SCIE","79.1","14706"],["0162-1459","Journal of the American Statistical Association","SCIE","93.5","13918"],["0048-3931","Philosophy of the Social Sciences","SSCI AHCI","35.9","1061"],["1047-1987","Political Analysis","SSCI","99.4","17430"],["2049-8470","Political Science Research and Methods","SSCI","76.8","13082"],["0022-3433","Journal of Peace Research","SSCI","89.6","14858"],["0020-8183","International Organization","SSCI","97.1","9284"],["0022-0027","Journal of Conflict Resolution","SSCI","76.9","15911"],["0020-8833","International Studies Quarterly","SSCI","87.9","16817"],["0003-0554","American Political Science Review","SSCI","98.5","19614"],["2052-2630","Journal of Experimental Political Science","ESCI","81","5993"]]
 
 const publisher={'1047-1987':['political-analysis','Mathematical Methods 1/70 · Political Science 2/334'],'2049-8470':['political-science-research-and-methods','Political Science 78/334'],'0020-8183':['international-organization','International Relations 5/173 · Political Science 15/334']}
-let saved=JSON.parse(localStorage.rwSaved||'{}'),read=new Set(JSON.parse(localStorage.rwRead||'[]')),view=0,field=-1,limit=30,D,results=[]
-if(!localStorage.rwTheoryMigration){
+let saved=JSON.parse(watchStorage.rwSaved||'{}'),read=new Set(JSON.parse(watchStorage.rwRead||'[]')),view=0,field=-1,limit=30,D,results=[]
+if(!watchStorage.rwTheoryMigration){
  for(const p of Object.values(saved))if(p.f)p.f=p.f.filter(i=>i!==8)
- localStorage.rwSaved=JSON.stringify(saved)
- localStorage.removeItem('rwDaily')
- localStorage.rwTheoryMigration='1'
+ watchStorage.rwSaved=JSON.stringify(saved)
+ watchStorage.removeItem('rwDaily')
+ watchStorage.rwTheoryMigration='1'
 }
-if(localStorage.rwLight==='true')document.body.classList.add('light')
+if(watchStorage.rwLight==='true')document.body.classList.add('light')
 function originalMetric(p){
 let m=metrics.find(x=>x[0]===p.s||x[1].toLowerCase()===p.j.toLowerCase())
 if(!m)return {idx:'Unverified',q:'Unverified',label:'<span class="sub">Index & quartile unverified</span>'}
@@ -69,7 +81,71 @@ let [id,name,idx,rank,url]=m,b=publisher[id],q=b?'Q1':'Q'+(1+Number(rank<75)+Num
 if(id==='1047-1987')idx+=' Scopus'
 return {idx,q,b,label:'<a target="_blank" class="badge" href="https://wos-journal.info/journalid/'+url+'">'+idx+'</a>'+(b?'<a class="mint" target="_blank" href="https://www.cambridge.org/core/journals/'+b[0]+'">JCR 2025 · '+q+' · '+b[1]+'</a>':'<small>≈ '+q+' · Best percentile '+rank+'%</small>')}
 }
+function recordURL(p){
+ return p.tr?'https://search.trdizin.gov.tr/tr/yayin/detay/'+encodeURIComponent(p.tr):'https://doi.org/'+encodeURI(p.id)
+}
+function trSelect(id,title,options){
+ const el=$(id)
+ el.setAttribute('aria-label',title)
+ el.replaceChildren(...options.map(([value,name])=>new Option(name,value)))
+}
+function initTR(){
+ document.body.classList.add('embedded')
+ document.querySelectorAll('#routes8 a').forEach(a=>a.target='_top')
+ $('days').insertBefore(new Option('All years','5000'),$('days').firstChild)
+ $('days').selectedIndex=0
+ trSelect('index','Language',[['','All languages'],['TUR','Turkish'],['ENG','English']])
+ trSelect('quart','Publication year',[['','All years']])
+ $('days').options[0].text='Any period'
+ trSelect('access','DOI availability',[['','All records'],['yes','With DOI'],['no','Without DOI']])
+ $('strict').parentElement.hidden=true
+ $('strict').parentElement.style.display='none'
+ $('methods').parentElement.lastChild.textContent=' Methods in title'
+ $('access').insertAdjacentHTML('afterend','<select id="trSort" aria-label="Order"><option value="">Newest published</option><option value="seen">Recently added</option></select>')
+ $('trSort').oninput=()=>{limit=30;draw()}
+ const details=$('q').closest('section').querySelector('details')
+ details.innerHTML='<summary>How papers enter TR Dizin</summary><p>Social science papers on method development, comparison and critique. The initial collection was screened by title. Subsequent searches check titles and abstracts for a methodological contribution. Automated screening can misclassify papers.</p><p>Each refresh checks nine of 36 rotating searches. The publication date and the date first seen here can differ. Journal counts reflect papers in this collection. A TR Dizin record alone does not establish a JCR quartile or open access.</p>'
+ $('q').placeholder='Turkish or English title, journal, author or DOI'
+}
+function adaptTR(raw){
+ const journals=new Map()
+ const papers=raw.papers.map(r=>{
+  const s='tr-'+r.jid
+  if(!journals.has(s))journals.set(s,[r.journal,s,0,raw.updated.slice(0,10)])
+  journals.get(s)[2]++
+  const cue=norm(r.title+' '+r.en).match(/method\w*|yontem\w*|metodoloj\w*|orneklem\w*|sampling|measurement|olcum|analiz\w*|analysis|design|tasarim\w*|reliability|validity|gecerlik|guvenirlik|regresyon|regression|process tracing|surec takibi|qualitative|nitel|mixed methods|karma yontem/)
+  return {...r,tr:r.id,id:r.doi||'tr:'+r.id,s,j:r.journal,names:r.authors,a:r.authors.join(', '),d:r.date,f:r.fields,signal:cue?.[0]||'',orcids:[],pre:false}
+ })
+ const oldYear=$('quart').value
+ trSelect('quart','Publication year',[['','All years'],...Array.from(new Set(papers.map(p=>p.year))).sort((a,b)=>b-a).map(y=>[y,y])])
+ $('quart').value=oldYear
+ if($('quart').selectedIndex<0)$('quart').selectedIndex=0
+ if(!watchStorage.rwImported){
+  const oldSaved=new Set(JSON.parse(window.localStorage.trMethodsSaved||'[]'))
+  const oldRead=new Set(JSON.parse(window.localStorage.trMethodsRead||'[]'))
+  for(const p of papers){
+   if(oldSaved.has(p.tr))saved[p.id]=p
+   if(oldRead.has(p.tr))read.add(p.id)
+  }
+  watchStorage.rwSaved=JSON.stringify(saved)
+  watchStorage.rwRead=JSON.stringify([...read])
+  watchStorage.rwImported='1'
+ }
+ return {...raw,papers,catalog:{},sources:[...journals.values()].sort((a,b)=>a[0].localeCompare(b[0],'tr'))}
+}
+function matchTR(p){
+ const text=norm([p.title,p.en,p.j,p.a,p.id,p.tr].join(' '))
+ const query=norm($('q').value)
+ return (!$('index').value||p.lang===$('index').value)&&(!$('quart').value||String(p.year)===$('quart').value)&&(!$('access').value||!!p.doi===($('access').value==='yes'))&&(!query||[query,norm(bilingual8(query))].some(q=>q&&q.split(/\s+/).every(word=>text.includes(word))))
+}
+function sourcesTR(){
+ const counts=new Map()
+ for(const p of results)counts.set(p.s,(counts.get(p.s)||0)+1)
+ $('count').textContent=counts.size+' journals · Matching papers'
+ $('list').innerHTML=D.sources.filter(([,s])=>counts.has(s)).map(([j,s])=>'<article><b><a target="_blank" rel="noopener" href="https://search.trdizin.gov.tr/tr/dergi/detay/'+encodeURIComponent(s.slice(3))+'">'+esc(j)+' ↗</a></b><p class="sub">TR Dizin · '+counts.get(s)+' matching papers</p></article>').join('')||'No matching journals.'
+}
 function metric(p){
+ if(trMode)return {idx:'TR Dizin',q:'',label:'<a class="badge" target="_blank" rel="noopener" href="'+esc(recordURL(p))+'">TR Dizin ↗</a>'+(p.doi?' <a class="oa" target="_blank" rel="noopener" href="https://doi.org/'+esc(encodeURI(p.doi))+'">DOI ↗</a>':'')+'<small>'+esc(p.lang==='TUR'?'Turkish':p.lang==='ENG'?'English':p.lang||'')+' · First seen '+esc(p.seen)+'</small>'}
  if(p.pre)return {idx:'',q:'',label:'<span class="badge pre">Preprint · Peer review unconfirmed</span>'}
  let x=D.catalog?.[p.s],m=originalMetric(p)
  if(!x)return m
@@ -91,9 +167,9 @@ function accessLinks(p){
  if(!pdf&&!open)return ''
  return '<a class="oa" rel="noopener noreferrer" target="_blank" href="'+esc(pdf?p.pdf:p.open)+'">'+(pdf?'Open PDF':'Open access')+' ↗</a>'
 }
-function match(p){let m=metric(p);return (!$('index').value||m.idx.split(' ').includes($('index').value.replace(' ','_')))&&(!$('quart').value||m.q===$('quart').value)&&(!$('strict').checked||m.b)&&norm([p.title,p.j,p.a,p.id,...(p.names||[]),...(p.orcids||[])].join(' ')).includes(norm($('q').value))}
+function match(p){if(trMode)return matchTR(p);let m=metric(p);return (!$('index').value||m.idx.split(' ').includes($('index').value.replace(' ','_')))&&(!$('quart').value||m.q===$('quart').value)&&(!$('strict').checked||m.b)&&norm([p.title,p.j,p.a,p.id,...(p.names||[]),...(p.orcids||[])].join(' ')).includes(norm($('q').value))}
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').trim()
-let watches=JSON.parse(localStorage.rwWatches||'[]')
+let watches=JSON.parse(watchStorage.rwWatches||'[]')
 function reasons(p){
  return watches.filter(w=>{
   const values=w.type==='Author'?(p.names||[p.a]):w.type==='ORCID'?(p.orcids||[]):[p.title]
@@ -109,7 +185,7 @@ function follow(e){
  if(!watches.some(w=>w.type===type&&norm(w.value)===norm(value)))watches.push({type,value})
  $('term').value='';$('feedback').textContent='';updateWatches()
 }
-function updateWatches(){localStorage.rwWatches=JSON.stringify(watches);localStorage.removeItem('rwDaily');limit=30;draw()}
+function updateWatches(){watchStorage.rwWatches=JSON.stringify(watches);watchStorage.removeItem('rwDaily');limit=30;draw()}
 function watchPanel(){
  $('watch').hidden=view!==4
  $('chips').innerHTML=watches.map((w,i)=>'<button onclick="watches.splice('+i+',1);updateWatches()">'+w.type+' · '+esc(w.value)+' ×</button>').join('')
@@ -120,6 +196,7 @@ async function inspectPaper(btn,i,source=results){
  panel.hidden=!panel.hidden
  btn.setAttribute('aria-expanded',!panel.hidden)
  if(panel.hidden||panel.hasChildNodes())return
+ if(p.tr&&!p.doi){panel.innerHTML='No DOI supplied. <a href="'+esc(recordURL(p))+'" target="_blank">Read the TR Dizin abstract ↗</a>';return}
  panel.textContent='Checking Crossref…'
  try{
  let data=cache.get(p.id)
@@ -131,8 +208,8 @@ async function inspectPaper(btn,i,source=results){
  }
  let abstract=(data.abstract||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').replace(/^\s*abstract\s*/i,'').trim()
  let count=data['is-referenced-by-count']
- let previous=JSON.parse(localStorage.rwCounts||'{}'),old=previous[p.id],delta=old==null||count==null?0:count-old
- if(count!=null){previous[p.id]=count;localStorage.rwCounts=JSON.stringify(previous)}
+ let previous=JSON.parse(watchStorage.rwCounts||'{}'),old=previous[p.id],delta=old==null||count==null?0:count-old
+ if(count!=null){previous[p.id]=count;watchStorage.rwCounts=JSON.stringify(previous)}
  panel.innerHTML='<b>Crossref citations · '+(Number.isInteger(count)?count:'Unavailable')+(delta?' ('+(delta>0?'+':'')+delta+' since last check)':'')+'</b><p></p><small>Publisher metadata via Crossref · Citation coverage varies.</small>'
  panel.querySelector('p').textContent=abstract||'No abstract deposited. Select the paper title to visit the publisher.'
  }catch{panel.innerHTML='<span>Could not retrieve this record. </span><button>Retry</button>';panel.querySelector('button').onclick=()=>{panel.replaceChildren();panel.hidden=true;inspectPaper(btn,i,source)}}
@@ -154,10 +231,10 @@ const splitTerms=s=>s.split(',').map(x=>x.trim()).filter(Boolean)
 const setup4=new URLSearchParams(location.hash.slice(1))
 const choices=(setup4.get('topics')||'').split(',').filter(n=>/^[0-8]$/.test(n)).map(Number)
 const localDay=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Istanbul'})
-let projects=JSON.parse(localStorage.rwProjects||'null')||[4,5,7].map(n=>library4[n])
-if(choices.length&&!localStorage.rwLinked){
- projects=[...new Set(choices)].map(n=>library4[n]).concat(localStorage.rwProjects?projects.filter(p=>!choices.some(n=>p[0]===library4[n][0])):[])
- localStorage.rwLinked='yes';localStorage.rwProjects=JSON.stringify(projects);localStorage.removeItem('rwDaily')
+let projects=JSON.parse(watchStorage.rwProjects||'null')||[4,5,7].map(n=>library4[n])
+if(choices.length&&!watchStorage.rwLinked){
+ projects=[...new Set(choices)].map(n=>library4[n]).concat(watchStorage.rwProjects?projects.filter(p=>!choices.some(n=>p[0]===library4[n][0])):[])
+ watchStorage.rwLinked='yes';watchStorage.rwProjects=JSON.stringify(projects);watchStorage.removeItem('rwDaily')
 }
 let selected=-1,editing=-1,briefFilter=-1,projectMode='any',profiles=new Map(),todayList=[]
 const plain4=s=>norm(s).replace(/[^\p{L}\p{N}]+/gu,' ').trim()
@@ -193,9 +270,9 @@ function rank4(p){
  return preference6(p)+(innovation?19:0)+(discipline?9:0)-penalty+(a?.both?38:a?.main?18:a?7:0)+Math.min(2,links4(p).length)*2+score(p)+(p.signal?6:0)+Math.max(0,15-Math.max(0,age)*.6)+(age<=30?15:0)
 }
 function selectDaily(){
- const key=localDay(),previous=JSON.parse(localStorage.rwDaily||'null')
+ const key=localDay(),previous=JSON.parse(watchStorage.rwDaily||'null')
  if(previous?.date===key&&previous.ids.some(id=>profiles.has(id))&&!previous.ids.some(id=>dismiss6.has(id)))return previous.ids
- const history4=JSON.parse(localStorage.rwHistory4||'{}')
+ const history4=JSON.parse(watchStorage.rwHistory4||'{}')
  for(const d of Object.keys(history4))if((Date.parse(key)-Date.parse(d))/86400000>7)delete history4[d]
  const recent=new Set(Object.entries(history4).filter(([d])=>d!==key).flatMap(([,ids])=>ids))
  const pool=D.papers.filter(p=>!p.pre&&!isCall(p)&&!dismiss6.has(p.id)&&!read.has(p.id)).map(p=>({p,base:rank4(p)-(recent.has(p.id)?65:0),topic:links4(p)[0]?.k??p.f.join('-')}))
@@ -209,11 +286,11 @@ function selectDaily(){
   let {p,topic}=pool.splice(n,1)[0]
   picks.push(p.id);topics.set(topic,(topics.get(topic)||0)+1);journals.set(p.j,(journals.get(p.j)||0)+1)
  }
- history4[key]=picks;localStorage.rwHistory4=JSON.stringify(history4)
- localStorage.rwDaily=JSON.stringify({date:key,ids:picks})
+ history4[key]=picks;watchStorage.rwHistory4=JSON.stringify(history4)
+ watchStorage.rwDaily=JSON.stringify({date:key,ids:picks})
  return picks
 }
-function newBrief(){localStorage.removeItem('rwDaily');briefFilter=-1;reset()}
+function newBrief(){watchStorage.removeItem('rwDaily');briefFilter=-1;reset()}
 function explain4(p){
  if(![1,6,7].includes(view))return ''
  const m=links4(p).find(x=>x.k===selected&&view===7)||links4(p)[0],watch=reasons(p)
@@ -258,7 +335,7 @@ function editProject(k){
  $('removeProject').hidden=k<0;$('editor').hidden=false;$('pname').focus()
 }
 function persist4(k){
- localStorage.rwProjects=JSON.stringify(projects);localStorage.removeItem('rwDaily');briefFilter=-1;prepare4();chooseProject(k)
+ watchStorage.rwProjects=JSON.stringify(projects);watchStorage.removeItem('rwDaily');briefFilter=-1;prepare4();chooseProject(k)
 }
 function storeProject(e){
  e.preventDefault()
@@ -267,14 +344,14 @@ function storeProject(e){
  const k=editing<0?projects.length:editing;projects[k]=p;persist4(k)
 }
 function removeProject(){if(editing>=0&&confirm('Remove this project from this browser?')){projects.splice(editing,1);persist4(-1)}}
-let tracked=JSON.parse(localStorage.rwSources4||'[]'),cit=JSON.parse(localStorage.rwCites4||'{}'),checking=false,problem='',rev=0
+let tracked=JSON.parse(watchStorage.rwSources4||'[]'),cit=JSON.parse(watchStorage.rwCites4||'{}'),checking=false,problem='',rev=0
 const aid=setup4.get('author')
-if(/^A\d{5,15}$/.test(aid)&&!localStorage.rwAuthorLinked){
- tracked=[...new Set([...tracked,aid])];localStorage.rwSources4=JSON.stringify(tracked);localStorage.rwAuthorLinked='yes'
+if(/^A\d{5,15}$/.test(aid)&&!watchStorage.rwAuthorLinked){
+ tracked=[...new Set([...tracked,aid])];watchStorage.rwSources4=JSON.stringify(tracked);watchStorage.rwAuthorLinked='yes'
 }
 if(choices.length||aid)history.replaceState(null,'',location.pathname+location.search)
 function changeSources(){
- rev++;localStorage.rwSources4=JSON.stringify(tracked);cit={};localStorage.removeItem('rwCites4');problem='';renderC()
+ rev++;watchStorage.rwSources4=JSON.stringify(tracked);cit={};watchStorage.removeItem('rwCites4');problem='';renderC()
  if(tracked.length)checkCitations()
 }
 function addSource(e){
@@ -294,7 +371,7 @@ function renderC(){
  $('tracking').innerHTML=tracked.map((s,i)=>'<button '+(checking?'disabled':'')+' onclick="tracked.splice('+i+',1);changeSources()">'+esc(s)+' ×</button>').join('')
  const list=cit.list||[]
  $('cstatus').textContent=(problem|| (checking?'Checking OpenAlex…':!tracked.length?'Add an author or publication to get started.':''))+(cit.day?' Last successful check · '+cit.day+' · '+list.length+' works · '+cit.total+' distinct citing records'+(cit.partial?' · Partial results':''):'')
- $('cbody').innerHTML=(cit.fresh?.length?'<button onclick="cit.fresh=[];localStorage.rwCites4=JSON.stringify(cit);renderC()">Mark new citations seen</button>':'')+list.map(w=>{
+ $('cbody').innerHTML=(cit.fresh?.length?'<button onclick="cit.fresh=[];watchStorage.rwCites4=JSON.stringify(cit);renderC()">Mark new citations seen</button>':'')+list.map(w=>{
   let fresh=w.refs.filter(x=>cit.fresh?.includes(x.id)).length
   return '<details '+(fresh?'open':'')+'><summary><span>'+w.cited_by_count+' citations'+(fresh?' · '+fresh+' new':'')+'</span> · '+esc(w.title)+' ('+esc(w.publication_year||'')+')</summary>'+workLink(w)+'<ul>'+w.refs.map(x=>'<li>'+(cit.fresh?.includes(x.id)?'<b>New </b>':'')+esc(x.publication_year||'')+' · '+workLink(x)+'</li>').join('')+'</ul>'+(w.refs.length<w.cited_by_count?'<small>Some records are missing from the returned reference lists.</small>':'')+'</details>'
  }).join('')
@@ -333,7 +410,7 @@ async function checkCitations(){
   const list=[...works.values()].map(w=>({...w,refs:[...refs.values()].filter(x=>x.referenced_works?.includes(w.id)).map(({id,title,publication_year})=>({id,title,publication_year}))}))
   const fresh=cit.day?[...new Set([...(cit.fresh||[]),...[...refs.keys()].filter(id=>!cit.known.includes(id))])]:[]
   cit={list,day:localDay(),total:refs.size,partial,fresh,known:[...new Set([...(cit.known||[]),...refs.keys()])]}
-  localStorage.rwCites4=JSON.stringify(cit)
+  watchStorage.rwCites4=JSON.stringify(cit)
  }catch(e){problem='Lookup failed. Check your IDs or retry later. '+e.message}
  finally{checking=false;renderC();if(session!==rev&&tracked.length)checkCitations()}
 }
@@ -341,9 +418,9 @@ async function checkCitations(){
 const days5=(n)=>new Date(Date.parse(localDay())-n*86400000).toISOString().slice(0,10)
 const dateRange5=(p,start,end)=>p.d>=days5(end)&&p.d<=days5(start)
 const isCall=p=>/\b(call for (?:papers|proposals|abstracts|submissions|manuscripts)|invitation to submit)\b/i.test(p.title)
-const link5=p=>'<a target="_blank" rel="noopener" href="https://doi.org/'+esc(encodeURI(p.id))+'">'+esc(p.title)+' ↗</a>'
+const link5=p=>'<a target="_blank" rel="noopener" href="'+esc(recordURL(p))+'">'+esc(p.title)+' ↗</a>'
 const papers5=()=>D.papers.filter(p=>!p.pre&&!isCall(p))
-let week5=0,reading5='digital',zset=new Set(JSON.parse(localStorage.rwZ5||'[]')),zBusy=false,project5=0
+let week5=0,reading5='digital',zset=new Set(JSON.parse(watchStorage.rwZ5||'[]')),zBusy=false,project5=0
 function download5(name,data,type){
  const a=document.createElement('a')
  a.download=name;a.href=URL.createObjectURL(new Blob([data],{type}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
@@ -351,19 +428,19 @@ function download5(name,data,type){
 function batch5(items,name='Research-Watch'){
  const clean=v=>String(v).replace(/[\r\n]+/g,' ')
  if(!items.length)return
- const records=items.map(p=>[p.pre?'TY  - UNPB':'TY  - JOUR','TI  - '+p.title,...(p.ris||p.names||[]).map(n=>'AU  - '+n),'JO  - '+p.j,'PY  - '+p.d.slice(0,4),'DA  - '+p.d.replaceAll('-','/'),'DO  - '+p.id,'UR  - https://doi.org/'+p.id,'ER  - '].map(clean).join('\r\n'))
+ const records=items.map(p=>[p.pre?'TY  - UNPB':'TY  - JOUR','TI  - '+p.title,...(p.ris||p.names||[]).map(n=>'AU  - '+n),'JO  - '+p.j,'PY  - '+p.d.slice(0,4),'DA  - '+p.d.replaceAll('-','/'),...(p.tr&&!p.doi?[]:['DO  - '+p.id]),...(p.tr?['DB  - TR Dizin']:[]),'UR  - '+recordURL(p),'ER  - '].map(clean).join('\r\n'))
  download5(name+'.ris',records.join('\r\n\r\n')+'\r\n','application/x-research-info-systems')
 }
 function doi5(v){return String(v||'').trim().toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi.org\/)/,'')}
 function keep5(ids){
  const found=[...new Set(ids.map(doi5).filter(v=>/^10\.\d{4,9}\/\S+$/.test(v)))]
  if(!found.length)throw Error('No DOIs found. Your existing snapshot is unchanged.')
- localStorage.rwZ5=JSON.stringify(found)
- zset=new Set(found);localStorage.rwZDate=localDay();zStatus5()
+ watchStorage.rwZ5=JSON.stringify(found)
+ zset=new Set(found);watchStorage.rwZDate=localDay();zStatus5()
 }
 function zStatus5(){
  const inFeed=D.papers.filter(p=>zset.has(p.id))
- $('zmsg').textContent=zset.size?zset.size+' unique DOIs · '+inFeed.length+' matches in this feed · Snapshot from '+localStorage.rwZDate:'No DOI snapshot yet.'
+ $('zmsg').textContent=zset.size?zset.size+' unique DOIs · '+inFeed.length+' matches in this feed · Snapshot from '+watchStorage.rwZDate:'No DOI snapshot yet.'
  $('zclear').hidden=!zset.size;$('znew').disabled=!Object.values(saved).some(p=>!zset.has(p.id))
  $('zresult').innerHTML=inFeed.slice(0,20).map(p=>'<li>'+link5(p)+'</li>').join('')
 }
@@ -407,7 +484,7 @@ async function sync5(e){
 }
 function zotero5(){
  if(zBusy)return
- $('lab5').innerHTML='<h2>Zotero library</h2><p>Match this feed against your personal library. Each import replaces the previous DOI snapshot. Only DOI values and the import date are saved in this browser. Items without DOIs cannot be matched.</p><div class="grid5"><article><b>Import a local export</b><p>In Zotero, export your library or collection as CSL JSON or RIS. Choose the file here. Its contents stay in your browser.</p><input id="zfile" type="file" accept=".json,.ris" onchange="file5(this)"></article><article><b>Read from Zotero Web</b><p>Use a <a target="_blank" rel="noreferrer" href="https://www.zotero.org/settings/keys/new">read-only personal library key</a>. This check sends the key only to Zotero and discards it after use. Run again to refresh.</p><form class="row" onsubmit="sync5(event)"><input type="password" id="zsecret" autocomplete="off" placeholder="Read-only key" aria-label="Zotero read-only key" required><button id="zgo">Check library</button></form></article></div><p id="zmsg" role="status"></p><div class="row"><button id="znew" onclick="batch5(Object.values(saved).filter(p=>!zset.has(p.id)))">Export missing saved papers · RIS</button><button id="zclear" onclick="zset.clear();localStorage.removeItem(\'rwZ5\');localStorage.removeItem(\'rwZDate\');zStatus5()">Clear snapshot</button></div><p>Import the RIS file in Zotero to add records. No changes are made to your account here. The first 20 matches appear below.</p><ol id="zresult"></ol>'
+ $('lab5').innerHTML='<h2>Zotero library</h2><p>Match this feed against your personal library. Each import replaces the previous DOI snapshot. Only DOI values and the import date are saved in this browser. Items without DOIs cannot be matched.</p><div class="grid5"><article><b>Import a local export</b><p>In Zotero, export your library or collection as CSL JSON or RIS. Choose the file here. Its contents stay in your browser.</p><input id="zfile" type="file" accept=".json,.ris" onchange="file5(this)"></article><article><b>Read from Zotero Web</b><p>Use a <a target="_blank" rel="noreferrer" href="https://www.zotero.org/settings/keys/new">read-only personal library key</a>. This check sends the key only to Zotero and discards it after use. Run again to refresh.</p><form class="row" onsubmit="sync5(event)"><input type="password" id="zsecret" autocomplete="off" placeholder="Read-only key" aria-label="Zotero read-only key" required><button id="zgo">Check library</button></form></article></div><p id="zmsg" role="status"></p><div class="row"><button id="znew" onclick="batch5(Object.values(saved).filter(p=>!zset.has(p.id)))">Export missing saved papers · RIS</button><button id="zclear" onclick="zset.clear();watchStorage.removeItem(\'rwZ5\');watchStorage.removeItem(\'rwZDate\');zStatus5()">Clear snapshot</button></div><p>Import the RIS file in Zotero to add records. No changes are made to your account here. The first 20 matches appear below.</p><ol id="zresult"></ol>'
  zStatus5()
 }
 const themes5=[
@@ -426,12 +503,12 @@ function ranked5(items){
 }
 let picks5=[]
 function card5(p,i,why){
- return '<article><small>'+esc(p.j)+' · '+p.d+(zset.has(p.id)?' · In Zotero snapshot':'')+'</small><h2>'+link5(p)+'</h2><p>'+esc(why)+'</p><div class="row">'+metric(p).label+accessLinks(p)+'</div><footer><button onclick="save5(this,'+i+')">'+(saved[p.id]?'★ Saved':'☆ Save')+'</button><button onclick="inspectPaper(this,'+i+',picks5)" aria-expanded="false">Abstract & citations</button><button onclick="batch5([picks5['+i+']])">RIS ↓</button><button onclick="similar6(picks5['+i+'])">Similar papers</button><button onclick="show7(picks5['+i+'])">Method review</button><button onclick="show7(picks5['+i+'],true)">Citation network</button></footer><div class="record" hidden></div></article>'
+ return '<article><small>'+esc(p.j)+' · '+p.d+(zset.has(p.id)?' · In Zotero snapshot':'')+'</small><h2>'+link5(p)+'</h2><p>'+esc(why)+'</p><div class="row">'+metric(p).label+accessLinks(p)+'</div><footer><button onclick="save5(this,'+i+')">'+(saved[p.id]?'★ Saved':'☆ Save')+'</button><button onclick="inspectPaper(this,'+i+',picks5)" aria-expanded="false">'+(p.tr&&!p.doi?'Abstract link':'Abstract & citations')+'</button><button onclick="batch5([picks5['+i+']])">RIS ↓</button><button onclick="similar6(picks5['+i+'])">Similar papers</button><button onclick="show7(picks5['+i+'])">Method review</button>'+(p.tr&&!p.doi?'':'<button onclick="show7(picks5['+i+'],true)">Citation network</button>')+'</footer><div class="record" hidden></div></article>'
 }
 function save5(btn,i){
  const p=picks5[i]
  if(saved[p.id])delete saved[p.id];else saved[p.id]=p
- localStorage.rwSaved=JSON.stringify(saved);btn.textContent=saved[p.id]?'★ Saved':'☆ Save'
+ watchStorage.rwSaved=JSON.stringify(saved);btn.textContent=saved[p.id]?'★ Saved':'☆ Save'
  $('stats').lastElementChild.querySelector('strong').textContent=Object.keys(saved).length
 }
 let weeklyText=''
@@ -457,7 +534,7 @@ function weekly5(){
   weeklyText+='\n## '+t.name+' · '+t.items.length+'\n\n'+t.prompt+'\n'
   return '<h3>'+esc(t.name)+' · '+t.items.length+'</h3><p>'+esc(t.prompt)+'</p><div class="grid5">'+selections.map(p=>{
    used.add(p.id);const i=picks5.push(p)-1
-   weeklyText+='\n- '+p.title+' — '+p.j+' ('+p.d+'). https://doi.org/'+p.id+'\n'
+   weeklyText+='\n- '+p.title+' — '+p.j+' ('+p.d+'). '+recordURL(p)+'\n'
    const m=links4(p)[0]
    return card5(p,i,m?'Project connection — '+projects[m.k][0]+' via '+m.terms.join(' and '):angle4(p)||'Compare the study population and data source with the other papers in this section.')
   }).join('')+'</div>'
@@ -546,8 +623,8 @@ function changeView(i){
 function draw(){
 if(!D)return
 train6();watchPanel()
-$('stats').innerHTML=[[D.papers.length,'Papers incl. preprints'],[D.papers.filter(p=>p.d>=new Date(Date.now()-6*86400000).toISOString().slice(0,10)).length,'Published in 7 days'],[D.sources.filter(x=>x[1]).length,'Journals monitored'],[Object.keys(saved).length,'Saved papers']].map(([n,l])=>'<div><small>'+l+'</small><strong>'+n+'</strong></div>').join('')
-$('tabs').innerHTML=[6,15,16,0,1,7,8,2,3,4,5].map(i=>'<button data-view="'+i+'" class="'+(view===i?'on':'')+'" onclick="changeView('+i+')">'+['Latest','Recommended','My list','Journals & sources','Following','Preprints','Daily ten','Projects','Citations',...pages5.map(t=>t[0]),'Discover','Methods'][i]+(i===8&&cit.fresh?.length?' •':'')+'</button>').join('')
+$('stats').innerHTML=[[D.papers.length,trMode?'TR Dizin papers':'Papers incl. preprints'],[D.papers.filter(p=>p.d>=new Date(Date.now()-6*86400000).toISOString().slice(0,10)).length,'Published in 7 days'],[D.sources.filter(x=>x[1]).length,trMode?'Journals represented':'Journals monitored'],[Object.keys(saved).length,'Saved papers']].map(([n,l])=>'<div><small>'+l+'</small><strong>'+n+'</strong></div>').join('')
+$('tabs').innerHTML=[6,15,16,0,1,7,8,2,3,4,5].filter(i=>!trMode||i!==5).map(i=>'<button data-view="'+i+'" class="'+(view===i?'on':'')+'" onclick="changeView('+i+')">'+['Latest','Recommended','My list','Journals & sources','Following','Preprints','Daily ten','Projects','Citations',...pages5.map(t=>t[0]),'Discover','Methods'][i]+(i===8&&cit.fresh?.length?' •':'')+'</button>').join('')
 panel4()
 panel5()
 panel6()
@@ -557,7 +634,7 @@ if(view!==2&&view!==4)papers=papers.filter(p=>view===5?p.pre:!p.pre)
 if($('novel5').checked&&zset.size)papers=papers.filter(p=>!zset.has(p.id))
 $('novel5').disabled=!zset.size
 if($('methods').checked)papers=papers.filter(p=>p.signal)
-if($('access').value)papers=papers.filter(p=>$('access').value==='pdf'?p.pdf:p.pdf||p.open)
+if(!trMode&&$('access').value)papers=papers.filter(p=>$('access').value==='pdf'?p.pdf:p.pdf||p.open)
 if(view===1)papers=papers.filter(p=>!dismiss6.has(p.id))
 if(view===4)papers=papers.filter(p=>reasons(p).length)
 if(view===6)papers=todayList.map(id=>papers.find(p=>p.id===id)).filter(p=>p&&(briefFilter===-1||links4(p).some(m=>m.k===briefFilter)))
@@ -565,7 +642,7 @@ if(view===7)papers=papers.filter(p=>links4(p).some(m=>(selected===-1||m.k===sele
 if(view===15)papers=choose6(papers)
 if(view===16)papers=select7(papers)
 let cutoff=new Date(Date.parse(localDay())-($('days').value-1)*86400000).toISOString().slice(0,10)
-let filtered=papers.filter(p=>match(p)&&(!read.has(p.id)||!$('unread').checked)&&(p.d>=cutoff||view===2&&$('days').value==='120'))
+let filtered=papers.filter(p=>match(p)&&(!read.has(p.id)||!$('unread').checked)&&(trMode&&$('days').value==='5000'||p.d>=cutoff||!trMode&&view===2&&$('days').value==='120'))
 
 $('fields').innerHTML='<small>FIELDS</small>'+['All fields',...D.fields].map((n,i)=>'<button class="'+(field===i-1?'on':'')+'" onclick="field='+(i-1)+';limit=30;draw()">'+esc(n)+' <small>'+filtered.filter(p=>!i||p.f.includes(i-1)).length+'</small></button>').join('')
 results=filtered.filter(p=>(field===-1||p.f.includes(field)))
@@ -582,22 +659,28 @@ if(view===1||view===7){
 $('batch5').hidden=view===3||!results.length
 $('mark').hidden=view===3||!results.length
 $('more').hidden=view===3||results.length<=limit
+if(trMode)$('trSort').hidden=![0,2,4].includes(view)
+const seenFirst=trMode&&!$('trSort').hidden&&$('trSort').value==='seen'
+if(seenFirst)results.sort((a,b)=>b.seen.localeCompare(a.seen)||b.d.localeCompare(a.d))
 if(view===3){
+if(trMode)return sourcesTR()
 let rows=D.sources.filter(([j,s])=>{let m=metrics.find(x=>x[0]===s);return match({j:m?.[1]||j,s})&&(field<0||D.catalog?.[s]?.field===field||results.some(p=>p.s===s))&&(!($('access').value||$('methods').checked||$('unread').checked)||results.some(p=>p.s===s))})
 $('count').textContent=rows.length+' sources · counts from last check'
 $('list').innerHTML=rows.map(([j,s,n,checked])=>{let name=metrics.find(x=>x[0]===s)?.[1]||j;return '<article><b>'+esc(name)+'</b><p class="sub">'+(s?'ISSN '+esc(s):'Title search')+' · '+(n===null?'Check failed':n+' matches')+' · '+esc(checked||'')+(s?(D.catalog?.[s]?.core?' · Core':' · Rotating'):'')+'</p><div class="row">'+(s?metric({s,j:name}).label:'')+'</div></article>'}).join('')||'No matching sources.'
 return}
-$('count').textContent=results.length+(results.length===1?' paper · ':' papers · ')+(view===15?'Discovery results':view===16?'Development and evaluation cues first':view===6?'Daily selection':view===7?'Project matches':view===5?'Preprints only · Newest first':view===1?'Watchlist matches, methods and cross-field papers':'Newest first')
-$('list').innerHTML=results.slice(0,limit).map((p,i)=>'<article><div class="row"><span class="j">'+esc(p.j)+'</span><small class="push">'+esc(p.d)+(read.has(p.id)?' · Read':'')+'</small></div><h2><a target="_blank" href="https://doi.org/'+esc(encodeURI(p.id))+'">'+esc(p.title)+' ↗</a></h2><div class="sub">'+esc(p.names?.join(', ')||p.a)+'</div><div class="row" style="margin:12px 0">'+metric(p).label+accessLinks(p)+(zset.has(p.id)?'<span class="badge">In Zotero snapshot</span>':'')+'</div>'+(p.signal?'<div class="signal">Method cue · '+esc(p.signal)+'</div>':'')+(reasons(p).length?'<div class="why">Following · '+esc(reasons(p).map(w=>w.value).join(' · '))+'</div>':'')+explain4(p)+note6(p)+'<footer><small>'+p.f.map(k=>esc(D.fields[k])).join(' · ')+'</small><button class="push" aria-expanded="false" onclick="inspectPaper(this,'+i+')">Abstract & citations</button><button onclick="save('+i+')">'+(saved[p.id]?'★ Saved':'☆ Save')+'</button><button onclick="toggle('+i+')">'+(read.has(p.id)?'Unread':'Mark read')+'</button><button onclick="ris('+i+')">RIS ↓</button></footer><footer><button onclick="similar6(results['+i+'])">Similar papers</button><button onclick="show7(results['+i+'])">Method review</button><button onclick="show7(results['+i+'],true)">Citation network</button><button class="push" onclick="dismissPaper6(results['+i+'].id)">'+(dismiss6.has(p.id)?'Undo dismissal':'Dismiss')+'</button></footer><div class="record" hidden></div></article>').join('')||'<article>No papers match this view. Check your filters or add another watch term.</article>'
+$('count').textContent=results.length+(results.length===1?' paper · ':' papers · ')+(view===15?'Discovery results':view===16?'Development and evaluation cues first':view===6?'Daily selection':view===7?'Project matches':view===5?'Preprints only · Newest first':view===1?'Watchlist matches, methods and cross-field papers':seenFirst?'Recently added':'Newest first')
+$('list').innerHTML=results.slice(0,limit).map((p,i)=>'<article><div class="row"><span class="j">'+esc(p.j)+'</span><small class="push">'+esc(p.d)+(read.has(p.id)?' · Read':'')+'</small></div><h2><a target="_blank" href="'+esc(recordURL(p))+'">'+esc(p.title)+' ↗</a></h2>'+(p.en?'<p class="sub">'+esc(p.en)+'</p>':'')+'<div class="sub">'+esc(p.names?.join(', ')||p.a)+'</div><div class="row" style="margin:12px 0">'+metric(p).label+accessLinks(p)+(zset.has(p.id)?'<span class="badge">In Zotero snapshot</span>':'')+'</div>'+(p.signal?'<div class="signal">Method cue · '+esc(p.signal)+'</div>':'')+(reasons(p).length?'<div class="why">Following · '+esc(reasons(p).map(w=>w.value).join(' · '))+'</div>':'')+explain4(p)+note6(p)+'<footer><small>'+p.f.map(k=>esc(D.fields[k])).join(' · ')+'</small><button class="push" aria-expanded="false" onclick="inspectPaper(this,'+i+')">'+(p.tr&&!p.doi?'Abstract link':'Abstract & citations')+'</button><button onclick="save('+i+')">'+(saved[p.id]?'★ Saved':'☆ Save')+'</button><button onclick="toggle('+i+')">'+(read.has(p.id)?'Unread':'Mark read')+'</button><button onclick="ris('+i+')">RIS ↓</button></footer><footer><button onclick="similar6(results['+i+'])">Similar papers</button><button onclick="show7(results['+i+'])">Method review</button>'+(p.tr&&!p.doi?'':'<button onclick="show7(results['+i+'],true)">Citation network</button>')+'<button class="push" onclick="dismissPaper6(results['+i+'].id)">'+(dismiss6.has(p.id)?'Undo dismissal':'Dismiss')+'</button></footer><div class="record" hidden></div></article>').join('')||'<article>No papers match this view. Check your filters or add another watch term.</article>'
 }
-function ris(i){let p=results[i],a=document.createElement('a');a.href=URL.createObjectURL(new Blob([[p.pre?'TY  - UNPB':'TY  - JOUR','TI  - '+p.title,...(p.ris||p.names||[]).map(n=>'AU  - '+n),'JO  - '+p.j,'PY  - '+p.d.slice(0,4),'DO  - '+p.id,'UR  - https://doi.org/'+p.id,'ER  - '].join('\r\n')],{type:'application/x-research-info-systems'}));a.download='publication.ris';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
-function save(i){let p=results[i];if(saved[p.id])delete saved[p.id];else saved[p.id]=p;localStorage.rwSaved=JSON.stringify(saved);draw()}
-function sync(){localStorage.rwRead=JSON.stringify([...read]);draw()}
+function ris(i){let p=results[i],a=document.createElement('a');a.href=URL.createObjectURL(new Blob([[p.pre?'TY  - UNPB':'TY  - JOUR','TI  - '+p.title,...(p.ris||p.names||[]).map(n=>'AU  - '+n),'JO  - '+p.j,'PY  - '+p.d.slice(0,4),...(p.tr&&!p.doi?[]:['DO  - '+p.id]),...(p.tr?['DB  - TR Dizin']:[]),'UR  - '+recordURL(p),'ER  - '].join('\r\n')],{type:'application/x-research-info-systems'}));a.download='publication.ris';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+function save(i){let p=results[i];if(saved[p.id])delete saved[p.id];else saved[p.id]=p;watchStorage.rwSaved=JSON.stringify(saved);draw()}
+function sync(){watchStorage.rwRead=JSON.stringify([...read]);draw()}
 function toggle(i){let id=results[i].id;read.has(id)?read.delete(id):read.add(id);sync()}
 function markAll(){results.forEach(p=>read.add(p.id));sync()}
 function reset(){field=-1;if(view===16){lens7=-1;$('new7').checked=false}if(view===15)topic6=-1;briefFilter=-1;projectMode='any';limit=30;document.querySelectorAll('section input,section select').forEach(e=>e.tagName==='SELECT'?e.selectedIndex=0:e.type==='checkbox'?e.checked=false:e.value='');draw()}
 document.querySelectorAll('section input,section select').forEach(e=>e.oninput=()=>{limit=30;draw()})
-async function refresh(){if(zBusy)return;try{let r=await fetch('feed.json',{cache:'no-store'});if(!r.ok)throw Error();D=await r.json();prepare4();classify7();draw();if(tracked.length&&cit.day!==localDay()&&!problem)checkCitations();$('status').textContent='Crossref · '+new Date(D.updated).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})}catch(e){$('status').textContent='Feed unavailable · retry refresh';console.error(e)}}
+async function refresh(){if(zBusy)return;try{let r=await fetch(trMode?'turkiye/methods.json':'feed.json',{cache:'no-store'});if(!r.ok)throw Error();D=await r.json();if(trMode)D=adaptTR(D);prepare4();classify7();draw();if(tracked.length&&cit.day!==localDay()&&!problem)checkCitations();$('status').textContent=(trMode?'TR Dizin · '+(Object.values(D.checks||{}).some(c=>!c.ok)?'Partial coverage · ':''):'Crossref · ')+new Date(D.updated).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})}catch(e){$('status').textContent='Feed unavailable · retry refresh';console.error(e)}
+ if(trMode)parent.document.getElementById('trStatus').textContent=$('status').textContent
+}
 const frameTR=$('turkishFrame'), tabsTR=[$('intlTab'),$('trTab')]
 let observerTR
 function themeTR(){
@@ -607,27 +690,19 @@ new MutationObserver(themeTR).observe(document.body,{attributes:true,attributeFi
 frameTR.onload=()=>{
  const doc=frameTR.contentDocument,main=doc?.querySelector('main')
  if(!main)return
- const style=doc.createElement('style')
- style.textContent=`
- body{background:transparent;font-size:14px}main{width:100%;max-width:none;margin:0;display:flow-root}
- header{display:none}h1{font-size:22px;margin:0}article,details{background:#121722;border-color:#273146}
- body.light{color:#122034}.light :is(article,details,button,input,select){background:white;border-color:#ced8e5}
- .light :is(small,p,.dim){color:#52617b}.light a{color:#185496}.light h2 a{color:inherit}
- .light :is(.mint,.on,button:hover){color:#097153}.light aside button.on{background:#dfecff}
- .light .badge{color:#903044}`
- doc.head.append(style);themeTR()
+ themeTR()
  observerTR?.disconnect()
  observerTR=new ResizeObserver(()=>{if(main.offsetHeight)frameTR.style.height=main.offsetHeight+2+'px'})
  observerTR.observe(main)
 }
 function selectCollection(tr,write=false){
  $('international').hidden=$('status').hidden=tr
- $('turkish').hidden=!tr
+ $('trStatus').hidden=$('turkish').hidden=!tr
  tabsTR.forEach((tab,i)=>{
   const active=i===Number(tr)
   tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1
  })
- if(tr&&!frameTR.hasAttribute('src'))frameTR.src='turkiye/'
+ if(tr&&!frameTR.hasAttribute('src'))frameTR.src='?embed=tr'
  if(write){
   const url=new URL(location.href)
   if(tr)url.searchParams.set('tab','tr-dizin')
@@ -637,7 +712,7 @@ function selectCollection(tr,write=false){
 }
 function refreshCollection(){
  if($('turkish').hidden)return refresh()
- frameTR.contentWindow.location.reload()
+ frameTR.contentWindow.refresh?.()
 }
 tabsTR.forEach((tab,i)=>{
  tab.onclick=()=>selectCollection(Boolean(i),true)
@@ -650,6 +725,26 @@ tabsTR.forEach((tab,i)=>{
 })
 function restoreCollection(){selectCollection(new URL(location.href).searchParams.get('tab')==='tr-dizin')}
 addEventListener('popstate',restoreCollection)
-restoreCollection()
+if(trMode){
+ initTR()
+ const dialog=$('focus7')
+ function positionDialog(){
+  dialog.style.setProperty('--top',Math.max(0,-window.frameElement.getBoundingClientRect().top)+20+'px')
+  dialog.style.setProperty('--height',Math.max(140,parent.innerHeight-60)+'px')
+ }
+ parent.addEventListener('scroll',positionDialog,{passive:true})
+ parent.addEventListener('resize',positionDialog)
+ const originalShow=show7
+ show7=(p,network)=>{
+  positionDialog()
+  if(!p.tr||p.doi)return originalShow(p,network)
+  paper7=p
+  $('focusTitle').textContent=p.title
+  $('focusBody').innerHTML=checklist7(p,methods7.get(p.id)?.ids[0])+'<p>No DOI supplied. <a target="_blank" href="'+esc(recordURL(p))+'">Read the TR Dizin abstract ↗</a></p>'
+  dialog.querySelectorAll('button[onclick^="network7"],button[onclick^="assess7"]').forEach(b=>b.hidden=true)
+  dialog.showModal()
+ }
+ dialog.addEventListener('close',()=>dialog.querySelectorAll('button').forEach(b=>b.hidden=false))
+}else restoreCollection()
 refresh();setInterval(refresh,900000)
 </script></html>

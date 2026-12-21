@@ -32,12 +32,12 @@ const engine6=(()=>{
   }).catch(e=>{pending=null;throw e})
   await pending
   if(corpus!==D){
-   byId=new Map(D.papers.map(p=>[p.id,encode(p.title)]));corpus=D
+   byId=new Map(D.papers.map(p=>[p.id,encode(p.en||p.title)]));corpus=D
   }
  }
  function ranked(s){
   const q=encode(s),scores=new Map()
-  const rules=concepts6(s),titles=new Map(D.papers.map(p=>[p.id,plain4(p.title)]))
+  const rules=concepts6(s),titles=new Map(D.papers.map(p=>[p.id,plain4([p.title,p.en].join(' '))]))
   for(const [id,v] of byId){
    let sum=0
    for(let i=0;i<256;i++)sum+=q[i]*v[i]
@@ -49,7 +49,7 @@ const engine6=(()=>{
  }
  return {load,ranked}
 })()
-let dismiss6=new Set(JSON.parse(localStorage.rwDismiss6||'[]')),taste6=[],mode6='search',ranks6=new Map(),active6='',seed6='',request6=0,rotate6=0,topic6=-1
+let dismiss6=new Set(JSON.parse(watchStorage.rwDismiss6||'[]')),taste6=[],mode6='search',ranks6=new Map(),active6='',seed6='',request6=0,rotate6=0,topic6=-1
 const field6=p=>D.catalog?.[p.s]?.field??p.f[0]
 function train6(){
  if(!D)return
@@ -63,7 +63,7 @@ function train6(){
 function preference6(p){return p.f.reduce((a,k)=>a+(taste6[k]||0),0)/Math.max(1,p.f.length)}
 function dismissPaper6(id){
  dismiss6.has(id)?dismiss6.delete(id):dismiss6.add(id)
- localStorage.rwDismiss6=JSON.stringify([...dismiss6]);localStorage.removeItem('rwDaily');draw()
+ watchStorage.rwDismiss6=JSON.stringify([...dismiss6]);watchStorage.removeItem('rwDaily');draw()
 }
 function shuffle6(p){
  let h=2166136261
@@ -88,12 +88,12 @@ async function ask6(s,seed=''){
   if(seq!==request6)return
   $('busy6').textContent='Model unavailable · Showing title word matches only'
   const words=new Set(plain4(s).split(' ').filter(t=>t.length>3))
-  ranks6=new Map(D.papers.map(p=>[p.id,plain4(p.title).split(' ').filter(t=>words.has(t)).length]))
+  ranks6=new Map(D.papers.map(p=>[p.id,plain4([p.title,p.en].join(' ')).split(' ').filter(t=>words.has(t)).length]))
  }
  draw()
 }
 function similar6(p){
- changeView(15);topic6=-1;ask6(p.title,p.id);$('discover6').scrollIntoView({block:'start'})
+ changeView(15);topic6=-1;ask6(p.en||p.title,p.id);$('discover6').scrollIntoView({block:'start'})
 }
 function gaps6(){
  const totals=D.fields.map((f,i)=>{const group=D.papers.filter(p=>!p.pre&&p.f.includes(i));return {i,f,total:group.length,owned:group.filter(p=>zset.has(p.id)).length}})
@@ -152,7 +152,7 @@ let methods7=new Map(),lens7=-1,paper7,seq7=0
 function classify7(){
  methods7.clear()
  for(const p of D.papers){
-  const title=p.title,ids=lenses7.map((l,i)=>l[1].test(title)?i:-1).filter(i=>i>=0)
+  const title=[p.title,p.en].join(' '),ids=lenses7.map((l,i)=>l[1].test(title)?i:-1).filter(i=>i>=0)
   const cue=innovation7.test(title)
   const flag=p.signal||/method|estimat|measur|modeling|modelling|data ?set|experiment|replication|forecast|research design|machine learning|text analysis|inference|sampling|coding|annotation|identification/i.test(title)
   if(p.f.includes(12)&&(flag||cue||p.s==='1047-1987')&&!ids.includes(4)&&!ids.includes(5))ids.push(/international|conflict|peace|security|foreign policy/i.test(p.j)?5:4)

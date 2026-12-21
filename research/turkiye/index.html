@@ -1,45 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Türkiye Watch · TR Dizin</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#0b1017;color:#edf3fb;font:15px/1.55 system-ui,sans-serif}main{max-width:1130px;width:94%;margin:32px auto}a{color:#8abfff;text-decoration:none}a:hover{text-decoration:underline}header,nav,.row,footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.end{margin-left:auto}header{padding-bottom:16px;border-bottom:1px solid #2c3646}.flag{background:#bd4149;color:white;border-radius:7px;padding:4px 9px;font-weight:700;letter-spacing:.07em}h1{font-size:32px;letter-spacing:-1px;margin:24px 0 0}h2{font-size:18px;line-height:1.36;margin:9px 0}h2 a{color:inherit}small,p,.dim{color:#aabbd1}p{margin:5px 0 18px}.mint{color:#76ddbb}button,select,input{font:inherit;font-size:14px;background:#141e2d;color:inherit;border:1px solid #334257;border-radius:8px;padding:9px 12px;max-width:100%;min-width:0}button,select{cursor:pointer}button:hover,.on{border-color:#76ddbb;color:#76ddbb}#q{flex:1 1 270px}nav{margin-bottom:12px}.layout{display:grid;grid-template-columns:242px 1fr;gap:20px;margin:22px 0}aside button{width:100%;text-align:left;border:0;background:none;display:flex;gap:9px;align-items:center;justify-content:space-between}aside button.on{background:#19303a}article,details{padding:17px 21px;border:1px solid #2a394b;background:#121b28;border-radius:12px;margin-bottom:12px;overflow-wrap:anywhere}details{margin:17px 0;font-size:14px}summary{cursor:pointer}footer{margin-top:14px}footer button{font-size:13px;padding:5px 11px}.badge{color:#ffafb0;font-weight:600}.row{font-size:13px}section,aside{min-width:0}#count{margin:0 0 12px}#more{margin:10px auto}#more:not([hidden]){display:block}@media(max-width:730px){main{margin:16px auto}.layout{display:block}aside{display:flex;overflow-x:auto;margin-bottom:17px}aside button{white-space:nowrap;width:auto}article{padding:14px}header .end{margin:0}h1{font-size:27px}}
-</style>
-<main><header><span class="flag">TR DİZİN</span><b>Türkiye Watch</b><a class="end" href="../">International Research Watch ↗</a></header>
-<h1>Research methods in Türkiye</h1><p>Method development, comparison and critique in the social sciences.</p>
-<div id="status" class="mint">Loading the separate TR Dizin feed…</div>
-<details><summary>How papers enter this collection</summary><p>TR Dizin social science journal records only. The initial screen used Turkish and English titles. Subsequent checks require evidence of a methods contribution in the title or abstract. A study using a method for a substantive question does not qualify on that basis alone. Automatic decisions can misclassify papers.</p><p>Each update checks nine of 36 rotating searches, up to 50 records per search. The archive covers ten calendar years. Issue dates come from TR Dizin. “First seen” records discovery here, which may be later than publication. Saved and read items stay in this browser and are independent of international recommendations.</p><a href="https://search.trdizin.gov.tr/" target="_blank">TR Dizin search ↗</a></details>
-<nav><input aria-label="Search" placeholder="Search in Turkish or English" id="q" type="search"><select id="year" aria-label="Year"><option value="">All years</option></select><select id="lang" aria-label="Language"><option value="">All languages</option><option value="TUR">Türkçe</option><option value="ENG">English</option></select><select id="sort" aria-label="Order"><option value="date">Publication date</option><option value="seen">First seen</option></select></nav>
-<nav><button id="saved">Saved</button><button id="unread">Unread</button><button onclick="clearFilters()">Reset</button><button class="end" id="ris">Export results · RIS</button></nav>
-<div class="layout"><aside id="areas"></aside><section><div id="count"></div><div id="list"></div><button id="more">Show more</button></section></div></main>
-<script src="../discovery/bilingual.js"></script>
-<script>
-const $=id=>document.getElementById(id),e=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
-const savedTR=new Set(JSON.parse(localStorage.trMethodsSaved||'[]')),readTR=new Set(JSON.parse(localStorage.trMethodsRead||'[]'))
-let data,area=-1,results=[],limit=25,saveOnly=false,unread=false
-function toggle(key,id){const a=key==='Saved'?savedTR:readTR;a.has(id)?a.delete(id):a.add(id);localStorage['trMethods'+key]=JSON.stringify([...a]);draw()}
-function clearFilters(){area=-1;saveOnly=unread=false;limit=25;$('q').value='';document.querySelectorAll('select').forEach(el=>el.selectedIndex=0);draw()}
-function draw(){
- if(!data)return
- const raw=trNorm($('q').value),translated=trNorm(bilingual8(raw))
- const matches=data.papers.filter(p=>{
- const text=trNorm([p.title,p.en,...p.authors,p.doi,p.journal,p.id].join(' '))
- return (!raw||[raw,translated].some(query=>query.split(' ').every(word=>text.includes(word))))&&(!$('year').value||String(p.year)===$('year').value)&&(!$('lang').value||p.lang===$('lang').value)&&(!saveOnly||savedTR.has(p.id))&&(!unread||!readTR.has(p.id))
- })
- $('areas').innerHTML=['All methods',...data.fields].map((n,i)=>'<button class="'+(i-1===area?'on':'')+'" onclick="area='+(i-1)+';limit=25;draw()">'+e(n)+' <small>'+matches.filter(p=>i===0||p.fields.includes(i-1)).length+'</small></button>').join('')
- results=matches.filter(p=>area<0||p.fields.includes(area))
- if($('sort').value==='seen')results.sort((a,b)=>b.seen.localeCompare(a.seen))
- $('saved').textContent='Saved · '+savedTR.size;$('saved').classList.toggle('on',saveOnly);$('unread').classList.toggle('on',unread)
- $('count').textContent=results.length+' papers';$('more').hidden=results.length<=limit;$('ris').disabled=!results.length
- $('list').innerHTML=results.slice(0,limit).map(p=>'<article><div class="row"><span class="badge">TR Dizin</span><a target="_blank" href="https://search.trdizin.gov.tr/tr/dergi/detay/'+e(p.jid)+'">'+e(p.journal)+'</a><span class="end">'+e(p.date)+'</span></div><h2><a target="_blank" href="https://search.trdizin.gov.tr/tr/yayin/detay/'+e(p.id)+'">'+e(p.title)+' ↗</a></h2>'+(p.en?'<div class="dim">'+e(p.en)+'</div>':'')+'<p>'+e(p.authors.join(', '))+'</p><div class="mint">'+p.fields.map(k=>e(data.fields[k])).join(' · ')+'</div><small>'+e(p.reason)+' · First seen '+e(p.seen)+'</small><footer><a href="https://search.trdizin.gov.tr/tr/yayin/detay/'+e(p.id)+'" target="_blank">Record & abstract ↗</a>'+(p.doi?'<a href="https://doi.org/'+e(encodeURI(p.doi))+'" target="_blank">DOI ↗</a>':'')+'<button class="end" onclick="toggle(\'Saved\',\''+p.id+'\')">'+(savedTR.has(p.id)?'★ Saved':'☆ Save')+'</button><button onclick="toggle(\'Read\',\''+p.id+'\')">'+(readTR.has(p.id)?'Mark unread':'Mark read')+'</button></footer></article>').join('')||'<article>No methods papers match these filters.</article>'
-}
-$('ris').onclick=()=>{
- const text=results.map(p=>['TY  - JOUR','TI  - '+p.title,...p.authors.map(a=>'AU  - '+a),'JO  - '+p.journal,'PY  - '+p.year,...(p.doi?['DO  - '+p.doi]:[]),'DB  - TR Dizin','UR  - https://search.trdizin.gov.tr/tr/yayin/detay/'+p.id,'ER  - '].join('\r\n')).join('\r\n\r\n')
- const a=document.createElement('a');a.download='TR-Dizin-methods.ris';a.href=URL.createObjectURL(new Blob([text],{type:'application/x-research-info-systems'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
-}
-$('more').onclick=()=>{limit+=25;draw()};$('saved').onclick=()=>{saveOnly=!saveOnly;draw()};$('unread').onclick=()=>{unread=!unread;draw()}
-document.querySelectorAll('select,input').forEach(el=>el.oninput=()=>{limit=25;draw()})
-fetch('methods.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
- data=d;const years=[...new Set(d.papers.map(p=>p.year))].sort((a,b)=>b-a)
- $('year').innerHTML+=years.map(y=>'<option>'+y+'</option>').join('')
- const failed=Object.values(data.checks).filter(c=>!c.ok).length
- $('status').textContent=d.papers.length+' papers · '+years.at(-1)+'–'+years[0]+' · Last check '+d.updated.slice(0,10)+(failed?' · '+failed+' searches unavailable':'');draw()
-}).catch(()=>$('status').textContent='Feed unavailable. Please retry later.')
-</script></html>
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research Watch · TR Dizin</title>
+<script>location.replace(window===parent?'../?tab=tr-dizin':'../?embed=tr')</script>
+<a href="../?tab=tr-dizin" target="_top">Open TR Dizin in Research Watch</a></html>
