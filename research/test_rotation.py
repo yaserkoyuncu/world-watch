@@ -19,8 +19,12 @@ with tempfile.TemporaryDirectory() as tmp:
  def mock(job):
   seen.add(job[1]);return extract(job,[])
  collect.fetch=mock
+ initial=json.load(open(t))['cycle']
  for i in range(4):
   main()
-  assert json.load(open(t))['cycle']==(i+1)%4
+  assert json.load(open(t))['cycle']==(initial+i+1)%4
  assert seen==set(catalog)|{''}
  print('4 rotations OK')
+assert classify('theory building in social science',8,'')
+assert not classify('item response theory in education',8,'')
+assert not classify('migration and fertility',8,'')

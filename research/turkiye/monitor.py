@@ -17,7 +17,7 @@ QUERIES=[
 'büyük veri|big data|hesaplamalı sosyal bilim|computational social science|dijital yöntemler|dijital etnografi|digital ethnography',
 'metin madenciliği|text mining|konu modelleme|topic modeling|sentiment analysis|duygu analizi|içerik analizi yöntemi',
 'doğal dil işleme|natural language processing|metin analizi|text as data|sosyal ağ analizi|social network analysis',
-'dijital demografi|digital demography|nüfus tahmin|nüfus projeksiyon|demographic methods|göçün ölçülmesi|demografik analiz yöntemleri|ölümlülük tabloları',
+'dijital demografi|digital demography|teori inşası|kuram oluşturma|kuram geliştirme|teori geliştirme|teori oluşturma|kuram inşası|sosyal teori|sosyal kuram|theory building|theory construction|theorizing in social science',
 'nedensel çıkarım|causal inference|farkların farkı|difference in differences|sentetik kontrol|synthetic control|eğilim skoru|regresyon süreksizlik|regression discontinuity',
 'duyarlılık analizi|sensitivity analysis|kayıp veri|eksik veri|missing data|çoklu atama|yapısal eşitlik modellemesi|structural equation modeling',
 'süreç izleme|süreç takibi|process tracing|political methodology|uluslararası ilişkilerde yöntem|siyaset biliminde yöntem|uluslararası ilişkilerde metodoloji',
@@ -52,7 +52,7 @@ def search(q):
     with urllib.request.urlopen(req,timeout=24) as r:
         data=json.load(r)['hits']['hits']
     return [x['_source'] for x in data]
-FIELDS=['Social research methods','Mixed methods','Computational social science','AI & social research','Survey methodology','Text as data','Qualitative methods','Digital demography','Population studies','Sociology of science','Statistics & causal inference','Philosophy of social science','Political science & IR methods']
+FIELDS=['Social research methods','Mixed methods','Computational social science','AI & social research','Survey methodology','Text as data','Qualitative methods','Digital demography','Social theory & theory building','Sociology of science','Statistics & causal inference','Philosophy of social science','Political science & IR methods']
 def plain(s):
     return ' '.join(html.unescape(re.sub('<[^>]*>',' ',str(s or ''))).split())
 def norm(s):
@@ -67,7 +67,7 @@ patterns=[
  r'text mining|metin madenciligi|text analysis|metin analizi|text as data|topic model|konu model|duygu analiz|sentiment analysis|natural language processing|dogal dil isleme|content analysis|icerik analiz',
  r'nitel arastirma|qualitative research|qualitative data|nitel veri|tematik analiz|thematic analysis|grounded theory|gomulu teori|etnograf|ethnograph|fenomenoloj|phenomenolog|gorusme|interview|meta sentez|yazi(n|m) tarama|sistematik derleme|systematic review|evidence synthesis|meta synthesis|qualitative synthesis',
  r'digital demograph|dijital demograf|mobile phone data|cep telefonu verileri',
- r'demograf|demograph|nufus|population (?:estimate|forecast|projection)|mortality|olumluluk|fertility|dogurganlik|goc verileri|migration data',
+ r'(?:sosyal|sosyolojik|toplumsal|sosyal bilimlerde) (?:teori|kuram)|(?:teori|kuram) (?:insa|olustur|gelistir|kurma|uret)|(?:social|sociological|social science) theor|theory[ -](?:building|making|construction|development)|theori[sz]ing in social science',
  r'bibliyometri|bibliometric|scientometric|bilimsel yayincilik|bilimsel arastirma|scholarly|academic writing|akademik yazim|research ethics|arastirma etigi',
  r'istatistiksel|tahminci|estimator|nedensel cikarim|causal inference|regression|regresyon|synthetic control|sentetik kontrol|farklarin farki|difference in differences|egilim skoru|propensity score|missing data|kayip veri|eksik veri|bootstrap|monte carlo|latent class|ortuk sinif|yapisal esitlik|structural equation|bayes|panel veri|kumeleme|cluster analysis|model selection',
  r'epistemoloj|epistemolog|sosyal bilimler felsefesi|philosophy of social science|sosyal bilimlerde|sosyal bilimlerin',
@@ -102,7 +102,8 @@ def record(x):
     out=classify(' | '.join(titles.values()),' '.join(plain(v.get('abstract')) for v in entries))
     if rid in screen['skip']:return
     if rid in screen['keep']:
-        f=screen['keep'][rid] or out[0]
+        f=screen['keep'][rid] or (out[0] if out else [])
+        if not f:return
         reason='Initial title screen'
     else:
         if not out:return
