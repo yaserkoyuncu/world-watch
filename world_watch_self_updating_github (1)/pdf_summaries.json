@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-20T10:25:08.274101+00:00",
+  "last_checked": "2026-12-21T12:21:45.214816+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -82,7 +82,7 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.sipri.org/publications/2026/partner-publications/climate-peace-and-security-fact-sheet-somalia-2026",
-      "checked": "2026-12-13T19:32:05.436179+00:00",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
       "pipeline_version": 4
     },
     "22bec4b602c907": {
@@ -352,7 +352,7 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.worldbank.org/en/programs/debt-statistics",
-      "checked": "2026-12-12T20:08:22.944349+00:00",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
       "pipeline_version": 4
     },
     "7a984dba67c5a5": {
@@ -369,7 +369,7 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/476050d2-f507-4554-b536-cb5d1863cd71/content",
       "report_url": "https://www.who.int/publications/i/item/B09970",
-      "checked": "2026-12-12T20:08:22.944349+00:00",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
       "pipeline_version": 4
     },
     "be7cfc7fe39350": {
@@ -386,14 +386,14 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications/fm/issues/2026/10/05/fiscal",
       "report_url": "https://www.imf.org/en/publications/fm/issues/2026/10/05/fiscal-monitor-october-2026",
-      "checked": "2026-12-13T19:32:05.436179+00:00",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
       "pipeline_version": 4
     },
     "e5208877a4e58e": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/8a101af1-4724-47a2-871f-addb6e1f8c11/content",
       "report_url": "https://www.who.int/publications/i/item/9789240124653",
-      "checked": "2026-12-13T19:32:05.436179+00:00",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
       "pipeline_version": 4
     },
     "a62e18604cd09c": {
@@ -811,7 +811,7 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/5e5fb024-d0c2-4dd8-8832-6a6ea343828c/content",
       "report_url": "https://www.who.int/publications/i/item/9789292800734",
-      "checked": "2026-12-12T20:08:22.944349+00:00",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
       "pipeline_version": 4
     },
     "dd4372d801d8c1": {
@@ -828,14 +828,14 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.who.int/data/inequality-monitor",
-      "checked": "2026-12-12T20:08:22.944349+00:00",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
       "pipeline_version": 4
     },
     "7369bd26f8f53a": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/d895078b-b45b-4b2c-b216-b82c07b2d4f7/content",
       "report_url": "https://www.who.int/data/data-collection-tools/harmonized-health-facility-assessment/introduction",
-      "checked": "2026-12-12T20:08:22.944349+00:00",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
       "pipeline_version": 4
     },
     "7c2f08b0fcd942": {
@@ -1370,6 +1370,20 @@
       "excerpt": "In October 2020, the G20 endorsed a roadmap to enhance cross -border payments, developed by the Financial Stability Board (FSB) in coordination …",
       "report_url": "https://www.bis.org/publications/options-access-and-interoperability-cbdcs-cross-border-payments",
       "checked": "2026-12-20T10:25:08.274101+00:00",
+      "pipeline_version": 4
+    },
+    "5af9e9a9c8acdd": {
+      "status": "unavailable",
+      "reason": "HTTPError: 429 Client Error: Too Many Requests for url: https://commission.europa.eu/strategy-and-policy/strate",
+      "report_url": "https://commission.europa.eu/strategy-and-policy/strategic-foresight/2026-strategic-foresight-report_en",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
+      "pipeline_version": 4
+    },
+    "63f22ca1e2d6e1": {
+      "status": "pdf_only",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/80ce85c8-1da4-45fb-9c91-cdcc5379d4af/content",
+      "report_url": "https://www.who.int/publications/i/item/B09983",
+      "checked": "2026-12-21T12:21:45.214816+00:00",
       "pipeline_version": 4
     }
   }
