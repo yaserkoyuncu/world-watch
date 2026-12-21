@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-20T19:19:49.250263Z",
+  "last_checked": "2026-12-21T00:23:42.860891Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 31,
-    "failed": 14,
+    "ok": 32,
+    "failed": 13,
     "total": 45
   },
   "discovery": {
-    "ok": 34,
-    "failed": 41,
+    "ok": 36,
+    "failed": 39,
     "total": 75
   },
   "monitors": [
@@ -236,12 +236,12 @@
     {
       "monitor": "World Energy Transitions Outlook",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
+      "ok": true,
+      "latest": "2024",
       "url": "https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
+      "method": "reader-block",
       "warnings": [
-        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
-        "direct https://www.irena.org/Energy-Transition/Outlook: 403 Client Error: Forbidden for url: https://www.irena.org/Energy-Transition/Outlook"
+        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024"
       ]
     },
     {
@@ -249,8 +249,8 @@
       "kind": "series",
       "ok": true,
       "latest": "2025",
-      "url": "https://globalcarbonbudget.org/datahub/the-latest-gcb-data-2025/",
-      "method": "reader-block",
+      "url": "https://globalcarbonbudget.org/gcb-2025/",
+      "method": "direct-title",
       "warnings": []
     },
     {
@@ -451,7 +451,7 @@
       "monitor": "BIS discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 3,
+      "candidates": 5,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -677,8 +677,8 @@
     {
       "monitor": "IOM discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 16,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -784,14 +784,12 @@
     {
       "monitor": "Transparency International discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 27,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.transparency.org/en/publications: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications"
-      ]
+      "warnings": []
     },
     {
       "monitor": "Reporters Without Borders discovery",
@@ -1022,8 +1020,8 @@
     {
       "monitor": "ACLED discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -1128,8 +1126,8 @@
     {
       "monitor": "International AI Safety Report discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 5,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
