@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-21T10:35:17.029449Z",
+  "last_checked": "2026-12-21T22:38:14.227022Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 36,
-    "failed": 9,
+    "ok": 33,
+    "failed": 12,
     "total": 45
   },
   "discovery": {
-    "ok": 35,
-    "failed": 40,
+    "ok": 37,
+    "failed": 38,
     "total": 75
   },
   "monitors": [
@@ -64,13 +64,8 @@
     {
       "monitor": "OECD Economic Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "December 2026",
-      "url": "https://www.oecd.org/en/topics/economic-outlook.html",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
-      ]
+      "ok": false,
+      "error": "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
     },
     {
       "monitor": "Annual Economic Report",
@@ -235,24 +230,18 @@
     {
       "monitor": "World Energy Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "2026",
-      "url": "https://www.iea.org/reports/world-energy-outlook-2026",
-      "method": "reader-link",
-      "warnings": [
-        "direct https://www.iea.org/reports: 403 Client Error: Forbidden for url: https://www.iea.org/reports",
-        "direct https://www.iea.org/reports/world-energy-outlook-2026: 403 Client Error: Forbidden for url: https://www.iea.org/reports/world-energy-outlook-2026"
-      ]
+      "ok": false,
+      "error": "direct https://www.iea.org/reports: 403 Client Error: Forbidden for url: https://www.iea.org/reports | direct https://www.iea.org/reports/world-energy-outlook-2026: 403 Client Error: Forbidden for url: https://www.iea.org/reports/world-energy-outlook-2026"
     },
     {
       "monitor": "World Energy Transitions Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "2024",
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
       "url": "https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
-      "method": "reader-block",
       "warnings": [
-        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024"
+        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
+        "direct https://www.irena.org/Energy-Transition/Outlook: 403 Client Error: Forbidden for url: https://www.irena.org/Energy-Transition/Outlook"
       ]
     },
     {
@@ -261,7 +250,7 @@
       "ok": true,
       "latest": "2025",
       "url": "https://globalcarbonbudget.org/gcb-2025/",
-      "method": "reader-block",
+      "method": "direct-title",
       "warnings": []
     },
     {
@@ -298,17 +287,23 @@
       "ok": true,
       "latest": "2025",
       "url": "https://www.unhcr.org/media/global-trends-report-2025",
-      "method": "direct-title",
-      "warnings": []
+      "method": "reader-block",
+      "warnings": [
+        "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends",
+        "direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
+      ]
     },
     {
       "monitor": "Mid-Year Trends",
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.unhcr.org/us/mid-year-trends",
-      "method": "direct-heading",
-      "warnings": []
+      "url": "https://www.unhcr.org/us/publications/mid-year-trends",
+      "method": "reader-block",
+      "warnings": [
+        "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends",
+        "direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
+      ]
     },
     {
       "monitor": "Human Development Report",
@@ -360,11 +355,9 @@
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.unesco.org/gem-report/equity-and-access",
-      "method": "reader-link",
-      "warnings": [
-        "direct https://www.unesco.org/gem-report/en/publication/equity-and-access: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ]
+      "url": "https://www.unesco.org/gem-report/en/articles/dialogue-2026-gem-report-comparative-and-international-education-community-oxford-university",
+      "method": "direct-link",
+      "warnings": []
     },
     {
       "monitor": "Global Multidimensional Poverty Index",
@@ -440,7 +433,8 @@
       "suppressed": 0,
       "queued": 0,
       "warnings": [
-        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications"
+        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications",
+        "direct https://www.elibrary.imf.org/: 405 Client Error: Not Allowed for url: https://www.elibrary.imf.org/"
       ]
     },
     {
@@ -512,11 +506,13 @@
       "monitor": "World Economic Forum discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 15,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.weforum.org/publications/: 403 Client Error: Forbidden for url: https://www.weforum.org/publications/"
+      ]
     },
     {
       "monitor": "Munich Security Conference discovery",
@@ -705,12 +701,15 @@
     {
       "monitor": "UNHCR discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 1,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.unhcr.org/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/publications",
+        "direct https://www.unhcr.org/us/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications"
+      ]
     },
     {
       "monitor": "UNDP discovery",
@@ -729,7 +728,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 9,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -747,14 +746,12 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 3,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ]
+      "warnings": []
     },
     {
       "monitor": "V-Dem Institute discovery",
@@ -1035,8 +1032,8 @@
     {
       "monitor": "ACLED discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -1077,7 +1074,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 7,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -1141,8 +1138,8 @@
     {
       "monitor": "International AI Safety Report discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 5,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
