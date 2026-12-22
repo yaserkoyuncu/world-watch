@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-21T12:56:21.287736+00:00",
+  "last_checked": "2026-12-22T12:39:51.324816+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -692,6 +692,36 @@
       "checked": "2026-12-21T12:56:21.287736+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "8a372db0c2af1c": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/annual-report-1943",
+      "pdf_url": "https://www.bis.org/publications/annual-report-1943.pdf",
+      "pages": [
+        3,
+        19,
+        332
+      ],
+      "summary": "The 13th Annual Report of the Bank for International Settlements highlights significant growth in financial assets despite the ongoing war restrictions. Net profits reached 4,508,953.89 Swiss gold francs, with 4,283,506.20 available for dividends. The bank's balance sheet grew to 483.4 million Swiss gold francs, reflecting a slight increase amid reduced business operations due to wartime regulations. The report also notes post-war economic recovery, with farmers benefiting the most from increased net income, followed by wage and salary earners, business enterprises, and those receiving interest and pensions.\n\n- Despite financial challenges, the Bank managed to allocate substantial profits for dividends, indicating robust performance.\n- Post-war economic data shows a notable recovery, with farmers experiencing the largest increase in net income, suggesting agricultural sectors benefited significantly.",
+      "checked": "2026-12-22T12:39:51.324816+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "9e33120905b758": {
+      "status": "ready",
+      "report_url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2026_policy-brief-196.pdf",
+      "pdf_url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2026_policy-brief-196.pdf",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Population ageing is transforming economies into generational economies, where resources flow between different age groups. However, this shift is occurring in societies marked by significant inequality, affecting opportunities, earnings, and support at each stage of life. National Inclusion Accounts (NTA-I) reveal these inequalities, showing how public policies can either exacerbate or mitigate them. Evaluations of policy changes using NTA-I can determine if they reduce inequality, highlighting the importance of understanding who benefits and who pays.\n\n- Unequal access to education limits earnings and savings, while limited social protection creates vulnerabilities in later life.\n- Public programs like basic education and primary healthcare tend to reduce disparities, whereas tertiary education and contributory pensions can increase inequality depending on factors like income or employment status.\n- Traditional statistics often fail to capture the diverse experiences of individuals, leading to misleading averages that do not reflect the actual distribution of resources and opportunities.",
+      "checked": "2026-12-22T12:39:51.324816+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
     }
   }
