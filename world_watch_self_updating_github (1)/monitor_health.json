@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-23T09:59:50.711174Z",
+  "last_checked": "2026-12-23T20:41:56.948637Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 30,
-    "failed": 15,
+    "ok": 33,
+    "failed": 12,
     "total": 45
   },
   "discovery": {
-    "ok": 33,
-    "failed": 42,
+    "ok": 36,
+    "failed": 39,
     "total": 75
   },
   "monitors": [
@@ -109,8 +109,8 @@
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.weforum.org/publications/global-risks-report-2026/",
-      "method": "reader-block",
+      "url": "https://www.weforum.org/publications/global-risks-report-2026",
+      "method": "reader-link",
       "warnings": []
     },
     {
@@ -128,10 +128,8 @@
       "ok": true,
       "latest": "2026",
       "url": "https://www.sipri.org/yearbook/2026",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.sipri.org/yearbook/2026: HTTPSConnectionPool(host='www.sipri.org', port=443): Read timed out. (read timeout=22)"
-      ]
+      "method": "direct-title",
+      "warnings": []
     },
     {
       "monitor": "Annual Threat Assessment",
@@ -238,12 +236,12 @@
     {
       "monitor": "World Energy Transitions Outlook",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
+      "ok": true,
+      "latest": "2024",
       "url": "https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
+      "method": "reader-block",
       "warnings": [
-        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
-        "direct https://www.irena.org/Energy-Transition/Outlook: 403 Client Error: Forbidden for url: https://www.irena.org/Energy-Transition/Outlook"
+        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024"
       ]
     },
     {
@@ -286,14 +284,26 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": false,
-      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
+      "ok": true,
+      "latest": "2025",
+      "url": "https://www.unhcr.org/media/global-trends-2025-report",
+      "method": "reader-link",
+      "warnings": [
+        "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends",
+        "direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
+      ]
     },
     {
       "monitor": "Mid-Year Trends",
       "kind": "series",
-      "ok": false,
-      "error": "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends | direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
+      "ok": true,
+      "latest": "2026",
+      "url": "https://www.unhcr.org/mid-year-trends",
+      "method": "reader-block",
+      "warnings": [
+        "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends",
+        "direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
+      ]
     },
     {
       "monitor": "Human Development Report",
@@ -342,8 +352,8 @@
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.unesco.org/gem-report/en/articles/dialogue-2026-gem-report-comparative-and-international-education-community-oxford-university",
-      "method": "direct-link",
+      "url": "https://www.unesco.org/gem-report/equity-and-access",
+      "method": "reader-link",
       "warnings": []
     },
     {
@@ -516,15 +526,12 @@
     {
       "monitor": "SIPRI discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 13,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.sipri.org/publications: HTTPSConnectionPool(host='www.sipri.org', port=443): Read timed out. (read timeout=22)",
-        "reader https://www.sipri.org/publications: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://www.sipri.org/publications"
-      ]
+      "warnings": []
     },
     {
       "monitor": "ODNI discovery",
@@ -659,8 +666,8 @@
     {
       "monitor": "IRENA discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 23,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -738,14 +745,12 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 3,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ]
+      "warnings": []
     },
     {
       "monitor": "V-Dem Institute discovery",
