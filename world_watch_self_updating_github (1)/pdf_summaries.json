@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "last_checked": "2026-12-22T12:07:14.939007+00:00",
+  "last_checked": "2026-12-23T11:50:41.725309+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
       "reason": "ValueError: not a PDF",
       "report_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/ltcma/",
-      "checked": "2026-12-13T19:32:05.436179+00:00",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_2": {
       "status": "unavailable",
       "reason": "DependencyError: cryptography>=3.1 is required for AES algorithm",
       "report_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
-      "checked": "2026-12-13T19:32:05.436179+00:00",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_3": {
-      "status": "unavailable",
-      "reason": "ValueError: not a PDF, ValueError: PDF title or edition could not be matched",
+      "status": "pdf_only",
+      "pdf_url": "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
       "report_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
-      "checked": "2026-12-14T21:40:00.999376+00:00",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_7": {
@@ -155,14 +155,14 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/374842d2-a555-4d52-9c9e-149a034e4e80/content",
       "report_url": "https://www.who.int/publications/i/item/9789290316343",
-      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
       "pipeline_version": 4
     },
     "c934833a2f4313": {
-      "status": "pdf_only",
-      "pdf_url": "https://unctad.org/system/files/official-document/unctad_oecd2026d33_summary_en.pdf",
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://unctad.org/publication/unctad-oecd-report-g20-investmen",
       "report_url": "https://unctad.org/publication/unctad-oecd-report-g20-investment-measures-33rd-report",
-      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
       "pipeline_version": 4
     },
     "8c798bdc8b9768": {
@@ -488,7 +488,7 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.msci.com/research-and-insights/paper/investment-trends-in-focus-midyear-update-2026",
-      "checked": "2026-12-14T21:40:00.999376+00:00",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_12": {
@@ -1203,7 +1203,7 @@
       "status": "pdf_only",
       "pdf_url": "https://globalprotectioncluster.org/sites/default/files/2024-08/global_protection_update_july_2024_final.pdf",
       "report_url": "https://www.sipri.org/publications/2026/sipri-policy-briefs/when-peacekeepers-leave-protection-displacement-and-transition-south-kivu",
-      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
       "pipeline_version": 4
     },
     "99a0ddc2911241": {
@@ -1230,7 +1230,7 @@
       "status": "unavailable",
       "reason": "DependencyError: cryptography>=3.1 is required for AES algorithm",
       "report_url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
-      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
       "pipeline_version": 4
     },
     "35e431a7c5f14b": {
@@ -1384,6 +1384,23 @@
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/80ce85c8-1da4-45fb-9c91-cdcc5379d4af/content",
       "report_url": "https://www.who.int/publications/i/item/B09983",
       "checked": "2026-12-21T12:21:45.214816+00:00",
+      "pipeline_version": 4
+    },
+    "ce9474382a3930": {
+      "status": "unavailable",
+      "reason": "ValueError: PDF title or edition could not be matched",
+      "report_url": "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
+      "pipeline_version": 4
+    },
+    "903f4009eb94c7": {
+      "status": "ready",
+      "pdf_url": "https://www.bis.org/publications/payment-aspects-financial-inclusion-fintech-era.pdf",
+      "section": "Executive summary",
+      "page": 8,
+      "excerpt": "Financial inclusion starts wit h payments. They serve as a gateway to other financial services, such as savings, credit and insurance. Transaction …",
+      "report_url": "https://www.bis.org/publications/payment-aspects-financial-inclusion-fintech-era",
+      "checked": "2026-12-23T11:50:41.725309+00:00",
       "pipeline_version": 4
     }
   }
