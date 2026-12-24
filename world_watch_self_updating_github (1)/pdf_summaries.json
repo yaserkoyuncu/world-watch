@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-23T11:50:41.725309+00:00",
+  "last_checked": "2026-12-24T11:57:50.484110+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -27,7 +27,7 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
-      "checked": "2026-12-14T21:40:00.999376+00:00",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_16": {
@@ -178,14 +178,14 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/b9667393-72b8-4911-9e72-4fcf693fd8da/content",
       "report_url": "https://www.who.int/publications/i/item/9789290621447",
-      "checked": "2026-12-17T11:16:23.881339+00:00",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     },
     "1c52cfcd73a8c2": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/01f92e17-034d-49d5-9d7e-2f9e088141d5/content",
       "report_url": "https://www.who.int/publications/i/item/9789290621331",
-      "checked": "2026-12-17T11:16:23.881339+00:00",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     },
     "9cf8b6159a5fc7": {
@@ -495,7 +495,7 @@
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://silverinstitute.org/silver-market-set-for-sixth-consecutive-annual-deficit-in-2026/",
-      "checked": "2026-12-14T21:40:00.999376+00:00",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_14": {
@@ -1043,23 +1043,23 @@
     },
     "bbe3fc8549f917": {
       "status": "unavailable",
-      "reason": "No matching public PDF",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://unctad.org/publication/asycuda-report-2026",
       "report_url": "https://unctad.org/publication/asycuda-report-2026",
-      "checked": "2026-12-17T11:16:23.881339+00:00",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     },
     "dc07b114ce9a85": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/d1c53ccd-1bdb-48a1-92af-00a629498e08/content",
       "report_url": "https://www.who.int/publications/i/item/9789240127111",
-      "checked": "2026-12-17T11:16:23.881339+00:00",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     },
     "263cbfc73c681a": {
       "status": "unavailable",
-      "reason": "No matching public PDF",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://unctad.org/publication/making-trade-assistive-products-",
       "report_url": "https://unctad.org/publication/making-trade-assistive-products-visible",
-      "checked": "2026-12-17T11:16:23.881339+00:00",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     },
     "4b4791501d79af": {
@@ -1275,14 +1275,14 @@
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/file/15763/download?token=bm570TSr",
       "report_url": "https://www.sipri.org/publications/2026/partner-publications/climate-peace-and-security-fact-sheet-syria-2026",
-      "checked": "2026-12-17T11:16:23.881339+00:00",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     },
     "6a23a12f84c360": {
       "status": "unavailable",
-      "reason": "No matching public PDF",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://unctad.org/publication/guiding-principles-international",
       "report_url": "https://unctad.org/publication/guiding-principles-international-investment-agreements-reform",
-      "checked": "2026-12-17T11:16:23.881339+00:00",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     },
     "1d334214ea918e": {
@@ -1401,6 +1401,13 @@
       "excerpt": "Financial inclusion starts wit h payments. They serve as a gateway to other financial services, such as savings, credit and insurance. Transaction …",
       "report_url": "https://www.bis.org/publications/payment-aspects-financial-inclusion-fintech-era",
       "checked": "2026-12-23T11:50:41.725309+00:00",
+      "pipeline_version": 4
+    },
+    "dd251be9da79fd": {
+      "status": "unavailable",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Dec/Off-grid-Renewable-",
+      "report_url": "https://www.irena.org/Publications/2026/Dec/Off-grid-Renewable-Energy-Statistics-2026",
+      "checked": "2026-12-24T11:57:50.484110+00:00",
       "pipeline_version": 4
     }
   }
