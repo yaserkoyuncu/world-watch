@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-23T20:41:56.948637Z",
+  "last_checked": "2026-12-24T01:28:50.679481Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
@@ -298,7 +298,7 @@
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.unhcr.org/mid-year-trends",
+      "url": "https://www.unhcr.org/us/publications/mid-year-trends",
       "method": "reader-block",
       "warnings": [
         "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends",
@@ -666,8 +666,8 @@
     {
       "monitor": "IRENA discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 23,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -700,15 +700,12 @@
     {
       "monitor": "UNHCR discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 1,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.unhcr.org/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/publications",
-        "direct https://www.unhcr.org/us/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications"
-      ]
+      "warnings": []
     },
     {
       "monitor": "UNDP discovery",
