@@ -1,10 +1,10 @@
 {
-  "last_checked": "2026-12-24T10:24:10.529261Z",
+  "last_checked": "2026-12-24T20:39:08.032607Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 34,
-    "failed": 11,
+    "ok": 31,
+    "failed": 14,
     "total": 45
   },
   "discovery": {
@@ -64,13 +64,8 @@
     {
       "monitor": "OECD Economic Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "December 2026",
-      "url": "https://www.oecd.org/en/topics/economic-outlook.html",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
-      ]
+      "ok": false,
+      "error": "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
     },
     {
       "monitor": "Annual Economic Report",
@@ -114,8 +109,8 @@
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.weforum.org/publications/global-risks-report-2026/",
-      "method": "reader-block",
+      "url": "https://www.weforum.org/publications/global-risks-report-2026",
+      "method": "reader-link",
       "warnings": []
     },
     {
@@ -219,22 +214,18 @@
       "kind": "series",
       "ok": true,
       "latest": "2025",
-      "url": "https://www.unep.org/resources/emissions-gap-report-2025",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.unep.org/resources/emissions-gap-report-2025: 403 Client Error: Forbidden for url: https://www.unep.org/resources/emissions-gap-report-2025"
-      ]
+      "url": "https://www.unep.org/en/publications/report/emissions-gap-report-2025",
+      "method": "direct-title",
+      "warnings": []
     },
     {
       "monitor": "Adaptation Gap Report",
       "kind": "series",
       "ok": true,
       "latest": "2025",
-      "url": "https://www.unep.org/news-and-stories/statements/adaptation-gap-report-2025-executive-director-press-statement",
-      "method": "reader-link",
-      "warnings": [
-        "direct https://www.unep.org/resources/adaptation-gap-report-2025: 403 Client Error: Forbidden for url: https://www.unep.org/resources/adaptation-gap-report-2025"
-      ]
+      "url": "https://www.unep.org/en/publications/report/adaptation-gap-report-2025",
+      "method": "direct-title",
+      "warnings": []
     },
     {
       "monitor": "World Energy Outlook",
@@ -259,7 +250,7 @@
       "ok": true,
       "latest": "2025",
       "url": "https://globalcarbonbudget.org/gcb-2025/",
-      "method": "reader-block",
+      "method": "direct-title",
       "warnings": []
     },
     {
@@ -293,21 +284,15 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2025",
-      "url": "https://www.unhcr.org/media/global-trends-2025-report",
-      "method": "reader-link",
-      "warnings": [
-        "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends",
-        "direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
-      ]
+      "ok": false,
+      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
     },
     {
       "monitor": "Mid-Year Trends",
       "kind": "series",
       "ok": true,
       "latest": "2026",
-      "url": "https://www.unhcr.org/us/publications/mid-year-trends",
+      "url": "https://www.unhcr.org/mid-year-trends",
       "method": "reader-block",
       "warnings": [
         "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends",
@@ -330,9 +315,7 @@
       "latest": "2026",
       "url": "https://social.desa.un.org/issues/world-social-report",
       "method": "reader-block",
-      "warnings": [
-        "direct https://social.desa.un.org/issues/world-social-report: 403 Client Error: Forbidden for url: https://social.desa.un.org/issues/world-social-report"
-      ]
+      "warnings": []
     },
     {
       "monitor": "World Happiness Report",
@@ -368,9 +351,7 @@
       "latest": "2026",
       "url": "https://www.unesco.org/gem-report/equity-and-access",
       "method": "reader-link",
-      "warnings": [
-        "direct https://www.unesco.org/gem-report/en/publication/equity-and-access: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ]
+      "warnings": []
     },
     {
       "monitor": "Global Multidimensional Poverty Index",
@@ -422,11 +403,12 @@
     {
       "monitor": "Corruption Perceptions Index",
       "kind": "series",
-      "ok": true,
-      "latest": "2025",
-      "url": "https://www.transparency.org/en/press/corruption-perceptions-index-2025-decline-leadership-undermining-global-fight",
-      "method": "reader-link",
-      "warnings": []
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
+      "url": "https://www.transparency.org/en/cpi/2025",
+      "warnings": [
+        "direct https://www.transparency.org/en/cpi/2025: 403 Client Error: Forbidden for url: https://www.transparency.org/en/cpi/2025"
+      ]
     },
     {
       "monitor": "World Press Freedom Index",
@@ -446,7 +428,8 @@
       "suppressed": 0,
       "queued": 0,
       "warnings": [
-        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications"
+        "direct https://www.imf.org/en/publications: 403 Client Error: Forbidden for url: https://www.imf.org/en/publications",
+        "direct https://www.elibrary.imf.org/: 405 Client Error: Not Allowed for url: https://www.elibrary.imf.org/"
       ]
     },
     {
@@ -663,9 +646,7 @@
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.unep.org/resources: 403 Client Error: Forbidden for url: https://www.unep.org/resources"
-      ]
+      "warnings": []
     },
     {
       "monitor": "IEA discovery",
@@ -683,9 +664,9 @@
     {
       "monitor": "IRENA discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 23,
-      "new_candidates": 1,
+      "ok": false,
+      "candidates": 0,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": [
@@ -717,12 +698,15 @@
     {
       "monitor": "UNHCR discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 1,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.unhcr.org/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/publications",
+        "direct https://www.unhcr.org/us/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications"
+      ]
     },
     {
       "monitor": "UNDP discovery",
@@ -759,14 +743,12 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 3,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ]
+      "warnings": []
     },
     {
       "monitor": "V-Dem Institute discovery",
@@ -811,12 +793,14 @@
     {
       "monitor": "Transparency International discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 27,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.transparency.org/en/publications: 403 Client Error: Forbidden for url: https://www.transparency.org/en/publications"
+      ]
     },
     {
       "monitor": "Reporters Without Borders discovery",
@@ -960,7 +944,9 @@
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://platinuminvestment.com/supply-and-demand/platinum-quarterly/archive: 521 Server Error: <none> for url: https://platinuminvestment.com/supply-and-demand/platinum-quarterly/archive"
+      ]
     },
     {
       "monitor": "CSIS Critical Minerals Security Program discovery",
@@ -1047,8 +1033,8 @@
     {
       "monitor": "ACLED discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -1153,8 +1139,8 @@
     {
       "monitor": "International AI Safety Report discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 5,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
