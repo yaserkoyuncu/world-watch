@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-23T12:16:52.483518+00:00",
+  "last_checked": "2026-12-24T12:24:42.954572+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -295,7 +295,7 @@
     },
     "e2a77a2cdbae49": {
       "status": "unavailable",
-      "checked": "2026-12-13T19:54:06.658865+00:00",
+      "checked": "2026-12-24T12:24:42.954572+00:00",
       "reason": "draft rejected: unsupported numeric claim",
       "report_url": "https://www.who.int/publications/i/item/9789292800734",
       "pipeline_version": 4
@@ -555,10 +555,18 @@
       "pipeline_version": 4
     },
     "4354ce4d48c959": {
-      "status": "unavailable",
-      "checked": "2026-12-16T15:57:19.650513+00:00",
-      "reason": "HTTPSConnectionPool(host='www.bis.org', port=443): Read timed out.",
+      "status": "ready",
       "report_url": "https://www.bis.org/publications/annual-report-1942",
+      "pdf_url": "https://www.bis.org/publications/annual-report-1942.pdf",
+      "pages": [
+        3,
+        20,
+        225
+      ],
+      "summary": "The Bank for International Settlements reported significant financial losses, distributing a 6% dividend despite falling assets due to wartime restrictions. Despite challenges, the bank maintained neutrality and supported international monetary cooperation through its operations. Post-war, controlling prices and managing inflation will be crucial, alongside facilitating economic recovery and employment transitions.",
+      "checked": "2026-12-24T12:24:42.954572+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
     },
     "c81e0d390360a9": {
