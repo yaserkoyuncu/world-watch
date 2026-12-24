@@ -1,13 +1,28 @@
 {
-  "last_checked": "2026-12-24T01:28:50.679481Z",
+  "last_checked": "2026-12-24T10:24:10.529261Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 0,
+  "new_items_this_run": 1,
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "dd251be9da79fd",
+      "date": "2026-12-24",
+      "date_kind": "detection",
+      "detected_date": "2026-12-24",
+      "category": "Climate & Energy",
+      "source": "IRENA",
+      "title": "Off-grid Renewable Energy Statistics 2026",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://www.irena.org/Publications/2026/Dec/Off-grid-Renewable-Energy-Statistics-2026",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "irena"
+    },
     {
       "id": "903f4009eb94c7",
       "date": "2026-12-22",
