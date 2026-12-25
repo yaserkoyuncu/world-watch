@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-24T12:24:42.954572+00:00",
+  "last_checked": "2026-12-25T12:10:22.514288+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -758,6 +758,36 @@
       ],
       "summary": "Overview: The CPMI report examines how fintech advancements impact financial inclusion, highlighting the importance of transaction accounts as a foundation for broader financial services. It identifies seven guiding principles for stakeholders to ensure these accounts are accessible and secure, noting that fintech offers both opportunities and risks. Key points include the need for coordinated international efforts, responsible innovation, and tailored approaches based on local conditions. The report emphasizes the role of transaction accounts as gateways to other financial services, but warns against overlooking associated risks.\n\n- Fintech presents dual benefits and challenges in enhancing access to and usage of safe transaction accounts, influencing their design, accessibility, and user experience.\n- The PAFI framework, developed in 2016, serves as a basis for global and country-level initiatives aimed at improving transaction account access and usage, though its applicability varies across different contexts.",
       "checked": "2026-12-23T12:16:52.483518+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "9fba9118c25b6b": {
+      "status": "ready",
+      "report_url": "https://unctad.org/publication/asean-investment-report-2026",
+      "pdf_url": "https://asean.org/wp-content/uploads/2026/11/AIR2026_PDF_Hdef_update_207Oct-1.pdf",
+      "pages": [
+        19,
+        20,
+        21
+      ],
+      "summary": "The ASEAN Investment Report 2026 indicates that despite global economic challenges, FDI inflows to ASEAN remained robust in 2025, reaching a record $246 billion, surpassing East Asia's inflows for the first time since the early 1990s. FDI was more geographically diversified in 2025, with investment from East Asia and Europe accounting for a significant portion, while intraregional investment grew to a record $40 billion, boosting its share of total inflows to 16%. Manufacturing and intangible asset investments saw notable growth, with finance and insurance attracting the most investment. However, the pace of new project activity lagged behind inflows, suggesting cautious investor sentiment amid global economic turbulence.",
+      "checked": "2026-12-25T12:10:22.514288+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "a161c7879f6cb2": {
+      "status": "ready",
+      "report_url": "https://www.wto.org/english/res_e/publications_e/world-trade-report-2026_e.htm",
+      "pdf_url": "https://www.wto.org/english/res_e/booksp_e/wtr26_e.pdf",
+      "pages": [
+        10,
+        11,
+        12
+      ],
+      "summary": "The World Trading System faces a critical juncture, marked by persistent disruptions and a need for reform. Despite its successes in creating a more open, integrated, and rules-based global economy, the WTO struggles to adapt to evolving global realities, including the rise of digital and green trade. Challenges include differing perceptions of outdated rules and difficulties in reaching consensus on necessary updates. The system's effectiveness hinges on its ability to evolve alongside a more integrated, multipolar, and diverse global economy. Key findings include:\n\n- The multilateral trading system, while effective, has become a prisoner's dilemma for many governments, leading to mutual harm through protectionist measures.\n- The WTO's institutional design, centered on reciprocal market access commitments, has facilitated substantial reductions in trade barriers and promoted global growth.",
+      "checked": "2026-12-25T12:10:22.514288+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
