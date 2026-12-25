@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-24T11:57:50.484110+00:00",
+  "last_checked": "2026-12-25T11:48:31.853666+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -192,14 +192,14 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/-/media/files/publications/weo/2026/october, HTTPError: 403 Client Error: Forbidden for url:",
       "report_url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
-      "checked": "2026-12-18T10:48:45.408700+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "c6ddf01f53a3ab": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/74971059-e7f6-427f-9c9d-fc1da1dcba80/content",
       "report_url": "https://www.who.int/publications/i/item/B09982",
-      "checked": "2026-12-18T10:48:45.408700+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "2d66dc5604c0c0": {
@@ -253,7 +253,7 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/1c3f1876-1d44-44ec-8207-cd565ba3a7b4/content",
       "report_url": "https://www.who.int/publications/i/item/9789240126343",
-      "checked": "2026-12-18T10:48:45.408700+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "bdf2833a48ad4c": {
@@ -270,7 +270,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Scaling-domestic-bi",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Scaling-domestic-biogas-to-meet-cooking-energy-demand-and-climate-ambitions",
-      "checked": "2026-12-18T10:48:45.408700+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "2eae81c5fbbcda": {
@@ -502,7 +502,7 @@
       "status": "unavailable",
       "reason": "ValueError: file exceeds pilot size limit",
       "report_url": "https://www.cfr.org/reports/conflicts-watch-2026",
-      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "90e90b9821455b": {
@@ -527,23 +527,23 @@
     },
     "strategic_seed_15": {
       "status": "unavailable",
-      "reason": "No matching public PDF",
+      "reason": "ValueError: not a PDF",
       "report_url": "https://acleddata.com/conflict-index-2026-watchlist",
-      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_13": {
       "status": "pdf_only",
-      "pdf_url": "https://platinuminvestment.com/files/841343/WPIC_Platinum_Quarterly_Q3_2026_JA.pdf",
+      "pdf_url": "https://platinuminvestment.com/files/841343/WPIC_Platinum_Quarterly_Q3_2026_ZH.pdf",
       "report_url": "https://platinuminvestment.com/index.php/supply-and-demand/platinum-quarterly",
-      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_4": {
       "status": "unavailable",
       "reason": "No matching public PDF",
       "report_url": "https://www.goldmansachs.com/insights/goldman-sachs-research/global-markets-outlook-growing-pains/",
-      "checked": "2026-12-16T00:46:12.481267+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_11": {
@@ -1104,7 +1104,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.gold.org/download/file/21475/Gold_Outlook_2027.pdf, HTTPError: 403 Client Error: Forbidden for url: ",
       "report_url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
-      "checked": "2026-12-18T10:48:45.408700+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "e1362cac23acd6": {
@@ -1296,7 +1296,7 @@
       "status": "pdf_only",
       "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A5C0C8A7DB9FAA20E933E882C7059007/S1368980006001534a.pdf/comparison-of-the-world-health-organization-who-child-growth-standards-and-the-national-center-for-health-statisticswho-international-growth-reference-implications-for-child-health-programmes.pdf",
       "report_url": "https://www.who.int/comparison-of-the-world-health-organization-(who)-child-growth-standards-and-the-national-center-for-health-statistics-who-international-growth-reference--implications-for-child-health-programmes",
-      "checked": "2026-12-18T10:48:45.408700+00:00",
+      "checked": "2026-12-25T11:48:31.853666+00:00",
       "pipeline_version": 4
     },
     "e66c7606c5e51c": {
