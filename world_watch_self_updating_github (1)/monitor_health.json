@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-25T10:33:31.655585Z",
+  "last_checked": "2026-12-25T20:33:12.501719Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 31,
-    "failed": 14,
+    "ok": 30,
+    "failed": 15,
     "total": 45
   },
   "discovery": {
-    "ok": 34,
-    "failed": 41,
+    "ok": 35,
+    "failed": 40,
     "total": 75
   },
   "monitors": [
@@ -236,12 +236,12 @@
     {
       "monitor": "World Energy Transitions Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "2024",
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
       "url": "https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
-      "method": "reader-block",
       "warnings": [
-        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024"
+        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
+        "direct https://www.irena.org/Energy-Transition/Outlook: 403 Client Error: Forbidden for url: https://www.irena.org/Energy-Transition/Outlook"
       ]
     },
     {
@@ -496,8 +496,8 @@
     {
       "monitor": "World Economic Forum discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -938,7 +938,9 @@
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://platinuminvestment.com/supply-and-demand/platinum-quarterly/archive: 521 Server Error: <none> for url: https://platinuminvestment.com/supply-and-demand/platinum-quarterly/archive"
+      ]
     },
     {
       "monitor": "CSIS Critical Minerals Security Program discovery",
