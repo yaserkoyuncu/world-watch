@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-25T11:48:31.853666+00:00",
+  "last_checked": "2026-12-26T11:17:15.442745+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -34,7 +34,7 @@
       "status": "pdf_only",
       "pdf_url": "https://data.consilium.europa.eu/doc/document/ST-12388-2025-INIT/en/pdf",
       "report_url": "https://commission.europa.eu/strategy-and-policy/strategic-foresight/2025-strategic-foresight-report_en",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
       "pipeline_version": 4
     },
     "strategic_seed_9": {
@@ -141,7 +141,7 @@
       "status": "unavailable",
       "reason": "ValueError: file exceeds pilot size limit, ValueError: PDF title or edition could not be matched",
       "report_url": "https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
       "pipeline_version": 4
     },
     "4840927b368056": {
@@ -277,21 +277,21 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Powering-healthcare",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Powering-healthcare-with-renewable-energy-Lessons-for-developing-countries",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
       "pipeline_version": 4
     },
     "14db10a820a444": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Solutions-for-build",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Solutions-for-building-a-new-power-system-The-role-of-grids-storage-and-hydropower-ZH",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
       "pipeline_version": 4
     },
     "0339358921b6ff": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Nov/Solutions-for-build",
       "report_url": "https://www.irena.org/Publications/2026/Nov/Solutions-for-building-a-new-power-system-The-role-of-grids-storage-and-hydropower",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
       "pipeline_version": 4
     },
     "cee22595bf3480": {
@@ -726,7 +726,7 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html",
       "report_url": "https://www.oecd.org/en/topics/economic-outlook.html",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
       "pipeline_version": 4
     },
     "f378471be8148a": {
@@ -1310,14 +1310,14 @@
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-12/eunpdc_no_103.pdf",
       "report_url": "https://www.sipri.org/publications/2026/eu-non-proliferation-and-disarmament-papers/3d-printed-ammunition-technical-feasibility-and-eu-policy-challenges",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
       "pipeline_version": 4
     },
     "ce166deef3fb23": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/23e2eb5c-a043-4d6e-b38b-fed350da6fe7/content",
       "report_url": "https://www.who.int/publications/i/item/9789240080737",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
       "pipeline_version": 4
     },
     "6da4cb896bf626": {
@@ -1408,6 +1408,20 @@
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Dec/Off-grid-Renewable-",
       "report_url": "https://www.irena.org/Publications/2026/Dec/Off-grid-Renewable-Energy-Statistics-2026",
       "checked": "2026-12-24T11:57:50.484110+00:00",
+      "pipeline_version": 4
+    },
+    "a7c2b257bb7859": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.bis.org/publications/ifc-bulletin-1-first-meeting-irving-fisher-committee-central-bank-statistics-istanbul-august-1997.pdf",
+      "report_url": "https://www.bis.org/publications/ifc-bulletin-1-first-meeting-irving-fisher-committee-central-bank-statistics-istanbul-august-1997",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
+      "pipeline_version": 4
+    },
+    "13a01ff5d3b455": {
+      "status": "pdf_only",
+      "pdf_url": "https://www.bis.org/publications/statistics-payment-systems-group-ten-countries-figures-1996.pdf",
+      "report_url": "https://www.bis.org/publications/statistics-payment-systems-group-ten-countries-figures-1996",
+      "checked": "2026-12-26T11:17:15.442745+00:00",
       "pipeline_version": 4
     }
   }
