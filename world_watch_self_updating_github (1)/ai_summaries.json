@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-25T12:10:22.514288+00:00",
+  "last_checked": "2026-12-26T11:39:32.861890+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -790,6 +790,36 @@
       "checked": "2026-12-25T12:10:22.514288+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "a7c2b257bb7859": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/ifc-bulletin-1-first-meeting-irving-fisher-committee-central-bank-statistics-istanbul-august-1997",
+      "pdf_url": "https://www.bis.org/publications/ifc-bulletin-1-first-meeting-irving-fisher-committee-central-bank-statistics-istanbul-august-1997.pdf",
+      "pages": [
+        3,
+        19,
+        100
+      ],
+      "summary": "The Irving Fisher Committee convened in Istanbul, focusing on central bank statistics and future plans. At the first meeting, discussions centered around contributions from various authors, including analyses of inflation indicators in Turkey and price compilation methods in Iran. Notably, the exchange rate behavior was highlighted as a good indicator of inflation in Turkey. Empirical evidence using European Union data showed that certain options for purchasing power parity (PPP) led to different series for area-wide nominal and real output. The committee also discussed methodological aspects without delving into detailed results.\n\n- The exchange rate behavior in Turkey was identified as a reliable indicator of inflation.\n- Empirical evidence from the European Union indicated that different options for PPP led to varying series for area-wide nominal and real output.\n- The committee explored methodological aspects related to PPP calculations and their implications for economic analysis.",
+      "checked": "2026-12-26T11:39:32.861890+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "13a01ff5d3b455": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/statistics-payment-systems-group-ten-countries-figures-1996",
+      "pdf_url": "https://www.bis.org/publications/statistics-payment-systems-group-ten-countries-figures-1996.pdf",
+      "pages": [
+        7,
+        20,
+        143
+      ],
+      "summary": "The report shows Belgium's population grew slightly from 10.05 million in 1992 to 10.17 million in 1996, while GDP increased from 7,142 billion BEF to 8,190 billion BEF. In Canada, the number of transferable deposit accounts rose from 124,889 to 19,426 million, indicating a significant decline. The value of these accounts also decreased from CAD 124,889 million to CAD 8,690 million.",
+      "checked": "2026-12-26T11:39:32.861890+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
     }
   }
