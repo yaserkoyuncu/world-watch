@@ -1,13 +1,30 @@
 {
-  "last_checked": "2026-12-27T10:16:56.703873Z",
+  "last_checked": "2026-12-27T19:47:12.071026Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 0,
-  "new_flagship_editions_this_run": 0,
+  "new_items_this_run": 1,
+  "new_flagship_editions_this_run": 1,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "1dcbb637822ed2",
+      "date": "2026-12-27",
+      "date_kind": "detection",
+      "detected_date": "2026-12-27",
+      "category": "Economy & Political Economy",
+      "source": "IMF",
+      "title": "Global Financial Stability Report — October 2026",
+      "summary": "Edition-aware monitor detected a newer Global Financial Stability Report: October 2026, replacing April 2026.",
+      "url": "https://www.imf.org/en/publications/gfsr/issues/2026/10/13/global-financial-stability-report-october-2026",
+      "type": "Major flagship update",
+      "automatic": true,
+      "series_id": "imf_gfsr",
+      "edition": "October 2026",
+      "previous_edition": "April 2026",
+      "confidence": "high"
+    },
     {
       "id": "a7c2b257bb7859",
       "date": "2026-12-26",
