@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-26T11:17:15.442745+00:00",
+  "last_checked": "2026-12-27T11:27:27.251523+00:00",
   "reports": {
     "strategic_seed_1": {
       "status": "unavailable",
@@ -68,14 +68,14 @@
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-11/1126_mapping_the_military_ai_industry.pdf",
       "report_url": "https://www.sipri.org/publications/2026/other-publications/mapping-military-artificial-intelligence-industry-actors-influence-and-policymaking",
-      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "509db34eecfae2": {
       "status": "pdf_only",
       "pdf_url": "https://www.sipri.org/sites/default/files/2026-11/1020360_hdp_research_policy_paper_0.pdf",
       "report_url": "https://www.sipri.org/publications/2026/research-reports/hdp-nexus-programming-sahel-partnering-social-cohesion-changing-geopolitical-and-aid-landscape",
-      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "2571cba5d0ae9e": {
@@ -328,14 +328,14 @@
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/726b4727-ac22-432d-96e7-563210b8fb32/content",
       "report_url": "https://www.who.int/publications/i/item/9789240126480",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "a02aa84f8b27fb": {
       "status": "pdf_only",
       "pdf_url": "https://iris.who.int/server/api/core/bitstreams/b4805598-aacb-4d78-a46d-c748542a962f/content",
       "report_url": "https://www.who.int/publications/i/item/B09875",
-      "checked": "2026-12-19T10:19:47.992564+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "a1073751e11099": {
@@ -1172,7 +1172,7 @@
       "status": "pdf_only",
       "pdf_url": "https://peacemaker.un.org/sites/default/files/document/files/2022/07/gnextractiveindustriesandconflict2012y.pdf",
       "report_url": "https://www.sipri.org/publications/2026/other-publications/land-governance-social-cohesion-and-conflict-prevention-senegal",
-      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "163660f085bb14": {
@@ -1324,35 +1324,35 @@
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Dec/Planning-for-electr",
       "report_url": "https://www.irena.org/Publications/2026/Dec/Planning-for-electrification-with-renewables-The-evolving-role-of-electricity-demand-profiles",
-      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "f2dd0ec210013b": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.irena.org/Publications/2026/Dec/Delivery-models-for",
       "report_url": "https://www.irena.org/Publications/2026/Dec/Delivery-models-for-renewables-based-mini-grids",
-      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "c3f228a7144889": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/reports/national-climate-resilience-assessm",
       "report_url": "https://www.iea.org/reports/national-climate-resilience-assessment-for-kenya",
-      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "d1d0b66df92a41": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/reports/developing-blended-finance-pathways",
       "report_url": "https://www.iea.org/reports/developing-blended-finance-pathways-for-renewable-energy-in-southeast-asia",
-      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "b0d0a797067ce5": {
       "status": "unavailable",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/reports/demand-and-supply-side-measures-for",
       "report_url": "https://www.iea.org/reports/demand-and-supply-side-measures-for-the-industry-transition",
-      "checked": "2026-12-20T10:25:08.274101+00:00",
+      "checked": "2026-12-27T11:27:27.251523+00:00",
       "pipeline_version": 4
     },
     "5361739ad329f9": {
