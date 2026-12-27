@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-26T11:39:32.861890+00:00",
+  "last_checked": "2026-12-27T11:46:41.987833+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -818,6 +818,36 @@
       ],
       "summary": "The report shows Belgium's population grew slightly from 10.05 million in 1992 to 10.17 million in 1996, while GDP increased from 7,142 billion BEF to 8,190 billion BEF. In Canada, the number of transferable deposit accounts rose from 124,889 to 19,426 million, indicating a significant decline. The value of these accounts also decreased from CAD 124,889 million to CAD 8,690 million.",
       "checked": "2026-12-26T11:39:32.861890+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "f577ddcc20b468": {
+      "status": "ready",
+      "report_url": "https://www.wto.org/english/res_e/publications_e/wto-annual-report-2026_e.htm",
+      "pdf_url": "https://www.wto.org/english/res_e/booksp_e/ar26_chap1_e.pdf",
+      "pages": [
+        6,
+        7,
+        8
+      ],
+      "summary": "Overview: The World Trade Organization (WTO) aims to leverage trade as a tool for improving living standards, job creation, and quality of life globally. Despite geopolitical tensions and crises, including those related to the war in Ukraine, the organization facilitated a resilient global trading environment in 2025. This resilience was evident in both merchandise and service trade growth, with AI-related goods driving the former and surging demand contributing to the latter. Additionally, the WTO achieved a significant milestone with the entry into force of the Agreement on Fisheries Subsidies, marking the first time a WTO agreement focused on environmental sustainability. However, the global trading system remains challenged by ongoing crises and rapid technological changes, necessitating continued efforts towards reform and adaptation.\n\n1.",
+      "checked": "2026-12-27T11:46:41.987833+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "295690964c2726": {
+      "status": "ready",
+      "report_url": "https://www.wto.org/english/res_e/publications_e/publications_e.htm",
+      "pdf_url": "https://www.wto.org/english/res_e/publications_e/wto_publications_catalogue_e.pdf",
+      "pages": [
+        9,
+        22,
+        32
+      ],
+      "summary": "The Global Trade Outlook and Statistics report, updated annually in October, analyzes global trade trends and forecasts future developments, detailing sectoral and regional breakdowns and major trading nations. Another publication, \"Economic Implications of Data Regulation,\" estimates the economic impacts of data localization policies, suggesting significant reductions in GDP if full fragmentation occurs, while open systems could boost global GDP. A forthcoming study titled \"Best Practices in WTO Accession for Arab Countries\" offers insights into the accession process for Arab economies, aiming to enhance their trade policies and support their integration into the World Trade Organization.",
+      "checked": "2026-12-27T11:46:41.987833+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
