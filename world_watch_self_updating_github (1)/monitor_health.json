@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-26T19:25:07.487485Z",
+  "last_checked": "2026-12-27T00:49:12.635727Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 31,
-    "failed": 14,
+    "ok": 30,
+    "failed": 15,
     "total": 45
   },
   "discovery": {
-    "ok": 36,
-    "failed": 39,
+    "ok": 35,
+    "failed": 40,
     "total": 75
   },
   "monitors": [
@@ -236,12 +236,12 @@
     {
       "monitor": "World Energy Transitions Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "2024",
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
       "url": "https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
-      "method": "reader-block",
       "warnings": [
-        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024"
+        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
+        "direct https://www.irena.org/Energy-Transition/Outlook: 403 Client Error: Forbidden for url: https://www.irena.org/Energy-Transition/Outlook"
       ]
     },
     {
@@ -345,7 +345,9 @@
       "latest": "2026",
       "url": "https://www.unesco.org/gem-report/equity-and-access",
       "method": "reader-link",
-      "warnings": []
+      "warnings": [
+        "direct https://www.unesco.org/gem-report/en/publication/equity-and-access: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     {
       "monitor": "Global Multidimensional Poverty Index",
@@ -451,12 +453,14 @@
     {
       "monitor": "BIS discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 2,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.bis.org/publ/index.htm: 404 Client Error: Not Found for url: https://www.bis.org/publ/index.htm"
+      ]
     },
     {
       "monitor": "UNCTAD discovery",
@@ -475,7 +479,7 @@
       "monitor": "WTO discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 1,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
