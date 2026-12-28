@@ -1413,8 +1413,8 @@
     "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-internet-blockade-dispute",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-post-election-reshuffles"
   ],
-  "updated": "2026-12-28T22:04+00:00",
-  "feeds": 15,
+  "updated": "2026-12-28T22:07+00:00",
+  "feeds": 16,
   "turkish": [
     {
       "expert": "kem",
@@ -1456,8 +1456,8 @@
       "note": "Uygur, Tahran’ın kurumlarını işler tutabilmesi ile ekonomik baskıya ne kadar dayanabileceği arasındaki farkı ele alıyor. Müzakereler tıkanırsa hangi seçenekler kalır?",
       "stance": "",
       "expert": "uy",
-      "minutes": 5,
       "verified": "2026-12-28",
+      "minutes": 5,
       "source": "AA Analiz",
       "author": "Hakkı Uygur",
       "language": "TR",
@@ -1539,6 +1539,68 @@
       }
     },
     {
+      "url": "https://www.aa.com.tr/tr/analiz/israilin-iran-stratejisi-ilimlilik-degil-es-gudum/4168597",
+      "title": "İsrail'in İran stratejisi: Ilımlılık değil, eş güdüm",
+      "date": "2026-12-23",
+      "tags": [
+        "Iran",
+        "Israel",
+        "US"
+      ],
+      "note": "Keskin’e göre Eisenkot döneminde asıl değişim, İran’a yönelik hedeflerden çok bu hedefler için Washington ile nasıl hareket edileceğinde.",
+      "stance": "ABD ile daha yakın eş güdüm beklentisi",
+      "expert": "ke",
+      "minutes": 4,
+      "verified": "2026-12-28",
+      "source": "AA Analiz",
+      "author": "Yusuf Bahadır Keskin",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "İsrail siyaseti",
+      "bio": "Amasya Üniversitesi Sosyal ve Stratejik Araştırmalar Merkezi öğretim üyesi. İsrail’de hükümet krizleri ve bölgesel güvenlik üzerine çalışıyor.",
+      "proof": "https://aussam.amasya.edu.tr/yayin-i-a%C3%BCssam-dan-dr-ogr-%C3%BCyesi-yusuf-bahadir-keskin-israil-deki-hukumet-krizini-ntv-de-degerlendirdi.aspx",
+      "assessment": {
+        "affiliation": "Amasya Üniversitesi Sosyal ve Stratejik Araştırmalar Merkezi öğretim üyesi. İsrail’de hükümet krizleri ve bölgesel güvenlik üzerine çalışıyor.",
+        "authorSource": "https://aussam.amasya.edu.tr/yayin-i-a%C3%BCssam-dan-dr-ogr-%C3%BCyesi-yusuf-bahadir-keskin-israil-deki-hukumet-krizini-ntv-de-degerlendirdi.aspx",
+        "stance": "ABD ile daha yakın eş güdüm beklentisi",
+        "lens": "İsrail siyaseti",
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Keskin’e göre Eisenkot döneminde asıl değişim, İran’a yönelik hedeflerden çok bu hedefler için Washington ile nasıl hareket edileceğinde."
+      }
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/analiz/putinin-zelenskiy-itirazi-ve-ukraynada-ateskesin-gelecegi/4166944",
+      "title": "Putin'in Zelenskiy itirazı ve Ukrayna'da ateşkesin geleceği",
+      "date": "2026-12-22",
+      "tags": [
+        "Russia",
+        "Ukraine",
+        "Türkiye"
+      ],
+      "note": "Koçak, esir takası ve geçici ateşkes konusunda ilerleme sağlansa bile toprak ve güvenlik anlaşmazlıklarının kalıcı barışı neden zorlaştırdığını açıklıyor.",
+      "stance": "",
+      "expert": "ko",
+      "minutes": 4,
+      "verified": "2026-12-28",
+      "source": "AA Analiz",
+      "author": "Muhammet Koçak",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Rusya ve güvenlik",
+      "bio": "Millî İstihbarat Akademisi Güvenlik Araştırmaları Ana Bilim Dalı Başkanı. Rusya’nın bölgesel stratejileri üzerine araştırmalar yayımladı.",
+      "proof": "https://mia.edu.tr/uploads/f/esed-sonrasi-rusyanin-orta-dogu-politikasi-ve-trkiye_1.pdf?v=1734097041#page=2",
+      "assessment": {
+        "affiliation": "Millî İstihbarat Akademisi Güvenlik Araştırmaları Ana Bilim Dalı Başkanı. Rusya’nın bölgesel stratejileri üzerine araştırmalar yayımladı.",
+        "authorSource": "https://mia.edu.tr/uploads/f/esed-sonrasi-rusyanin-orta-dogu-politikasi-ve-trkiye_1.pdf?v=1734097041#page=2",
+        "stance": "",
+        "lens": "Rusya ve güvenlik",
+        "confidence": "Low",
+        "method": "AI assessment",
+        "basis": "Koçak, esir takası ve geçici ateşkes konusunda ilerleme sağlansa bile toprak ve güvenlik anlaşmazlıklarının kalıcı barışı neden zorlaştırdığını açıklıyor."
+      }
+    },
+    {
       "url": "https://fikirturu.com/jeo-politika/lubnan-yeni-bir-ic-catismanin-esiginde-mi/",
       "title": "Lübnan yeni bir iç çatışmanın eşiğinde mi?",
       "date": "2026-12-21",
@@ -1567,6 +1629,37 @@
         "confidence": "Medium",
         "method": "AI assessment",
         "basis": "Acar, Hizbullah’ın silahsızlandırılması tartışmasının Lübnan ordusunun bütünlüğünü ve Suriye sınırındaki dengeleri nasıl etkileyebileceğini inceliyor."
+      }
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/analiz/pekine-donen-zirhli-tren-kim-jong-unun-devlet-ziyareti-ve-kuzey-korenin-cift-capali-dengesi/4152693",
+      "title": "Pekin'e dönen zırhlı tren: Kim Jong-un'un devlet ziyareti ve Kuzey Kore'nin çift çapalı dengesi",
+      "date": "2026-12-09",
+      "tags": [
+        "China",
+        "Russia",
+        "North Korea"
+      ],
+      "note": "Doğan, Pyongyang’ın Moskova ile askerî işbirliğini derinleştirirken Pekin ile bağlarını neden canlı tuttuğunu açıklıyor.",
+      "stance": "",
+      "expert": "do",
+      "minutes": 4,
+      "verified": "2026-12-28",
+      "source": "AA Analiz",
+      "author": "Diren Doğan",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Doğu Asya güvenliği",
+      "bio": "Alanya Alaaddin Keykubat Üniversitesi’nde akademisyen. Tayvan ve Güney Çin Denizi üzerine çalıştı, Çin’in gri bölge stratejileri için TÜBİTAK desteği aldı.",
+      "proof": "https://alanya.edu.tr/haberler/alku-lu-akademisyene-oxford-universitesinden-davet/",
+      "assessment": {
+        "affiliation": "Alanya Alaaddin Keykubat Üniversitesi’nde akademisyen. Tayvan ve Güney Çin Denizi üzerine çalıştı, Çin’in gri bölge stratejileri için TÜBİTAK desteği aldı.",
+        "authorSource": "https://alanya.edu.tr/haberler/alku-lu-akademisyene-oxford-universitesinden-davet/",
+        "stance": "",
+        "lens": "Doğu Asya güvenliği",
+        "confidence": "Low",
+        "method": "AI assessment",
+        "basis": "Doğan, Pyongyang’ın Moskova ile askerî işbirliğini derinleştirirken Pekin ile bağlarını neden canlı tuttuğunu açıklıyor."
       }
     },
     {
@@ -1734,8 +1827,8 @@
       "note": "Toğa, Hürmüz’deki güç dengesini ölçmek için gemilerin hangi kurallara ve ücretlere tabi olduğuna bakmayı öneriyor.",
       "stance": "",
       "expert": "to",
-      "minutes": 5,
       "verified": "2026-12-28",
+      "minutes": 5,
       "source": "AA Analiz",
       "author": "Oral Toğa",
       "language": "TR",
@@ -1827,8 +1920,8 @@
       ],
       "note": "Öztürk, bölgesel arabuluculuğun sunduğu imkânları Ankara’nın diplomatik, ekonomik ve askerî kapasitesiyle karşılaştırıyor.",
       "stance": "Türkiye’nin kapasitesini aşma riski",
-      "minutes": 3,
       "verified": "2026-12-28",
+      "minutes": 3,
       "source": "Yetkin Report",
       "author": "Ahmet Erdi Öztürk",
       "language": "TR",
