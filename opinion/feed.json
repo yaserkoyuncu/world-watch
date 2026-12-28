@@ -233,6 +233,213 @@
       "minutes": 4
     },
     {
+      "title": "A Requiem for History in the Heart of Moscow",
+      "author": "Georgy Kantor",
+      "source": "The Moscow Times",
+      "lens": "Russia · independent press",
+      "kind": "Column",
+      "tags": [
+        "Russia"
+      ],
+      "date": "2026-12-28",
+      "url": "https://www.themoscowtimes.com/2026/12/28/a-requiem-for-history-in-the-heart-of-moscow-a812630",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 7
+    },
+    {
+      "title": "Who will be tapped as the next chief rabbi of the United Kingdom?",
+      "author": "Marcus Dysch",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-28",
+      "url": "https://www.jns.org/opinion/marcus-dysch/who-will-be-tapped-as-the-next-chief-rabbi-of-the-united-kingdom",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Why does the idea of separating the art from the artist apply only to antisemitism?",
+      "author": "Stuart N. Brotman",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-28",
+      "url": "https://www.jns.org/opinion/stuart-n-brotman/why-does-the-idea-of-separating-the-art-from-the-artist-apply-only-to-antisemitism",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "American Jews must fight because they have everything to lose",
+      "author": "Benjamin Kerstein",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-28",
+      "url": "https://www.jns.org/opinion/benjamin-kerstein/american-jews-must-fight-because-they-have-everything-to-lose",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 3
+    },
+    {
+      "title": "The business of halal and its connection to the Muslim Brotherhood",
+      "author": "Melissa Brodsky",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-28",
+      "url": "https://www.jns.org/opinion/melissa-brodsky/the-business-of-halal-and-its-connection-to-the-muslim-brotherhood",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 8
+    },
+    {
+      "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous",
+      "author": "Moira Donegan",
+      "source": "The Guardian",
+      "lens": "UK",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-28",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Trump's influencer brigade rushes in to justify Cuba attacks",
+      "author": "Kelley Beaucar Vlahos",
+      "source": "Responsible Statecraft",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-28",
+      "url": "https://responsiblestatecraft.org/trump-press-conference-cuba/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 3
+    },
+    {
+      "title": "Congress looks passive and powerless after Cuba attacks",
+      "author": "Blaise Malley",
+      "source": "Responsible Statecraft",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-28",
+      "url": "https://responsiblestatecraft.org/congress-cuba-attack/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 3
+    },
+    {
+      "title": "Trump bombs Cuba, unleashing a new war for the new year",
+      "author": "Connor Echols",
+      "source": "Responsible Statecraft",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-28",
+      "url": "https://responsiblestatecraft.org/trump-cuba-attack/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 3
+    },
+    {
       "title": "Israel’s Northern Security Beyond UNIFIL",
       "author": "Kanan Heydarov",
       "source": "BESA Center",
@@ -1166,13 +1373,359 @@
     "https://russiancouncil.ru/en/analytics-and-comments/analytics/russian-turkish-relations-in-the-context-of-regional-crises-the-limits-of-rapprochement/": "2026-12-28",
     "https://russiancouncil.ru/en/analytics-and-comments/interview/russia-and-turkey-partners-rivals-or-neighbors-by-necessity/": "2026-12-28",
     "https://russiancouncil.ru/en/analytics-and-comments/analytics/can-russia-broker-a-new-us-iran-deal/": "2026-12-28",
-    "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology": "2026-12-28"
+    "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology": "2026-12-28",
+    "https://www.themoscowtimes.com/2026/12/28/a-requiem-for-history-in-the-heart-of-moscow-a812630": "2026-12-28",
+    "https://www.jns.org/opinion/marcus-dysch/who-will-be-tapped-as-the-next-chief-rabbi-of-the-united-kingdom": "2026-12-28",
+    "https://www.jns.org/opinion/stuart-n-brotman/why-does-the-idea-of-separating-the-art-from-the-artist-apply-only-to-antisemitism": "2026-12-28",
+    "https://www.jns.org/opinion/benjamin-kerstein/american-jews-must-fight-because-they-have-everything-to-lose": "2026-12-28",
+    "https://www.jns.org/opinion/melissa-brodsky/the-business-of-halal-and-its-connection-to-the-muslim-brotherhood": "2026-12-28",
+    "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war": "2026-12-28",
+    "https://responsiblestatecraft.org/trump-press-conference-cuba/": "2026-12-28",
+    "https://responsiblestatecraft.org/congress-cuba-attack/": "2026-12-28",
+    "https://responsiblestatecraft.org/trump-cuba-attack/": "2026-12-28"
   },
   "hidden": [
     "https://carnegieendowment.org/russia-eurasia/politika/2026/04/russia-fear-politics",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-internet-blockade-dispute",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-post-election-reshuffles"
   ],
-  "updated": "2026-12-28T15:01+00:00",
-  "feeds": 15
+  "updated": "2026-12-28T22:00+00:00",
+  "feeds": 15,
+  "turkish": [
+    {
+      "expert": "ozd",
+      "url": "https://yetkinreport.com/2026/12/26/2026nin-baris-bilancosu-hukukun-sustugu-yerde-kim-guvende/",
+      "title": "2026’nın barış bilançosu: Hukukun sustuğu yerde kim güvende?",
+      "date": "2026-12-26",
+      "tags": [
+        "Diplomacy"
+      ],
+      "minutes": 4,
+      "verified": "2026-12-28",
+      "source": "Yetkin Report",
+      "author": "Alpaslan Özerdem",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Barış ve çatışma çalışmaları",
+      "bio": "George Mason Üniversitesi Carter School dekanı. Çatışma çözümü, barış inşası ve savaş sonrası yeniden yapılanma alanlarında uzman.",
+      "proof": "https://carterschool.gmu.edu/about/faculty?page=1",
+      "assessment": {
+        "affiliation": "George Mason Üniversitesi Carter School dekanı. Çatışma çözümü, barış inşası ve savaş sonrası yeniden yapılanma alanlarında uzman.",
+        "authorSource": "https://carterschool.gmu.edu/about/faculty?page=1",
+        "stance": "",
+        "lens": "Barış ve çatışma çalışmaları",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "basis": "Yazar ve konu doğrulandı. Yazının siyasi tutumu henüz değerlendirilmedi."
+      }
+    },
+    {
+      "url": "https://yetkinreport.com/2026/12/23/netanyahu-gitti-abd-yoluyla-turkiyeyi-engelleme-nobeti-eisenkotta-mi/",
+      "title": "Netanyahu gitti: ABD yoluyla Türkiye’yi engelleme nöbeti Eisenkot’ta mı?",
+      "date": "2026-12-23",
+      "tags": [
+        "Türkiye",
+        "Israel",
+        "US"
+      ],
+      "note": "Öztürk, İsrail’deki iktidar değişiminin Ankara’ya yönelik politikayı ne kadar değiştirebileceğini iç siyasi baskılar ve Washington ile ilişkiler üzerinden tartışıyor.",
+      "stance": "İsrail politikasında süreklilik beklentisi",
+      "expert": "oz",
+      "minutes": 4,
+      "verified": "2026-12-28",
+      "source": "Yetkin Report",
+      "author": "Ahmet Erdi Öztürk",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Türk dış politikası",
+      "bio": "London Metropolitan Üniversitesi’nde Türkiye’nin Orta Doğu ve Balkanlar ile ilişkilerini, din ve dış politika etkileşimini araştırıyor.",
+      "proof": "https://portal.londonmet.ac.uk/profiles/staff/ahmet-erdi-ozturk/",
+      "assessment": {
+        "affiliation": "London Metropolitan Üniversitesi’nde Türkiye’nin Orta Doğu ve Balkanlar ile ilişkilerini, din ve dış politika etkileşimini araştırıyor.",
+        "authorSource": "https://portal.londonmet.ac.uk/profiles/staff/ahmet-erdi-ozturk/",
+        "stance": "İsrail politikasında süreklilik beklentisi",
+        "lens": "Türk dış politikası",
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Öztürk, İsrail’deki iktidar değişiminin Ankara’ya yönelik politikayı ne kadar değiştirebileceğini iç siyasi baskılar ve Washington ile ilişkiler üzerinden tartışıyor."
+      }
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/lubnan-yeni-bir-ic-catismanin-esiginde-mi/",
+      "title": "Lübnan yeni bir iç çatışmanın eşiğinde mi?",
+      "date": "2026-12-21",
+      "tags": [
+        "Lebanon",
+        "Iran",
+        "Syria"
+      ],
+      "note": "Acar, Hizbullah’ın silahsızlandırılması tartışmasının Lübnan ordusunun bütünlüğünü ve Suriye sınırındaki dengeleri nasıl etkileyebileceğini inceliyor.",
+      "stance": "Lübnan’da devlet kurumlarının korunması",
+      "expert": "ac",
+      "minutes": 12,
+      "verified": "2026-12-28",
+      "source": "Fikir Turu",
+      "author": "Özlem Acar",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Orta Doğu güvenliği",
+      "bio": "Güvenlik stratejileri alanında doktoralı. Lübnan ve Irak’ta bulundu, Haşdi Şabi ile Irak–İran ilişkileri üzerine kitap yazdı.",
+      "proof": "https://fikirturu.com/jeo-politika/lubnan-yeni-bir-ic-catismanin-esiginde-mi/",
+      "assessment": {
+        "affiliation": "Güvenlik stratejileri alanında doktoralı. Lübnan ve Irak’ta bulundu, Haşdi Şabi ile Irak–İran ilişkileri üzerine kitap yazdı.",
+        "authorSource": "https://fikirturu.com/jeo-politika/lubnan-yeni-bir-ic-catismanin-esiginde-mi/",
+        "stance": "Lübnan’da devlet kurumlarının korunması",
+        "lens": "Orta Doğu güvenliği",
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Acar, Hizbullah’ın silahsızlandırılması tartışmasının Lübnan ordusunun bütünlüğünü ve Suriye sınırındaki dengeleri nasıl etkileyebileceğini inceliyor."
+      }
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/irakta-degisen-dengeler-parcali-egemenlikten-devlet-otoritesine-donus-mumkun-mu/",
+      "title": "Irak’ta değişen dengeler: Parçalı egemenlikten devlet otoritesine dönüş mümkün mü?",
+      "date": "2026-12-07",
+      "tags": [
+        "Iraq",
+        "Iran",
+        "US"
+      ],
+      "note": "Duman, milisler, petrol sahaları ve sınır kapıları üzerindeki denetim mücadelesini inceliyor. Bağdat’ın mevcut anayasal düzeni işletmesi gerektiğini savunuyor.",
+      "stance": "Irak’ta anayasal kurumların güçlendirilmesi",
+      "expert": "du",
+      "minutes": 19,
+      "verified": "2026-12-28",
+      "source": "Fikir Turu",
+      "author": "Bilgay Duman",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Irak siyaseti",
+      "bio": "Doktora tezinde 2003 sonrası Irak’ta etnisite ve mezhep ilişkilerini inceledi. Anadolu Ajansı Stratejik Analiz Müdürü.",
+      "proof": "https://fikirturu.com/jeo-politika/irakta-degisen-dengeler-parcali-egemenlikten-devlet-otoritesine-donus-mumkun-mu/",
+      "assessment": {
+        "affiliation": "Doktora tezinde 2003 sonrası Irak’ta etnisite ve mezhep ilişkilerini inceledi. Anadolu Ajansı Stratejik Analiz Müdürü.",
+        "authorSource": "https://fikirturu.com/jeo-politika/irakta-degisen-dengeler-parcali-egemenlikten-devlet-otoritesine-donus-mumkun-mu/",
+        "stance": "Irak’ta anayasal kurumların güçlendirilmesi",
+        "lens": "Irak siyaseti",
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Duman, milisler, petrol sahaları ve sınır kapıları üzerindeki denetim mücadelesini inceliyor. Bağdat’ın mevcut anayasal düzeni işletmesi gerektiğini savunuyor."
+      }
+    },
+    {
+      "url": "https://yetkinreport.com/2026/12/01/iraktan-ortadoguya-bakmak-petrol-kurtler-ve-turkiyenin-tercihleri/",
+      "title": "Irak’tan Ortadoğu’ya Bakmak: Petrol, Kürtler ve Türkiye’nin Tercihleri",
+      "date": "2026-12-01",
+      "tags": [
+        "Iraq",
+        "Türkiye",
+        "Energy"
+      ],
+      "note": "Öğütçü, Türkiye ile Irak arasında petrol, ticaret ve yatırım bağlarının güvenlik politikalarına nasıl yön verebileceğini tartışıyor.",
+      "stance": "Bölgesel ekonomik işbirliği",
+      "expert": "og",
+      "minutes": 5,
+      "verified": "2026-12-28",
+      "source": "Yetkin Report",
+      "author": "Mehmet Öğütçü",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Enerji diplomasisi",
+      "bio": "Dışişleri Bakanlığı, OECD ve Uluslararası Enerji Ajansı deneyimine sahip. Enerji yatırımları ve dış politika üzerine çalışıyor.",
+      "proof": "https://fikirturu.com/ekonomi/enerji-sektoru-neden-donusmek-zorunda/",
+      "assessment": {
+        "affiliation": "Dışişleri Bakanlığı, OECD ve Uluslararası Enerji Ajansı deneyimine sahip. Enerji yatırımları ve dış politika üzerine çalışıyor.",
+        "authorSource": "https://fikirturu.com/ekonomi/enerji-sektoru-neden-donusmek-zorunda/",
+        "stance": "Bölgesel ekonomik işbirliği",
+        "lens": "Enerji diplomasisi",
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Öğütçü, Türkiye ile Irak arasında petrol, ticaret ve yatırım bağlarının güvenlik politikalarına nasıl yön verebileceğini tartışıyor."
+      }
+    },
+    {
+      "url": "https://yetkinreport.com/2026/11/05/bm-genel-sekreterligi-adayi-buyukelci-sinirlioglunun-vizyonu/",
+      "title": "BM Genel Sekreterliği Adayı Büyükelçi Sinirlioğlu’nun Vizyonu",
+      "date": "2026-11-05",
+      "tags": [
+        "UN",
+        "Türkiye"
+      ],
+      "note": "Soysal, Feridun Sinirlioğlu’nun vizyon belgesini geçmiş genel sekreterlerin deneyimleri ışığında okuyor. BM Genel Sekreteri’nin hareket alanını hangi siyasi sınırlar belirliyor?",
+      "stance": "",
+      "expert": "so",
+      "minutes": 5,
+      "verified": "2026-12-28",
+      "source": "Yetkin Report",
+      "author": "Engin Soysal",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Çok taraflı diplomasi",
+      "bio": "Büyükelçi olarak Türkiye’nin Avrupa Güvenlik ve İşbirliği Teşkilatı (AGİT) nezdindeki daimi temsilciliğini yürüttü.",
+      "proof": "https://agit-dt.mfa.gov.tr/Mission/MissionChiefHistory",
+      "assessment": {
+        "affiliation": "Büyükelçi olarak Türkiye’nin Avrupa Güvenlik ve İşbirliği Teşkilatı (AGİT) nezdindeki daimi temsilciliğini yürüttü.",
+        "authorSource": "https://agit-dt.mfa.gov.tr/Mission/MissionChiefHistory",
+        "stance": "",
+        "lens": "Çok taraflı diplomasi",
+        "confidence": "Low",
+        "method": "AI assessment",
+        "basis": "Soysal, Feridun Sinirlioğlu’nun vizyon belgesini geçmiş genel sekreterlerin deneyimleri ışığında okuyor. BM Genel Sekreteri’nin hareket alanını hangi siyasi sınırlar belirliyor?"
+      }
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/parcalanmis-bir-dunyada-barisin-siyaseti-guc-adalet-ve-umut/",
+      "title": "Parçalanmış bir dünyada barışın siyaseti: Güç, adalet ve umut",
+      "date": "2026-10-22",
+      "tags": [
+        "World order",
+        "Diplomacy"
+      ],
+      "note": "Oğuzlu, devletlerin hedeflerini imkânlarıyla sınırlamasının ve kriz anlarında itidalli davranmasının barışa nasıl katkı sağlayacağını tartışıyor.",
+      "stance": "Dış politikada ihtiyat",
+      "expert": "ogz",
+      "minutes": 14,
+      "verified": "2026-12-28",
+      "source": "Fikir Turu",
+      "author": "Tarık Oğuzlu",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Uluslararası güvenlik",
+      "bio": "Uluslararası ilişkiler profesörü. NATO, transatlantik ilişkiler ve Avrupa güvenliği üzerine hakemli dergilerde araştırmaları var.",
+      "proof": "https://fikirturu.com/jeo-politika/zirve-natonun-gelecegine-dair-ne-soyled/",
+      "assessment": {
+        "affiliation": "Uluslararası ilişkiler profesörü. NATO, transatlantik ilişkiler ve Avrupa güvenliği üzerine hakemli dergilerde araştırmaları var.",
+        "authorSource": "https://fikirturu.com/jeo-politika/zirve-natonun-gelecegine-dair-ne-soyled/",
+        "stance": "Dış politikada ihtiyat",
+        "lens": "Uluslararası güvenlik",
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Oğuzlu, devletlerin hedeflerini imkânlarıyla sınırlamasının ve kriz anlarında itidalli davranmasının barışa nasıl katkı sağlayacağını tartışıyor."
+      }
+    },
+    {
+      "url": "https://yetkinreport.com/2026/09/18/ab-komisyon-baskaninin-kanadaya-ortak-uyelik-bombasi-ve-turkiye/",
+      "title": "AB Komisyonu Başkanı’nın Kanada’ya “Ortak Üyelik” Bombası ve Türkiye",
+      "date": "2026-09-18",
+      "tags": [
+        "EU",
+        "Türkiye",
+        "Canada"
+      ],
+      "note": "Yenel, Kanada için gündeme gelen ortak üyelik modelinin Türkiye’ye uygulanmasının önündeki siyasi ve kurumsal engelleri açıklıyor.",
+      "stance": "",
+      "expert": "ye",
+      "minutes": 8,
+      "verified": "2026-12-28",
+      "source": "Yetkin Report",
+      "author": "Selim Yenel",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Avrupa Birliği",
+      "bio": "Türkiye’nin AB delegasyonunda ve katılım sürecinde görev aldı. Viyana Büyükelçiliği ve AB Bakanlığı Müsteşarlığı yaptı.",
+      "proof": "https://www.gif.org.tr/popupcontent.aspx?ID=3438",
+      "assessment": {
+        "affiliation": "Türkiye’nin AB delegasyonunda ve katılım sürecinde görev aldı. Viyana Büyükelçiliği ve AB Bakanlığı Müsteşarlığı yaptı.",
+        "authorSource": "https://www.gif.org.tr/popupcontent.aspx?ID=3438",
+        "stance": "",
+        "lens": "Avrupa Birliği",
+        "confidence": "Low",
+        "method": "AI assessment",
+        "basis": "Yenel, Kanada için gündeme gelen ortak üyelik modelinin Türkiye’ye uygulanmasının önündeki siyasi ve kurumsal engelleri açıklıyor."
+      }
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/zirve-natonun-gelecegine-dair-ne-soyled/",
+      "title": "Zirve NATO’nun geleceğine dair ne söyledi?",
+      "date": "2026-07-13",
+      "tags": [
+        "NATO",
+        "US",
+        "Europe"
+      ],
+      "note": "Oğuzlu, Ankara Zirvesi’nde tartışılan yük paylaşımının Avrupa’nın stratejik özerkliğini ve ABD’nin ittifaktaki konumunu nasıl etkilediğini değerlendiriyor.",
+      "stance": "ABD liderliğinin süreceği beklentisi",
+      "expert": "ogz",
+      "minutes": 14,
+      "verified": "2026-12-28",
+      "source": "Fikir Turu",
+      "author": "Tarık Oğuzlu",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Uluslararası güvenlik",
+      "bio": "Uluslararası ilişkiler profesörü. NATO, transatlantik ilişkiler ve Avrupa güvenliği üzerine hakemli dergilerde araştırmaları var.",
+      "proof": "https://fikirturu.com/jeo-politika/zirve-natonun-gelecegine-dair-ne-soyled/",
+      "assessment": {
+        "affiliation": "Uluslararası ilişkiler profesörü. NATO, transatlantik ilişkiler ve Avrupa güvenliği üzerine hakemli dergilerde araştırmaları var.",
+        "authorSource": "https://fikirturu.com/jeo-politika/zirve-natonun-gelecegine-dair-ne-soyled/",
+        "stance": "ABD liderliğinin süreceği beklentisi",
+        "lens": "Uluslararası güvenlik",
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Oğuzlu, Ankara Zirvesi’nde tartışılan yük paylaşımının Avrupa’nın stratejik özerkliğini ve ABD’nin ittifaktaki konumunu nasıl etkilediğini değerlendiriyor."
+      }
+    },
+    {
+      "url": "https://yetkinreport.com/2026/07/09/ankara-nato-zirvesi-guvenlik-vardi-peki-baris/",
+      "title": "Ankara NATO Zirvesi: Güvenlik Vardı, Peki Barış?",
+      "date": "2026-07-09",
+      "tags": [
+        "NATO",
+        "Türkiye",
+        "Diplomacy"
+      ],
+      "note": "Özerdem, NATO’nun caydırıcılık gündeminde barış inşasına ne kadar yer kaldığını sorguluyor ve Türkiye’nin arabuluculuk kapasitesini tartışıyor.",
+      "stance": "Arabuluculuğa daha fazla ağırlık",
+      "expert": "ozd",
+      "minutes": 4,
+      "verified": "2026-12-28",
+      "source": "Yetkin Report",
+      "author": "Alpaslan Özerdem",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Barış ve çatışma çalışmaları",
+      "bio": "George Mason Üniversitesi Carter School dekanı. Çatışma çözümü, barış inşası ve savaş sonrası yeniden yapılanma alanlarında uzman.",
+      "proof": "https://carterschool.gmu.edu/about/faculty?page=1",
+      "assessment": {
+        "affiliation": "George Mason Üniversitesi Carter School dekanı. Çatışma çözümü, barış inşası ve savaş sonrası yeniden yapılanma alanlarında uzman.",
+        "authorSource": "https://carterschool.gmu.edu/about/faculty?page=1",
+        "stance": "Arabuluculuğa daha fazla ağırlık",
+        "lens": "Barış ve çatışma çalışmaları",
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Özerdem, NATO’nun caydırıcılık gündeminde barış inşasına ne kadar yer kaldığını sorguluyor ve Türkiye’nin arabuluculuk kapasitesini tartışıyor."
+      }
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/vladimir-putinin-cin-ziyareti-nasil/",
+      "title": "Vladimir Putin’in Çin ziyareti nasıl okunmalı?",
+      "date": "2026-05-22",
+      "tags": [
+        "Russia",
+        "China",
+        "Energy"
+      ],
+      "note": "Kemaloğlu, Putin’in Pekin ziyaretinde enerji ticareti, Japonya ile gerilimler ve teknoloji ortaklıklarının Moskova ile Pekin’i nasıl yakınlaştırdığını inceliyor.",
+      "stance": "",
+      "expert": "kem",
+      "minutes": 10,
+      "verified": "2026-12-28",
+      "source": "Fikir Turu",
+      "author": "İlyas Kemaloğlu",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Rusya ve Avrasya",
+      "bio": "Tarih profesörü. 2004–2008 arasında Avrasya Stratejik Araştırmalar Merkezi’nin Rusya–Ukrayna Masası’nda çalıştı.",
+      "proof": "https://fikirturu.com/jeo-politika/vladimir-putinin-cin-ziyareti-nasil/",
+      "assessment": {
+        "affiliation": "Tarih profesörü. 2004–2008 arasında Avrasya Stratejik Araştırmalar Merkezi’nin Rusya–Ukrayna Masası’nda çalıştı.",
+        "authorSource": "https://fikirturu.com/jeo-politika/vladimir-putinin-cin-ziyareti-nasil/",
+        "stance": "",
+        "lens": "Rusya ve Avrasya",
+        "confidence": "Low",
+        "method": "AI assessment",
+        "basis": "Kemaloğlu, Putin’in Pekin ziyaretinde enerji ticareti, Japonya ile gerilimler ve teknoloji ortaklıklarının Moskova ile Pekin’i nasıl yakınlaştırdığını inceliyor."
+      }
+    }
+  ]
 }
