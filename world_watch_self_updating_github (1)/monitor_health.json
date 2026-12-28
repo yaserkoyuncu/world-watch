@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-28T01:05:57.148934Z",
+  "last_checked": "2026-12-28T11:30:16.261673Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 36,
-    "failed": 9,
+    "ok": 31,
+    "failed": 14,
     "total": 45
   },
   "discovery": {
-    "ok": 37,
-    "failed": 38,
+    "ok": 35,
+    "failed": 40,
     "total": 75
   },
   "monitors": [
@@ -64,13 +64,8 @@
     {
       "monitor": "OECD Economic Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "December 2026",
-      "url": "https://www.oecd.org/en/topics/economic-outlook.html",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
-      ]
+      "ok": false,
+      "error": "direct https://www.oecd.org/en/topics/economic-outlook.html: 403 Client Error: Forbidden for url: https://www.oecd.org/en/topics/economic-outlook.html"
     },
     {
       "monitor": "Annual Economic Report",
@@ -241,12 +236,12 @@
     {
       "monitor": "World Energy Transitions Outlook",
       "kind": "series",
-      "ok": true,
-      "latest": "2024",
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
       "url": "https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
-      "method": "reader-block",
       "warnings": [
-        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024"
+        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
+        "direct https://www.irena.org/Energy-Transition/Outlook: 403 Client Error: Forbidden for url: https://www.irena.org/Energy-Transition/Outlook"
       ]
     },
     {
@@ -279,10 +274,9 @@
     {
       "monitor": "World Migration Report",
       "kind": "series",
-      "ok": true,
-      "latest": "2026",
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
       "url": "https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/",
-      "method": "reader-block",
       "warnings": [
         "direct https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/: 403 Client Error: Forbidden for url: https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/"
       ]
@@ -302,14 +296,8 @@
     {
       "monitor": "Mid-Year Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2026",
-      "url": "https://www.unhcr.org/us/publications/mid-year-trends",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends",
-        "direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
-      ]
+      "ok": false,
+      "error": "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends | direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
     },
     {
       "monitor": "Human Development Report",
@@ -415,11 +403,12 @@
     {
       "monitor": "Corruption Perceptions Index",
       "kind": "series",
-      "ok": true,
-      "latest": "2025",
-      "url": "https://www.transparency.org/en/press/corruption-perceptions-index-2025-decline-leadership-undermining-global-fight",
-      "method": "reader-link",
-      "warnings": []
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
+      "url": "https://www.transparency.org/en/cpi/2025",
+      "warnings": [
+        "direct https://www.transparency.org/en/cpi/2025: 403 Client Error: Forbidden for url: https://www.transparency.org/en/cpi/2025"
+      ]
     },
     {
       "monitor": "World Press Freedom Index",
@@ -468,12 +457,14 @@
     {
       "monitor": "BIS discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 1,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.bis.org/publ/index.htm: 404 Client Error: Not Found for url: https://www.bis.org/publ/index.htm"
+      ]
     },
     {
       "monitor": "UNCTAD discovery",
@@ -707,12 +698,15 @@
     {
       "monitor": "UNHCR discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 1,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.unhcr.org/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/publications",
+        "direct https://www.unhcr.org/us/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications"
+      ]
     },
     {
       "monitor": "UNDP discovery",
