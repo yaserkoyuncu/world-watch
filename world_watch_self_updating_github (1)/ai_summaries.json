@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-27T11:46:41.987833+00:00",
+  "last_checked": "2026-12-28T14:12:09.995705+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -125,7 +125,7 @@
     },
     "frontier_seed_anthropic_economic_2026": {
       "status": "unavailable",
-      "checked": "2026-12-21T12:56:21.287736+00:00",
+      "checked": "2026-12-28T14:12:09.995705+00:00",
       "reason": "Reached maximum number of tokens per stream.",
       "report_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
       "pipeline_version": 4
@@ -850,6 +850,21 @@
       "checked": "2026-12-27T11:46:41.987833+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "6c439656c181ec": {
+      "status": "ready",
+      "report_url": "https://www.who.int/publications/i/item/9789240126565",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/8b0c820f-ffc9-4c86-a7b2-f2e1767fe7fe/content",
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "summary": "The Enhanced Gonococcal Antimicrobial Surveillance Programme (EGASP) monitored antimicrobial resistance in Neisseria gonorrhoeae across 10 countries in 2025, revealing widespread resistance to ceftriaxone and cefixime in several Asian nations and azithromycin in multiple countries. Genomic surveillance highlighted the spread of resistant strains, particularly in Cambodia and Vietnam, suggesting both local and imported sources of resistance. The program's findings underscore the urgent need for robust surveillance to guide treatment policies and ensure the efficacy of remaining effective antibiotics like zoliflodacin and gepotidacin. EGASP expanded its reach, now operating in five WHO regions, providing critical data for national and global treatment strategies.",
+      "checked": "2026-12-28T14:12:09.995705+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
     }
   }
