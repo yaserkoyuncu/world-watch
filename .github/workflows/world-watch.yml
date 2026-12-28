@@ -147,6 +147,7 @@ jobs:
 
           mkdir -p _site/opinion
           cp opinion/{desk.js,desk.css,picks.json,feed.json,assessments.json} _site/opinion/
+          sed -i -E "s#opinion/desk[.](js|css)#&?v=${GITHUB_SHA}#g" _site/index.html
           mkdir -p _site/research
           cp research/index.html research/feed.json _site/research/
           mkdir -p _site/research/discovery
@@ -192,8 +193,8 @@ jobs:
         run: |
           for attempt in 1 2 3 4 5 6; do
             if curl --fail --silent --show-error --location --max-time 15 "${SITE_URL}?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/world-watch-live.html && grep -q 'id="opinion"' /tmp/world-watch-live.html && grep -q 'strategic-menu-20261126' /tmp/world-watch-live.html && grep -q 'id="reportSortButtons"' /tmp/world-watch-live.html && grep -q 'id="strategicMenu"' /tmp/world-watch-live.html && grep -q 'id="pdfReadingPanel"' /tmp/world-watch-live.html && grep -q 'id="aiRoboticsMenu"' /tmp/world-watch-live.html && grep -q 'Strategic edition · v2.6' /tmp/world-watch-live.html && grep -q 'id="summaryOnly"' /tmp/world-watch-live.html; then
-              if curl -fsSL --max-time 15 "${SITE_URL%/}/opinion/assessments.json?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/opinion-assessments.json && python -c 'import json; d=json.load(open("/tmp/opinion-assessments.json")); assert d and all(x.get("basis") for x in d.values()); print("Verified public assessments",len(d))' && curl -fsSL --max-time 15 "${SITE_URL%/}/opinion/desk.js?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/opinion-desk.js && grep -q 'op-assessment' /tmp/opinion-desk.js; then
-                echo "Verified public report menu and opinion panels."
+              if curl -fsSL --max-time 15 "${SITE_URL%/}/opinion/assessments.json?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/opinion-assessments.json && python -c 'import json; d=json.load(open("/tmp/opinion-assessments.json")); assert d and all(x.get("basis") for x in d.values()); print("Verified public assessments",len(d))' && curl -fsSL --max-time 15 "${SITE_URL%/}/opinion/desk.js?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/opinion-desk.js && grep -q 'op-badges' /tmp/opinion-desk.js && curl -fsSL --max-time 15 "${SITE_URL%/}/opinion/desk.css?v=${GITHUB_SHA}" -o /tmp/opinion-desk.css && grep -q 'op-badge-outlet' /tmp/opinion-desk.css; then
+                echo "Verified public report menu and opinion badges."
                 exit 0
               fi
             fi

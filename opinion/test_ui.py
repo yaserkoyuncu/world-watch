@@ -29,6 +29,21 @@ with sync_playwright() as pw:
   def check():
    assert p.evaluate("document.documentElement.scrollWidth <= window.innerWidth"),(width,p.evaluate('document.documentElement.scrollWidth'))
   check()
+  def badges():
+   assert p.locator('.op-story h3 + .op-badges:visible').count()==p.locator('.op-story').count()>0
+   assert p.locator('.op-badges').evaluate_all('(items)=>items.every(item=>item.scrollWidth<=item.clientWidth+1)')
+   check()
+  badges()
+  p.fill('#op-search','Christopher Forst')
+  assert p.locator('.op-badge-outlet').inner_text().endswith('Social democratic')
+  assert p.locator('.op-badge-orientation').inner_text().endswith('Human rights advocacy')
+  assert p.locator('.op-badge-stance').inner_text().endswith('Supports multilateral cooperation')
+  assert not p.locator('.op-badge-author').count()
+  badges()
+  p.fill('#op-search','John Dotson')
+  assert p.locator('.op-badge-unassigned').is_visible()
+  assert not p.locator('.op-badge-orientation,.op-badge-stance').count()
+  p.click('[data-reset]')
   p.locator('[data-save]').first.click()
   p.locator('[data-read]').first.evaluate("(a)=>{a.addEventListener('click',e=>e.preventDefault());a.click()}")
   section('History');assert p.locator('.op-story').count()==1
@@ -36,6 +51,7 @@ with sync_playwright() as pw:
   section('Latest');p.locator('[data-duo]').first.click()
   assert p.locator('.op-compare article').count()==2
   assert p.locator('.op-compare .op-assessment[open]').count()==2
+  badges()
   check()
   p.select_option('#op-pool','China')
   assert p.locator('.op-compare article').count()==2
@@ -63,12 +79,18 @@ with sync_playwright() as pw:
   assert p.locator('.op-story').count()==1
   p.select_option('#op-confidence','High')
   assert p.locator('.op-story').count()==1
+  assert p.locator('.op-badge-outlet').inner_text().endswith('Conservative')
+  assert p.locator('.op-badge-stance').inner_text().endswith('Supports US–Iran diplomacy')
+  assert not p.locator('.op-badge-author,.op-badge-orientation').count()
+  assert p.locator('.op-badge-context').inner_text().endswith('US')
   p.click('.op-assessment summary')
   panel=p.locator('.op-assessment')
   assert 'Insufficient evidence' in panel.inner_text() and 'Managing editor' in panel.inner_text()
   assert 'Russo urges direct contact' in panel.inner_text()
   check()
   p.click('[data-reset]');p.fill('#op-search','Zarif');assert p.locator('.op-story').count()==1
+  assert p.locator('.op-badge-author').inner_text().endswith('Former Iranian foreign minister')
+  badges()
   p.click('.op-assessment summary')
   assert 'University of Tehran' in p.locator('.op-assessment').inner_text()
   p.click('.op-access summary');p.click('[data-hide]');p.click('[data-restore]')

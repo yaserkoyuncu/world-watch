@@ -37,6 +37,13 @@
 .op-story:hover{border-color:color-mix(in srgb,var(--green) 40%,var(--line))}
 .op-meta{display:flex;align-items:baseline;justify-content:space-between;gap:9px;flex-wrap:wrap;color:var(--muted);font-size:12px}
 .op-story p,.op-author p{margin:0;color:var(--muted);font-size:14px}
+.op-badges{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
+.op-badge{--accent:var(--muted);max-width:100%;min-width:0;padding:4px 8px;border-radius:8px;border:1px solid color-mix(in srgb,var(--accent) 27%,var(--panel));background:color-mix(in srgb,var(--accent) 8%,var(--panel));font-size:12px;font-weight:600;line-height:1.45;overflow-wrap:anywhere;color:var(--text)}
+.op-badge b{color:color-mix(in srgb,var(--accent) 80%,var(--text));font-size:10px;letter-spacing:.06em;text-transform:uppercase;margin-right:3px}
+.op-badge-outlet{--accent:var(--amber)}
+.op-badge-author{--accent:var(--blue)}
+.op-badge-orientation,.op-badge-stance{--accent:var(--green)}
+.op-badge-unassigned,.op-badge-context{font-weight:450}
 .op-credits{gap:4px 10px;font-size:13px}
 .op-credits span{color:var(--muted)}
 .op-credits b{color:var(--blue)}
@@ -84,7 +91,7 @@
 .op-eval-controls span,.op-method{font-size:12px;color:var(--muted);line-height:1.5}
 #opinion .op-assessment{background:color-mix(in srgb,var(--green) 6%,var(--panel));border:1px solid var(--line);border-radius:10px;padding:11px 13px;overflow-wrap:anywhere}
 #opinion .op-assessment summary{color:var(--green);font-size:14px;line-height:1.45}
-#opinion .op-assessment summary span{display:block;font-weight:500;color:var(--muted);font-size:12px;margin-top:3px}
+#opinion .op-assessment summary span{display:inline-block;font-weight:500;color:var(--muted);font-size:12px;margin-left:6px}
 .op-assessment dl{border-top:1px solid var(--line);margin:10px 0 0;padding:0}
 .op-assessment dt{color:var(--muted);font-weight:500;font-size:12px;margin-top:9px}
 .op-assessment dd{margin:1px 0 0;font-size:14px;font-weight:600}

@@ -4,6 +4,15 @@
 const root=document.getElementById('opinion'), el=id=>document.getElementById('op-'+id);
 const esc=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const contexts={
+ 'Responsible Statecraft':['Military restraint','Publisher statement','The magazine favours diplomacy and restraint in US foreign policy and publishes writers across the political spectrum.','https://responsiblestatecraft.org/donate/'],
+ 'Social Europe':['Equality and sustainability','Publisher statement','Social Europe names equality, sustainability and freedom as guiding principles for its coverage of democracy and public policy.','https://www.socialeurope.eu/mission-statement'],
+ 'Global Taiwan Institute':['Closer US–Taiwan ties','Publisher statement','The institute aims to strengthen Taiwan’s international relationships, especially with the United States.','https://globaltaiwan.org/about-us/'],
+ 'BESA Center':['Israeli security research','Institutional context','This policy institute describes itself as nonpartisan and focuses on Israeli security, foreign policy and regional stability.','https://besacenter.org/about/mission/'],
+ 'China Leadership Monitor':['Independent research','Publisher statement','The journal describes its approach to Chinese politics as independent research based on public sources.','https://www.prcleader.org/about'],
+ 'The Conversation':['Academic journalism','Publisher statement','The editorial charter emphasises independent reporting informed by research.','https://theconversation.com/uk/charter'],
+ 'LSE European Politics':['Academic analysis','Institutional context','The LSE blog publishes research and expert commentary on European institutions, policies and politics.','https://blogs.lse.ac.uk/europpblog/about-europp/'],
+ 'Times of Israel Blogs':['Guest commentary','Publisher statement','The publisher explicitly assigns responsibility for blog opinions to the individual contributors.','https://blogs.timesofisrael.com/another-long-war-would-be-a-strategic-gift-to-iran/'],
+ 'Pekingnology':['China-based newsletter','Publisher statement','The founder describes the publication as an English-language newsletter based in mainland China.','https://www.pekingnology.com/about'],
  'RIAC':['State-linked think tank','Institutional context','The Russian International Affairs Council was established under a Russian presidential decree. Contributors write in their own capacity.','https://russiancouncil.ru/en/about/'],
  'Riddle Russia':['Independent analysis','Publisher statement','Riddle describes its mission as independent analysis of Russia and publishes in both Russian and English.','https://ridl.io/about-riddle-2/'],
  'The Moscow Times':['Independent press','Publisher statement','The Moscow Times describes itself as an independent newsroom covering Russia.','https://www.themoscowtimes.com/page/moscow-times'],
@@ -49,24 +58,38 @@ const positions=r=>r.assessment.orientation||r.assessment.stance?[r.assessment.o
 el('filters').insertAdjacentHTML('beforeend',`<div class="op-eval-controls">
   <select id="op-position" aria-label="Article orientation or geopolitical stance"></select>
   <select id="op-confidence" aria-label="Confidence in article interpretation"></select>
-  <span>Confidence reflects how clearly the text supports this reading. Outlet labels are separate.</span>
+  <span>Outlet and author labels describe the source. Article labels describe the argument. Context gives the region or field. Confidence applies to the article reading.</span>
 </div>`);
 function prepare(r,reviews){
   const a=reviews[r.url]||r.assessment||{confidence:'Low',method:'Unassessed',basis:'No article-level evidence is available yet.'};
   const author=a.author||(/^editor\d+$/i.test(r.author)?'Byline unconfirmed':r.author);
   return {...r,author,kind:a.kind||r.kind,assessment:a};
 }
+function badges(r){
+  const a=r.assessment;
+  const badge=(type,name,value)=>value?`<span class="op-badge op-badge-${type}"><b>${name}</b> ${esc(value)}</span>`:'';
+  const authorTag=a.authorLabel&&a.authorEvidence&&/^https:\/\//i.test(a.authorProof||'')?a.authorLabel:'';
+  return `<div class="op-badges" role="group" aria-label="Perspectives and affiliations">
+    ${badge('outlet','Outlet',contexts[r.source]?.[0])}
+    ${badge('author','Author',authorTag)}
+    ${badge('orientation',a.confidence==='Low'?'Article · tentative':'Article',a.orientation)}
+    ${badge('stance',a.confidence==='Low'?'Stance · tentative':'Stance',a.stance)}
+    ${!a.orientation&&!a.stance?badge('unassigned','Article','Unclassified'):''}
+    ${badge('context','Context',r.lens)}
+  </div>`;
+}
 function assessment(r,open){
   const a=r.assessment;
   const field=(name,value)=>`<dt>${name}</dt><dd>${esc(value||unknown)}</dd>`;
   const proof=(url,label)=>/^https:\/\//i.test(url||'')?link(url,label):'';
   return `<details class="op-assessment" ${open?'open':''}>
-    <summary>Article · ${esc(a.stance||a.orientation||a.lens||unknown)}<span>${esc(a.confidence)} confidence</span></summary>
+    <summary>Article evidence <span>${esc(a.confidence)} confidence</span></summary>
     <dl>${field('Political orientation',a.orientation)}
     ${field('Geopolitical stance',a.stance)}
     ${field('Analytical lens',a.lens)}
     ${field('Author role or affiliation',a.affiliation||'Unverified')}</dl>
     <p><b>Why this reading?</b> ${esc(a.basis)}</p>
+    ${a.authorEvidence&&a.authorProof?`<p><b>Author background</b> ${esc(a.authorEvidence)} ${proof(a.authorProof,'Source')}</p>`:''}
     <div class="op-method">${esc(a.method==='Editorial assessment'?'AI assessment':a.method)} · Confidence in interpretation</div>
     <div class="op-proof">${link(r.url,'Original text')} ${proof(a.authorSource,'Author background')} ${proof(a.bylineSource,'Byline')}</div>
   </details>`;
@@ -107,15 +130,16 @@ function evidence(r){
   const info=contexts[r.source];
   if(!info)return '';
   const [label,basis,why,proof]=info;
-  return `<details><summary>Outlet · ${esc(label)}</summary><p><b>${esc(basis)}</b> · ${esc(why)} ${link(proof,'Evidence')}</p></details>`;
+  return `<details><summary>Outlet evidence</summary><p><b>${esc(label)} · ${esc(basis)}</b> · ${esc(why)} ${link(proof,'Evidence')}</p></details>`;
 }
 function card(r,comparing=false){
   const i=idOf(r),saved=local.saved.includes(r.url),read=local.history.includes(r.url);
   return `<article class="op-story">
     <div class="op-meta"><span class="op-label">${esc(r.kind)}</span><span>${day(r.date)} · ${esc(r.language)}${r.minutes?' · ~'+Number(r.minutes)+' min':''}</span></div>
     <h3><a data-read="${i}" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></h3>
+    ${badges(r)}
     <div class="op-credits"><button data-author="${i}">${esc(r.author)}</button><span>${esc(r.source)}</span></div>
-    <div class="op-small">${esc(r.lens)} · ${esc(r.tags.slice(0,3).join(' / '))}</div>
+    <div class="op-small">${esc(r.tags.slice(0,3).join(' / '))}</div>
     ${evidence(r)}
     ${assessment(r,comparing)}
     ${r.note?'<p>'+esc(r.note)+'</p>':''}
@@ -155,7 +179,7 @@ function render(){
   const query=el('search').value.trim().toLowerCase();
   const rows=base.filter(r=>(!topic||r.tags.includes(topic))&&(!lens||r.lens===lens)&&(!source||r.source===source)&&(!angle||contexts[r.source]?.[0]===angle)&&
     (!position||positions(r).includes(position))&&(!confidence||r.assessment.confidence===confidence)&&
-    (!query||[r.title,r.author,r.note,r.lens,r.source,r.assessment.affiliation,r.assessment.lens,r.assessment.basis,...positions(r),...r.tags].join(' ').toLowerCase().includes(query)));
+    (!query||[r.title,r.author,r.note,r.lens,r.source,contexts[r.source]?.[0],r.assessment.authorLabel,r.assessment.affiliation,r.assessment.lens,r.assessment.basis,...positions(r),...r.tags,(!r.assessment.orientation&&!r.assessment.stance)?'Unclassified':''].join(' ').toLowerCase().includes(query)));
   const t=pairs().find(t=>t.slice(2,4).every(id=>rows.includes(byId(id))));
   el('feature').innerHTML=(tab==='Latest'||tab==='Russia Watch')&&t&&!query&&!topic&&!lens&&!source&&!angle&&!position&&!confidence?lead(t):'';
   if(tab==='Compare'){
@@ -171,7 +195,7 @@ function render(){
   const extra=tab==='History'?'<button data-clear>Clear history</button>':'';
   output.innerHTML=`<div class="op-row"><h2>${esc(author||headings[tab]||tab)} <span class="op-small">${count}</span></h2><div>${extra} ${author?'<button data-section="authors">All authors</button>':''}</div></div>`;
   if(tab==='Conflicts'||tab==='Russia Watch')output.innerHTML+='<div class="op-choice">'+(tab==='Russia Watch'?russiaTopics:conflicts).filter(tag=>base.some(r=>r.tags.includes(tag))).map(tag=>`<button data-tag="${tag}" aria-pressed="${topic===tag}">${tag}</button>`).join('')+'</div>';
-  if(tab==='Global Perspectives')output.innerHTML+='<p class="op-note">Context may refer to a guest, an outlet or a field of expertise. Open an outlet label for its evidence. Unlabelled sources have no assessed leaning here.</p>';
+  if(tab==='Global Perspectives')output.innerHTML+='<p class="op-note">Context may refer to a guest, an outlet or a field of expertise. Open Outlet evidence for the source behind each outlet label.</p>';
   if(!count){
     output.innerHTML+=`<p class="op-prompt">${base.length?'No matches. Reset the filters to see all entries.':tab==='Saved'?'Use Save on any article to keep it here.':tab==='History'?'Opened articles will appear here.':'No accessible articles in this view yet.'}</p>`;
   }else if(tab==='Authors'){

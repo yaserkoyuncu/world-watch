@@ -177,6 +177,9 @@
   },
   "https://www.aljazeera.com/opinions/2026/5/6/lessons-from-the-war-a-call-for-strategic-reckoning-in-west-asia": {
     "author": "Javad Zarif",
+    "authorLabel": "Former Iranian foreign minister",
+    "authorEvidence": "The contributor biography lists Zarif’s former ministerial post.",
+    "authorProof": "https://www.aljazeera.com/opinions/2026/5/6/lessons-from-the-war-a-call-for-strategic-reckoning-in-west-asia",
     "orientation": "",
     "stance": "Opposes US–Israeli intervention",
     "lens": "Regional security",
@@ -348,6 +351,9 @@
     "confidence": "High",
     "basis": "Trenin evaluates the relationship from Moscow’s standpoint, weighing energy and trade links against Turkey’s NATO commitments.",
     "affiliation": "Interview guest · president, RIAC",
+    "authorLabel": "RIAC president · interview guest",
+    "authorEvidence": "The interview identifies Trenin’s position at the Russian International Affairs Council.",
+    "authorProof": "https://russiancouncil.ru/en/analytics-and-comments/interview/russia-and-turkey-partners-rivals-or-neighbors-by-necessity/",
     "authorSource": "",
     "method": "Editorial assessment"
   },
@@ -359,6 +365,9 @@
     "confidence": "High",
     "basis": "Trenin argues that helping Washington and Tehran reach a nuclear settlement would serve Moscow’s interests.",
     "affiliation": "President, RIAC",
+    "authorLabel": "RIAC president",
+    "authorEvidence": "The contributor biography identifies Trenin’s position at the Russian International Affairs Council.",
+    "authorProof": "https://russiancouncil.ru/en/analytics-and-comments/analytics/can-russia-broker-a-new-us-iran-deal/",
     "authorSource": "",
     "method": "Editorial assessment"
   },
@@ -497,6 +506,9 @@
   },
   "https://www.theguardian.com/commentisfree/2026/dec/27/we-may-live-in-a-world-of-hatred-and-greed-but-we-must-choose-community-and-love-actually": {
     "author": "Zoe Daniel",
+    "authorLabel": "Former independent MP",
+    "authorEvidence": "Daniel describes her time as an independent member of Australia’s parliament for Goldstein.",
+    "authorProof": "https://zoedaniel.com.au/",
     "orientation": "Civic pluralism",
     "stance": "",
     "lens": "Social cohesion",
@@ -519,6 +531,9 @@
   },
   "https://responsiblestatecraft.org/hawks-just-finish-iran/": {
     "author": "Jack Hunter",
+    "authorLabel": "Libertarian conservative (2020)",
+    "authorEvidence": "Hunter used this description for himself in a 2020 column. His current party affiliation is unverified.",
+    "authorProof": "https://www.theamericanconservative.com/if-trump-pardons-snowden-he-will-have-my-vote/",
     "orientation": "",
     "stance": "Anti-interventionist",
     "lens": "Foreign policy criticism",
