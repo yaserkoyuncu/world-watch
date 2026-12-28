@@ -117,6 +117,17 @@ def classify(label,title):
             tags.append('Political economy')
     return tags
 
+def moscow_byline(raw):
+    doc=html.document_fromstring(raw)
+    candidates=doc.xpath('//meta[@name="author" or @property="article:author"]/@content')
+    candidates.extend(el.text_content() for el in doc.xpath('//a[@rel="author" or contains(@href,"/author/")]'))
+    for value in candidates:
+        name=plain(value).removeprefix('By ')
+        if (3<len(name)<90 and ' ' in name and name.lower() not in ('the moscow times','moscow times')
+                and not any(c in name for c in '@<>/:')):
+            return name
+    return ''
+
 def entries(src,raw):
     label,lens,kind,url,pattern=src
     doc=etree.fromstring(raw,parser=etree.XMLParser(load_dtd=False,resolve_entities=False,no_network=True))
@@ -130,6 +141,9 @@ def entries(src,raw):
             author=field(item,'creator') or field(item,'author')
             if ' | ' in title and label=='The Guardian':
                 title,author=title.rsplit(' | ',1)
+            if label=='The Moscow Times' and (not author or author.lower() in ['the moscow times','moscow times']):
+                # Check the article byline before publishing a link from a byline-free feed.
+                author='__lookup__'
             if not 5<len(title)<240 or not 3<len(author)<95 or '@' in author or author.lower() in ['admin','editor','staff','guest','editorial team',label.lower()] or re.search(r'podcast|\bvideo\b|webinar|live blog|weekly roundup|^letters|^the guardian view|^cartoon|^quiz',title,re.I):
                 continue
             stamp=field(item,'pubDate') or field(item,'published') or field(item,'updated') or field(item,'date')
@@ -165,7 +179,12 @@ def check_group(rows):
     results=[]
     for row in rows:
         try:
-            n=inspect_article(fetch(row['url']))
+            raw=fetch(row['url'])
+            n=inspect_article(raw)
+            if n and row['author']=='__lookup__':
+                row['author']=moscow_byline(raw)
+                if not row['author']:
+                    n=0
         except Exception as exc:
             n=0 if isinstance(exc,HTTPError) and exc.code in [401,402,404,410,451] else None
         results.append((row,n))
@@ -218,6 +237,7 @@ def main():
             counts[key]=counts.get(key,0)+1
     keys=known.union(r['url'] for r in items)
     out=dict(items=items[:300],checked={k:v for k,v in checked.items() if k in keys},hidden=sorted(hidden),updated=now.isoformat(timespec='minutes'),feeds=sum(bool(b) for b in batches))
+    print('Hidden picks:',[r['id'] for r in picks if r['url'] in hidden])
     print(len(items),'auto articles;',len(hidden),'unavailable picks;',counts,flush=True)
     tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')

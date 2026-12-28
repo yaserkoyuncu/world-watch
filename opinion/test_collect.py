@@ -1,9 +1,13 @@
-from collect import classify,entries,inspect_article,SOURCES,ROOT,host
+from collect import moscow_byline,classify,entries,inspect_article,SOURCES,ROOT,host
 import unittest,json
 from datetime import date
 class Tests(unittest.TestCase):
     paragraph='<p>'+('A passage of ordinary article text. '*15)+'</p>'
     full='<article>'+paragraph*9+'</article>'
+    def test_moscow_byline(self):
+        self.assertEqual(moscow_byline(b'<meta name="author" content="An Example">'),'An Example')
+        self.assertEqual(moscow_byline(b'<a href="/author/test">By A Writer</a>'),'A Writer')
+        self.assertEqual(moscow_byline(b'<p>No author</p>'),'')
     def test_russia(self):
         self.assertIn('Russia',classify('Riddle Russia','The year of great fatigue'))
         self.assertIn('Political economy',classify('The Moscow Times','Budget pressures mount'))
