@@ -697,6 +697,29 @@
       "minutes": 4
     },
     {
+      "title": "How I’m gently resisting AI this holiday season",
+      "author": "Margaret Sullivan",
+      "source": "The Guardian",
+      "lens": "UK",
+      "kind": "Column",
+      "tags": [
+        "Technology"
+      ],
+      "date": "2026-12-22",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
       "title": "The Politics of Russia’s War on Drugs Is Rotting the Country From Within",
       "author": "Andrey Sapozhnikov",
       "source": "The Moscow Times",
@@ -1142,13 +1165,14 @@
     "https://www.chinadaily.com.cn/a/202603/20/WS69bc88e3a310d6866eb3ecc6.html": "2026-12-28",
     "https://russiancouncil.ru/en/analytics-and-comments/analytics/russian-turkish-relations-in-the-context-of-regional-crises-the-limits-of-rapprochement/": "2026-12-28",
     "https://russiancouncil.ru/en/analytics-and-comments/interview/russia-and-turkey-partners-rivals-or-neighbors-by-necessity/": "2026-12-28",
-    "https://russiancouncil.ru/en/analytics-and-comments/analytics/can-russia-broker-a-new-us-iran-deal/": "2026-12-28"
+    "https://russiancouncil.ru/en/analytics-and-comments/analytics/can-russia-broker-a-new-us-iran-deal/": "2026-12-28",
+    "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology": "2026-12-28"
   },
   "hidden": [
     "https://carnegieendowment.org/russia-eurasia/politika/2026/04/russia-fear-politics",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-internet-blockade-dispute",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-post-election-reshuffles"
   ],
-  "updated": "2026-12-28T14:05+00:00",
+  "updated": "2026-12-28T15:01+00:00",
   "feeds": 15
 }
