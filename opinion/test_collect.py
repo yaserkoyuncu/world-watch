@@ -21,6 +21,17 @@ class Tests(unittest.TestCase):
         row=next(r for r in turkish.SEEDS.values() if r['expert']=='ogz')
         for elem in ('Tarık Oğuzlu Devamını okumak için abone olun','Başka bir yazar'):
             self.assertFalse(turkish.check((elem+self.full).encode(),row,'fikirturu.com',inspect_article))
+    def test_signed_column(self):
+        row=next(r for r in turkish.SEEDS.values() if r['expert']=='do')
+        intro='<p>Diren Doğan, AA Analiz için kaleme aldı.</p>'
+        end='<p>[Dr. Diren Doğan, öğretim görevlisi.]</p><p>Makalelerdeki fikirler yazara aittir.</p>'
+        def check(body):
+            return turkish.check(body.encode(),row,'www.aa.com.tr',inspect_article)
+        self.assertTrue(check(intro+self.full+end))
+        self.assertFalse(check(intro+self.full))
+        self.assertFalse(check(intro+self.full+end.replace('Diren Doğan','Başka Yazar')))
+        self.assertFalse(check(intro+self.paragraph+end+self.full))
+        self.assertFalse(check(intro+self.full+end+'Devamını okumak için abone olun'))
     def test_moscow_byline(self):
         self.assertEqual(moscow_byline(b'<meta name="author" content="An Example">'),'An Example')
         self.assertEqual(moscow_byline(b'<a href="/author/test">By A Writer</a>'),'A Writer')

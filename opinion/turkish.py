@@ -66,7 +66,7 @@ def discover(site,fetch):
             if valid(url,site) and url not in SEEDS:
                 links[url]=None
         for url in list(links)[:8]:
-            if matches(url.split('/')[-2].replace('-',' '),r'iran|israil|rusya|ukrayna|cin|kor[e]|nato|ab|l[uü]bnan|irak|h[uü]rm[uü]z|putin|pekin|tahran|avrupa|trump|suriye'):
+            if matches(url.split('/')[-2].replace('-',' '),r'iran|israil|rusya|ukrayna|cin|kore|nato|ab|lubnan|irak|hurmuz|putin|pekin|tahran|avrupa|trump|suriye'):
                 yield dict(url=url)
         return
     root=etree.fromstring(data,parser=etree.XMLParser(resolve_entities=False,no_network=True))
@@ -180,23 +180,23 @@ def refresh(previous,fetch,inspect):
                             return page.content().encode()
                         except Exception:
                             return fetch(url)
-                    res=page.goto(url,wait_until='domcontentloaded',timeout=9000)
+                    # Wait for the actual column rather than nonessential page resources.
+                    res=page.goto(url,wait_until='commit',timeout=12000)
                     if not res or res.status!=200 or not valid(page.url,site):
                         return b''
-                    page.wait_for_selector('h1',timeout=3000)
-                    page.wait_for_timeout(500)
+                    page.wait_for_function("() => document.body && /makalelerdeki fikirler|devamını okumak için/i.test(document.body.innerText)",timeout=14000)
                     if page.locator('[itemprop="isAccessibleForFree"][content="false"]').count():
                         return b''
                     title=page.locator('h1').first.inner_text(timeout=1500)
                     body=page.locator('body').inner_text(timeout=1500)
                     lines=[clean(p) for p in body.splitlines() if clean(p)]
-                    print('TR AA visible',url.split('/')[-1],len(body),len(lines),'makalelerdeki fikirler' in norm(body))
                     return ('<article><h1>'+escape(title)+'</h1>'+''.join('<p>'+escape(p)+'</p>' for p in lines)+'</article>').encode()
                 return collect(site,visible)
         except Exception as exc:
             print('TR browser unavailable',type(exc).__name__)
             return collect(site,fetch)
     def collect(site,fetch):
+        deadline=time.monotonic()+116
         queue={r['url']:r for r in previous if valid(r['url'],site) and r.get('expert') in AUTHORS}
         cached=dict(queue)
         try:
@@ -212,6 +212,8 @@ def refresh(previous,fetch,inspect):
                 result.append(display(dict(row,verified=old['verified'],minutes=old.get('minutes'))))
                 continue
             try:
+                if time.monotonic()>=deadline:
+                    raise TimeoutError('Turkish feed time budget')
                 time.sleep(.2)
                 item=check(fetch(url),row,site,inspect)
                 if item:
