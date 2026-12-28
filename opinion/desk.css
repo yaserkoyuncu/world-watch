@@ -70,7 +70,7 @@
 .op-story{padding:16px}
 .op-head{padding-top:6px}
 }
-#opinion details summary{color:var(--amber);font-size:12px;cursor:pointer;width:fit-content;font-weight:650}
+#opinion details summary{color:var(--amber);font-size:12px;cursor:pointer;width:100%;font-weight:650}
 #opinion details p{padding:9px 0;font-size:13px}
 #opinion details a{color:var(--blue);text-decoration:underline}
 #opinion .op-access summary{font-weight:400;color:var(--muted)}

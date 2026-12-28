@@ -55,7 +55,7 @@ function reset(){
 }
 function change(name,who=''){
   tab=name;author=who;reset();render();
-  if(root.classList.contains('active'))root.scrollIntoView({block:'start'});
+  if(root.classList.contains('active'))window.scrollTo({top:0,behavior:'instant'});
 }
 function evidence(r){
   const info=contexts[r.source];

@@ -7,6 +7,7 @@ tmp=TemporaryDirectory()
 os.chdir(tmp.name)
 shutil.copy(base/'world_watch_self_updating_github (1)'/'index.html','index.html')
 shutil.copytree(base/'opinion','opinion')
+Path('opinion/feed.json').write_text('{"items":[],"checked":{},"hidden":[]}')
 server=ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler)
 threading.Thread(target=server.serve_forever,daemon=True).start()
 address='http://127.0.0.1:'+str(server.server_port)+'/'
@@ -43,7 +44,7 @@ with sync_playwright() as pw:
   section(6);p.locator('.op-author').first.click();assert p.locator('.op-story').count()
   section(7);assert p.locator('.op-story').count()>=1
   section(1);p.select_option('#op-angle','Conservative');assert p.locator('.op-story').count()>=2
-  p.locator('.op-story details').first.click();assert p.is_visible('.op-story details a')
+  p.locator('.op-story details summary').first.click();p.locator('.op-story details a').first.wait_for(state='visible')
   p.click('[data-reset]');p.fill('#op-search','Zarif');assert p.locator('.op-story').count()==1
   p.click('.op-access summary');p.click('[data-hide]');p.click('[data-restore]')
   for v in ['annual','mylist','sources','updates','overview']:
