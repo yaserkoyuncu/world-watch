@@ -1,9 +1,26 @@
 from collect import assess_article,moscow_byline,classify,entries,inspect_article,SOURCES,ROOT,host
-import unittest,json
+import unittest,json,turkish
 from datetime import date
 class Tests(unittest.TestCase):
     paragraph='<p>'+('A passage of ordinary article text. '*15)+'</p>'
     full='<article>'+paragraph*9+'</article>'
+    def test_turkish_expertise(self):
+        for url,r in turkish.SEEDS.items():
+            card=turkish.display(r)
+            self.assertEqual(card['language'],'TR')
+            self.assertTrue(card['proof'].startswith('https://') and len(card['bio'])>65)
+            self.assertTrue(any(turkish.valid(url,s) for s in turkish.SITES))
+        today=date.today()
+        url='https://yetkinreport.com/2026/05/12/example/'
+        make=lambda name,title:turkish.candidate(name,title,today,url)
+        self.assertIsNotNone(make('Prof. Dr. Tarık Oğuzlu','NATO ve Avrupa güvenliği'))
+        self.assertFalse(make('İsimsiz Yazar','NATO ve Avrupa güvenliği'))
+        self.assertFalse(make('Diren Doğan','NATO ve Avrupa güvenliği'))
+        self.assertFalse(make('Tarık Oğuzlu','NATO ve Avrupa güvenliği çeviri'))
+        self.assertFalse(turkish.valid(url.replace('.com/', '.com.invalid/'),'yetkinreport.com'))
+        row=next(r for r in turkish.SEEDS.values() if r['expert']=='ogz')
+        for elem in ('Tarık Oğuzlu Devamını okumak için abone olun','Başka bir yazar'):
+            self.assertFalse(turkish.check((elem+self.full).encode(),row,'fikirturu.com',inspect_article))
     def test_moscow_byline(self):
         self.assertEqual(moscow_byline(b'<meta name="author" content="An Example">'),'An Example')
         self.assertEqual(moscow_byline(b'<a href="/author/test">By A Writer</a>'),'A Writer')

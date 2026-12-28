@@ -14,7 +14,7 @@ CATALOG=json.loads(Path(__file__).with_name('experts_tr.json').read_text(encodin
 AUTHORS=CATALOG['authors']
 SEEDS={p['url']:p for p in CATALOG['items']}
 SITES={
-    'fikirturu.com':('Fikir Turu','https://fikirturu.com/jeo-politika/feed/',r'/jeo-politika/[^/]+/'),
+    'fikirturu.com':('Fikir Turu','https://fikirturu.com/feed/',r'/jeo-politika/[^/]+/'),
     'yetkinreport.com':('Yetkin Report','https://yetkinreport.com/feed/',r'/20\d\d/\d\d/\d\d/[^/]+/'),
     'www.aa.com.tr':('AA Analiz','https://www.aa.com.tr/tr/analiz',r'/tr/analiz/[^/]+/\d+')
 }
@@ -101,15 +101,28 @@ def aa_entry(doc,url,body):
 
 def check(raw,row,site,inspect):
     if not raw:
+        print('TR empty response',site)
         return
     doc=parse(raw)
+    for el in doc.xpath('//*[@style]'):
+        if re.search('display:none|visibility:hidden',el.get('style').replace(' ','').lower()):
+            el.drop_tree()
     for el in doc.xpath('//script|//nav|//style|//aside|//footer|//noscript|//*[@hidden or @aria-hidden="true"]'):
         el.drop_tree()
     body=clean(' '.join(doc.itertext()))
     if WALL.search(body):
+        print('TR restricted',site)
         return
-    if site=='www.aa.com.tr' and 'makalelerdeki fikirler' not in norm(body):
-        return
+    aa=site=='www.aa.com.tr'
+    if aa:
+        # AA publishes essays between a signed introduction and an editorial disclaimer.
+        start=re.search(r'AA\s+Analiz\s+için\s+kaleme\s+aldı',body,re.I)
+        end=re.search(r'Makalelerdeki\s+fikirler|Anadolu Ajansının editoryal politikasını',body,re.I)
+        words=len(body[start.end():end.start()].split()) if start and end else 0
+        if row['url'] in SEEDS:
+            print('TR AA check',row['expert'],len(raw),len(body),bool(start),bool(end),words,inspect(raw),norm(AUTHORS[row['expert']]['name']) in norm(body))
+        if words<350:
+            return
     if 'expert' not in row:
         row=aa_entry(doc,row['url'],body)
         if not row:
@@ -126,6 +139,8 @@ def check(raw,row,site,inspect):
             if not any(norm(n)==norm(AUTHORS[row['expert']]['name']) for n in names):
                 return
     n=inspect(raw)
+    if aa and n:
+        n=words
     if n:
         return dict(row,minutes=max(1,round(n/200)))
 
@@ -147,7 +162,7 @@ def refresh(previous,fetch,inspect):
             for row in discover(site,fetch):
                 queue.setdefault(row['url'],row)
         except Exception as exc:
-            print('TR discovery',site,type(exc).__name__)
+            print('TR discovery',site,type(exc).__name__,getattr(exc,'code',None))
         queue.update({u:r for u,r in SEEDS.items() if valid(u,site)})
         result=[]
         for url,row in queue.items():

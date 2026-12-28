@@ -47,6 +47,14 @@
 .op-credits{gap:4px 10px;font-size:13px}
 .op-credits span{color:var(--muted)}
 .op-credits b{color:var(--blue)}
+.op-tr-intro{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--tint);border-left:3px solid var(--green);border-radius:0 12px 12px 0;padding:18px 20px}
+.op-tr-intro>div{flex:1 1 440px;min-width:0}
+.op-tr-intro p{font-size:14px;margin:7px 0 0;max-width:77ch}
+.op-tr-intro strong{color:var(--green);font-size:14px}
+.op-bio{border-left:2px solid var(--line);padding-left:11px;line-height:1.55;font-size:13px;color:color-mix(in srgb,var(--muted) 70%,var(--text))}
+#opinion .op-bio a{color:var(--blue);display:block;margin-top:4px;font-size:12px;text-decoration:underline;text-underline-offset:3px}
+#opinion .op-turkish .op-credits button{font-size:15px}
+#opinion .op-turkish>p{color:var(--text);line-height:1.6}
 .op-links{padding-top:12px;border-top:1px solid var(--line);margin-top:auto;gap:6px}
 .op-links a{color:var(--green);font-size:14px;font-weight:700;margin-right:auto}
 #opinion .op-links button{padding:6px 9px;font-size:12px}

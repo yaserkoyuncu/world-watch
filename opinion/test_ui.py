@@ -1,13 +1,14 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-import shutil,os,threading
+import shutil,os,threading,json,turkish
 base=Path(__file__).resolve().parent.parent
 tmp=TemporaryDirectory()
 os.chdir(tmp.name)
 shutil.copy(base/'world_watch_self_updating_github (1)'/'index.html','index.html')
 shutil.copytree(base/'opinion','opinion')
-Path('opinion/feed.json').write_text('{"items":[],"checked":{},"hidden":[]}')
+tr=[turkish.display(dict(r,verified='2026-12-29')) for r in turkish.SEEDS.values()]
+Path('opinion/feed.json').write_text(json.dumps(dict(items=[],checked={},hidden=[],turkish=tr)))
 server=ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler)
 threading.Thread(target=server.serve_forever,daemon=True).start()
 address='http://127.0.0.1:'+str(server.server_port)+'/'
@@ -34,6 +35,30 @@ with sync_playwright() as pw:
    assert p.locator('.op-badges').evaluate_all('(items)=>items.every(item=>item.scrollWidth<=item.clientWidth+1)')
    check()
   badges()
+  assert not p.locator('.op-turkish').count()
+  section('Türkçe Analiz')
+  assert 'watch=turkish' in p.url and p.locator('.op-turkish').count()==len(tr)
+  assert p.locator('.op-bio a').count()==len(tr)
+  assert not p.is_visible('#strategicMenu')
+  badges()
+  p.click('[data-tag="China"]')
+  assert p.locator('.op-turkish').count()>=2
+  p.select_option('#op-expert','Diren Doğan')
+  assert p.locator('.op-turkish').count()==1
+  p.click('[data-reset]')
+  p.fill('#op-search','Oguzlu')
+  assert p.locator('.op-turkish').count()==2
+  p.locator('.op-turkish [data-save]').first.click()
+  section('Saved')
+  assert p.locator('.op-turkish').count()==1
+  p.locator('.op-turkish [data-save]').first.click()
+  p.goto(address+'?view=opinion&watch=turkish')
+  p.wait_for_selector('.op-turkish')
+  p.locator('.op-turkish [data-pair]').first.click()
+  assert p.locator('.op-compare .op-turkish').count()>=1
+  check()
+  section('Latest')
+  assert not p.locator('.op-turkish').count() and 'watch=turkish' not in p.url
   p.fill('#op-search','Christopher Forst')
   assert p.locator('.op-badge-outlet').inner_text().endswith('Social democratic')
   assert p.locator('.op-badge-orientation').inner_text().endswith('Human rights advocacy')

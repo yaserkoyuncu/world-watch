@@ -24,7 +24,12 @@ const contexts={
  'China Daily':['Chinese state media','Institutional context','The US Congressional-Executive Commission on China identifies China Daily as state-run.','https://www.cecc.gov/publications/commission-analysis/government-white-paper-on-internet-claims-free-speech-protected'],
  'Al Jazeera':['Lean left','External rating','AllSides rates the outlet’s online news on a US scale. This does not rate this commentary or its contributor.','https://www.allsides.com/news-source/al-jazeera-media-bias']
 };
-const sections=['Latest','Columns','Conflicts','Global Perspectives','China Watch','Russia Watch','Compare','Authors','Interviews','Saved','History'];
+const TURKISH='Türkçe Analiz';
+const watchKeys={'Russia Watch':'russia',[TURKISH]:'turkish'};
+const trTopics={Iran:'İran',Iraq:'Irak',Israel:'İsrail',China:'Çin',Russia:'Rusya',Ukraine:'Ukrayna',US:'ABD',EU:'Avrupa Birliği',Lebanon:'Lübnan',Syria:'Suriye',Taiwan:'Tayvan',Hormuz:'Hürmüz',UN:'BM',Energy:'Enerji',Diplomacy:'Diplomasi','North Korea':'Kuzey Kore',Gaza:'Gazze','World order':'Dünya düzeni',Canada:'Kanada',Europe:'Avrupa'};
+const trTopic=t=>trTopics[t]||t;
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ı','i');
+const sections=['Latest',TURKISH,'Columns','Conflicts','Global Perspectives','China Watch','Russia Watch','Compare','Authors','Interviews','Saved','History'];
 const conflicts=['Iran','Gaza','Ukraine','Taiwan','Sudan','Lebanon','Syria','Hormuz'];
 const russiaTopics=['Domestic politics','Political economy','Public opinion','Foreign policy','Ukraine','Türkiye','Iran','China'];
 const topics=[
@@ -45,7 +50,7 @@ let local={saved:[],history:[],hidden:[]};
 try{Object.assign(local,JSON.parse(localStorage.getItem(key)||'{}'))}catch{}
 const persist=()=>{try{localStorage.setItem(key,JSON.stringify(local))}catch{el('date').textContent='Storage unavailable · session only'}};
 const queryParams=new URLSearchParams(location.search);
-let articles=[],tab=queryParams.get('watch')==='russia'?'Russia Watch':'Latest',limit=18,author='',pair=[],pending=false,ready=false,selected='',feed={};
+let articles=[],tab=Object.keys(watchKeys).find(t=>watchKeys[t]===queryParams.get('watch'))||'Latest',limit=18,author='',pair=[],pending=false,ready=false,selected='',feed={};
 const opts=(list,name,active)=>'<option value="">'+name+'</option>'+[...new Set(list)].sort().map(x=>`<option ${x===active?'selected':''}>${esc(x)}</option>`).join('');
 const link=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)} ↗</a>`;
 const day=s=>new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
@@ -96,6 +101,7 @@ function assessment(r,open){
 }
 function filteredBase(){
   let items=articles.filter(a=>!local.hidden.includes(a.url));
+  if(!['Saved','History','Compare'].includes(tab))items=items.filter(a=>(a.language==='TR')===(tab===TURKISH));
   if(tab==='Saved')items=items.filter(a=>local.saved.includes(a.url));
   if(tab==='History')items=local.history.map(u=>items.find(a=>a.url===u)).filter(Boolean);
   if(tab==='Interviews')items=items.filter(a=>['Interview','Expert discussion'].includes(a.kind));
@@ -106,20 +112,33 @@ function filteredBase(){
   if(author)items=items.filter(a=>a.author===author);
   return items;
 }
+const resetButton=el('filters').querySelector('[data-reset]');
+resetButton.insertAdjacentHTML('beforebegin','<select hidden id="op-expert" aria-label="Uzman seçin"></select>');
 function reset(){
   el('search').value='';limit=18;
-  const rows=filteredBase();
+  const rows=filteredBase(),tr=tab===TURKISH;
+  el('expert').hidden=!tr;
+  el('expert').innerHTML=opts(tr?rows.map(r=>r.author):[],'Tüm uzmanlar');
+  el('angle').hidden=tr;
+  el('filters').querySelector('.op-eval-controls').hidden=tr;
+  resetButton.textContent=tr?'Sıfırla':'Reset';
+  el('search').placeholder=tr?'Yazar, ülke veya konu ara':'Search titles, authors and ideas';
+  el('search').setAttribute('aria-label',tr?'Türkçe analizlerde ara':'Search opinions');
   el('topic').innerHTML=opts(rows.flatMap(r=>r.tags).filter(t=>tab!=='Conflicts'||conflicts.includes(t)),'All topics');
-  el('lens').innerHTML=opts(rows.map(r=>r.lens),'All perspectives');
-  el('source').innerHTML=opts(rows.map(r=>r.source),'All outlets');
+  if(tr){
+    const topics=[...new Set(rows.flatMap(r=>r.tags))].sort((a,b)=>trTopic(a).localeCompare(trTopic(b),'tr'));
+    el('topic').innerHTML='<option value="">Tüm konular</option>'+topics.map(t=>'<option value="'+esc(t)+'">'+esc(trTopic(t))+'</option>').join('');
+  }
+  el('lens').innerHTML=opts(rows.map(r=>r.lens),tr?'Tüm uzmanlık alanları':'All perspectives');
+  el('source').innerHTML=opts(rows.map(r=>r.source),tr?'Tüm yayınlar':'All outlets');
   el('angle').innerHTML=opts(rows.map(r=>contexts[r.source]?.[0]).filter(Boolean),'All outlet labels');
   el('position').innerHTML=opts(rows.flatMap(positions),'All article positions');
   el('confidence').innerHTML=opts(rows.map(r=>r.assessment.confidence),'All confidence levels');
 }
 function change(name,who=''){
-  if(name==='Russia Watch'||tab==='Russia Watch'){
+  if(watchKeys[name]||watchKeys[tab]){
     const u=new URL(location.href);
-    if(name==='Russia Watch'){u.searchParams.set('view','opinion');u.searchParams.set('watch','russia');u.searchParams.delete('category')}
+    if(watchKeys[name]){u.searchParams.set('view','opinion');u.searchParams.set('watch',watchKeys[name]);u.searchParams.delete('category')}
     else u.searchParams.delete('watch');
     history.replaceState(history.state,'',u);
   }
@@ -132,7 +151,31 @@ function evidence(r){
   const [label,basis,why,proof]=info;
   return `<details><summary>Outlet evidence</summary><p><b>${esc(label)} · ${esc(basis)}</b> · ${esc(why)} ${link(proof,'Evidence')}</p></details>`;
 }
+function turkishCard(r,comparing){
+  const i=idOf(r),saved=local.saved.includes(r.url),read=local.history.includes(r.url);
+  const date=d=>new Date(d+'T12:00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
+  const profile=/^https:\/\//i.test(r.proof)?link(r.proof,r.proof===r.url?'Yazıdaki özgeçmiş':'Uzmanlık kaynağı'):'';
+  return `<article lang="tr" class="op-story op-turkish">
+    <div class="op-meta"><span class="op-label">${esc(r.source)}</span><span>${date(r.date)} · TR${r.minutes?' · '+Number(r.minutes)+' dk':''}</span></div>
+    <h3><a href="${esc(r.url)}" data-read="${i}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></h3>
+    <div class="op-badges">
+      <span class="op-badge op-badge-author"><b>Uzmanlık</b> ${esc(r.lens)}</span>
+      ${r.stance?`<span class="op-badge op-badge-stance"><b>Yazının tezi</b> ${esc(r.stance)}</span>`:''}
+    </div>
+    <div class="op-credits"><button data-tr-author="${i}">${esc(r.author)}</button><span>${esc(r.tags.map(trTopic).join(' · '))}</span></div>
+    ${r.note?`<p>${esc(r.note)}</p>`:''}
+    <div class="op-bio">${esc(r.bio)} ${profile}</div>
+    ${r.stance?'<details><summary>Yorumun dayanağı · Orta güven</summary><p>'+esc(r.note)+' Bu etiket yalnızca bu yazıdaki görüşü özetler.</p></details>':''}
+    <div class="op-links">
+      <a href="${esc(r.url)}" data-read="${i}" target="_blank" rel="noopener noreferrer">${read?'Tekrar oku':'Tam metin'} ↗</a>
+      <button data-save="${i}" aria-pressed="${saved}">${saved?'Kaydedildi ✓':'Kaydet'}</button>
+      ${comparing?'':`<button data-pair="${i}">Karşılaştır</button>`}
+    </div>
+    <details class="op-access"><summary>Erişim kontrolü</summary><p>${r.verified?date(r.verified)+' tarihinde açık metin bulundu. ':''}Yayıncı erişim koşullarını değiştirebilir.</p><button data-hide="${i}">Bağlantıyı gizle</button></details>
+  </article>`;
+}
 function card(r,comparing=false){
+  if(r.language==='TR')return turkishCard(r,comparing);
   const i=idOf(r),saved=local.saved.includes(r.url),read=local.history.includes(r.url);
   return `<article class="op-story">
     <div class="op-meta"><span class="op-label">${esc(r.kind)}</span><span>${day(r.date)} · ${esc(r.language)}${r.minutes?' · ~'+Number(r.minutes)+' min':''}</span></div>
@@ -176,16 +219,19 @@ function render(){
   el('filters').hidden=tab==='Compare';
   const base=filteredBase(), output=el('results');
   const [topic,lens,source,angle,position,confidence]=optionIds.map(id=>el(id).value);
-  const query=el('search').value.trim().toLowerCase();
+  const query=fold(el('search').value.trim()),expert=el('expert').value;
   const rows=base.filter(r=>(!topic||r.tags.includes(topic))&&(!lens||r.lens===lens)&&(!source||r.source===source)&&(!angle||contexts[r.source]?.[0]===angle)&&
     (!position||positions(r).includes(position))&&(!confidence||r.assessment.confidence===confidence)&&
-    (!query||[r.title,r.author,r.note,r.lens,r.source,contexts[r.source]?.[0],r.assessment.authorLabel,r.assessment.affiliation,r.assessment.lens,r.assessment.basis,...positions(r),...r.tags,(!r.assessment.orientation&&!r.assessment.stance)?'Unclassified':''].join(' ').toLowerCase().includes(query)));
+    (!expert||r.author===expert)&&(!query||fold([r.title,r.author,r.note,r.lens,r.source,contexts[r.source]?.[0],r.assessment.authorLabel,r.assessment.affiliation,r.assessment.lens,r.assessment.basis,...positions(r),...r.tags,...(r.language==='TR'?r.tags.map(trTopic):[]),(!r.assessment.orientation&&!r.assessment.stance)?'Unclassified':''].join(' ')).includes(query)));
   const t=pairs().find(t=>t.slice(2,4).every(id=>rows.includes(byId(id))));
   el('feature').innerHTML=(tab==='Latest'||tab==='Russia Watch')&&t&&!query&&!topic&&!lens&&!source&&!angle&&!position&&!confidence?lead(t):'';
+  if(tab===TURKISH){
+    el('feature').innerHTML='<div lang="tr" class="op-tr-intro"><div><h2>Türkçe dış politika analizleri</h2><p>Akademisyenler, diplomatlar ve bölge uzmanlarından özgün Türkçe yazılar. Her yazarın uzmanlığı ve yazının konusuyla ilişkisi kaynak üzerinden kontrol edilir.</p></div><strong>'+new Set(base.map(r=>r.author)).size+' uzman · '+base.length+' yazı</strong></div>';
+  }
   if(tab==='Compare'){
     output.innerHTML=comparison(base);return;
   }
-  const headings={'Russia Watch':'Russian politics, economy & foreign affairs','Latest':'Latest writing','China Watch':'Chinese politics & foreign affairs','Global Perspectives':'Perspectives by publication or contributor','Interviews':'Written interviews & expert discussions','History':'Reading history','Saved':'Saved reading'};
+  const headings={[TURKISH]:'Yazılar','Russia Watch':'Russian politics, economy & foreign affairs','Latest':'Latest writing','China Watch':'Chinese politics & foreign affairs','Global Perspectives':'Perspectives by publication or contributor','Interviews':'Written interviews & expert discussions','History':'Reading history','Saved':'Saved reading'};
   let cards=rows.map(r=>[r]);
   if(tab==='Authors'||tab==='Global Perspectives'){
     const key=tab==='Authors'?'author':'lens';
@@ -194,16 +240,17 @@ function render(){
   const count=cards.length,shown=cards.slice(0,limit);
   const extra=tab==='History'?'<button data-clear>Clear history</button>':'';
   output.innerHTML=`<div class="op-row"><h2>${esc(author||headings[tab]||tab)} <span class="op-small">${count}</span></h2><div>${extra} ${author?'<button data-section="authors">All authors</button>':''}</div></div>`;
+  if(tab===TURKISH)output.innerHTML+='<div class="op-choice">'+['Türkiye','Iran','Israel','Russia','China','US','EU','NATO','Iraq'].filter(tag=>base.some(r=>r.tags.includes(tag))).map(tag=>'<button data-tag="'+tag+'" aria-pressed="'+(topic===tag)+'">'+trTopic(tag)+'</button>').join('')+'</div>';
   if(tab==='Conflicts'||tab==='Russia Watch')output.innerHTML+='<div class="op-choice">'+(tab==='Russia Watch'?russiaTopics:conflicts).filter(tag=>base.some(r=>r.tags.includes(tag))).map(tag=>`<button data-tag="${tag}" aria-pressed="${topic===tag}">${tag}</button>`).join('')+'</div>';
   if(tab==='Global Perspectives')output.innerHTML+='<p class="op-note">Context may refer to a guest, an outlet or a field of expertise. Open Outlet evidence for the source behind each outlet label.</p>';
   if(!count){
-    output.innerHTML+=`<p class="op-prompt">${base.length?'No matches. Reset the filters to see all entries.':tab==='Saved'?'Use Save on any article to keep it here.':tab==='History'?'Opened articles will appear here.':'No accessible articles in this view yet.'}</p>`;
+    output.innerHTML+=`<p class="op-prompt">${tab===TURKISH?(base.length?'Eşleşme bulunamadı. Filtreleri sıfırlayın.':'Şu an erişimi doğrulanmış yazı yok.'):base.length?'No matches. Reset the filters to see all entries.':tab==='Saved'?'Use Save on any article to keep it here.':tab==='History'?'Opened articles will appear here.':'No accessible articles in this view yet.'}</p>`;
   }else if(tab==='Authors'){
     output.innerHTML+='<div class="op-grid">'+shown.map(group=>`<button class="op-author" data-author="${idOf(group[0])}"><strong>${esc(group[0].author)}</strong><span>${esc([...new Set(group.map(a=>a.source))].join(' · '))} · ${group.length}</span>${esc(group[0].title)}</button>`).join('')+'</div>';
   }else if(tab==='Global Perspectives'){
     output.innerHTML+=shown.map(g=>`<div class="op-row"><h3>${esc(g[0].lens)}</h3>${g.length>3?`<button data-lens="${idOf(g[0])}">View all ${g.length} →</button>`:''}</div><div class="op-grid">${g.slice(0,3).map(r=>card(r)).join('')}</div>`).join('');
   }else output.innerHTML+='<div class="op-grid">'+shown.map(g=>card(g[0])).join('')+'</div>';
-  if(limit<count)output.innerHTML+='<button data-more class="op-more">Show more</button>';
+  if(limit<count)output.innerHTML+='<button data-more class="op-more">'+(tab===TURKISH?'Daha fazla göster':'Show more')+'</button>';
 }
 el('filters').addEventListener('input',()=>{limit=18;render()});
 root.addEventListener('change',e=>{
@@ -226,11 +273,14 @@ root.addEventListener('click',e=>{
   else if('pair' in d){
     const r=articles[d.pair], matches=articles.filter(x=>x!==r&&!local.hidden.includes(x.url));
     selected='';pair=[r,matches.find(x=>x.source!==r.source&&r.tags.some(t=>x.tags.includes(t)))||matches[0]];change('Compare');
+  }else if('trAuthor' in d){
+    const who=articles[d.trAuthor].author;
+    change(TURKISH);el('expert').value=who;render();
   }else if('author' in d)change('Latest',articles[d.author].author);
   else if('read' in d){
     const u=articles[d.read].url;
     local.history=[u,...local.history.filter(x=>x!==u)].slice(0,300);persist();
-    b.closest('article').querySelector('.op-links a').textContent='Reopen ↗';
+    b.closest('article').querySelector('.op-links a').textContent=articles[d.read].language==='TR'?'Tekrar oku ↗':'Reopen ↗';
   }else if('save' in d){
     const u=articles[d.save].url;
     local.saved=local.saved.includes(u)?local.saved.filter(x=>x!==u):[u,...local.saved];persist();render();
@@ -258,7 +308,7 @@ window.openOpinionDesk=async()=>{
     const [picks,current,reviews]=await Promise.all([get('picks'),get('feed'),get('assessments').catch(()=>({}))]);
     feed=current;
     const excluded=new Set(feed.hidden),seen=new Set();
-    articles=[...picks,...feed.items].filter(r=>{
+    articles=[...picks,...feed.items,...(feed.turkish||[]).filter(r=>r.language==='TR'&&r.bio&&r.proof&&r.verified)].filter(r=>{
       if(!/^https:\/\//i.test(r.url)||seen.has(r.url)||excluded.has(r.url)||/\b(?:members?|subscribers?)[\s-]+only\b/i.test(r.title))return false;
       seen.add(r.url);return true;
     }).map(r=>prepare(r,reviews)).sort((a,b)=>b.date.localeCompare(a.date));
