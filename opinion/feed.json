@@ -1413,7 +1413,7 @@
     "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-internet-blockade-dispute",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-post-election-reshuffles"
   ],
-  "updated": "2026-12-28T22:02+00:00",
+  "updated": "2026-12-28T22:04+00:00",
   "feeds": 15,
   "turkish": [
     {
@@ -1445,15 +1445,51 @@
       }
     },
     {
+      "url": "https://www.aa.com.tr/tr/analiz/tahranin-2027-ajandasi-krizler-baskilar-ve-yeni-dengeler/4173098",
+      "title": "Tahran'ın 2027 ajandası: Krizler, baskılar ve yeni dengeler",
+      "date": "2026-12-28",
+      "tags": [
+        "Iran",
+        "Israel",
+        "US"
+      ],
+      "note": "Uygur, Tahran’ın kurumlarını işler tutabilmesi ile ekonomik baskıya ne kadar dayanabileceği arasındaki farkı ele alıyor. Müzakereler tıkanırsa hangi seçenekler kalır?",
+      "stance": "",
+      "expert": "uy",
+      "minutes": 5,
+      "verified": "2026-12-28",
+      "source": "AA Analiz",
+      "author": "Hakkı Uygur",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "İran siyaseti",
+      "bio": "Kazvin ve Tahran’da eğitim aldı. İran tarihi ve siyaseti üzerine çalışan Uygur, yazı yayımlandığında Millî İstihbarat Akademisi Başkan Yardımcısıydı.",
+      "proof": "https://www.iramcenter.org/uye-detay/hakki-uygur-5",
+      "assessment": {
+        "affiliation": "Kazvin ve Tahran’da eğitim aldı. İran tarihi ve siyaseti üzerine çalışan Uygur, yazı yayımlandığında Millî İstihbarat Akademisi Başkan Yardımcısıydı.",
+        "authorSource": "https://www.iramcenter.org/uye-detay/hakki-uygur-5",
+        "stance": "",
+        "lens": "İran siyaseti",
+        "confidence": "Low",
+        "method": "AI assessment",
+        "basis": "Uygur, Tahran’ın kurumlarını işler tutabilmesi ile ekonomik baskıya ne kadar dayanabileceği arasındaki farkı ele alıyor. Müzakereler tıkanırsa hangi seçenekler kalır?"
+      }
+    },
+    {
       "expert": "ozd",
       "url": "https://yetkinreport.com/2026/12/26/2026nin-baris-bilancosu-hukukun-sustugu-yerde-kim-guvende/",
       "title": "2026’nın barış bilançosu: Hukukun sustuğu yerde kim güvende?",
       "date": "2026-12-26",
       "tags": [
-        "Diplomacy"
+        "Diplomacy",
+        "Gaza",
+        "Ukraine",
+        "Sudan"
       ],
-      "minutes": 4,
+      "note": "Özerdem, Gazze, Sudan ve Ukrayna örnekleri üzerinden sivillerin korunmasında uluslararası hukukun rolünü ele alıyor. Arabulucu ülkelerin bu ilkelere öncelik vermesini savunuyor.",
+      "stance": "Uluslararası hukuka dayalı arabuluculuk",
       "verified": "2026-12-28",
+      "minutes": 4,
       "source": "Yetkin Report",
       "author": "Alpaslan Özerdem",
       "language": "TR",
@@ -1464,11 +1500,11 @@
       "assessment": {
         "affiliation": "George Mason Üniversitesi Carter School dekanı. Çatışma çözümü, barış inşası ve savaş sonrası yeniden yapılanma alanlarında uzman.",
         "authorSource": "https://carterschool.gmu.edu/about/faculty?page=1",
-        "stance": "",
+        "stance": "Uluslararası hukuka dayalı arabuluculuk",
         "lens": "Barış ve çatışma çalışmaları",
-        "confidence": "Low",
-        "method": "Automatic text check",
-        "basis": "Yazar ve konu doğrulandı. Yazının siyasi tutumu henüz değerlendirilmedi."
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Özerdem, Gazze, Sudan ve Ukrayna örnekleri üzerinden sivillerin korunmasında uluslararası hukukun rolünü ele alıyor. Arabulucu ülkelerin bu ilkelere öncelik vermesini savunuyor."
       }
     },
     {
@@ -1687,6 +1723,37 @@
       }
     },
     {
+      "url": "https://www.aa.com.tr/tr/analiz/altmis-gunun-ardindan-hurmuzde-duzen-arayisi-ve-bolgesel-dengeler/4044847",
+      "title": "Altmış günün ardından Hürmüz'de düzen arayışı ve bölgesel dengeler",
+      "date": "2026-09-02",
+      "tags": [
+        "Iran",
+        "Hormuz",
+        "US"
+      ],
+      "note": "Toğa, Hürmüz’deki güç dengesini ölçmek için gemilerin hangi kurallara ve ücretlere tabi olduğuna bakmayı öneriyor.",
+      "stance": "",
+      "expert": "to",
+      "minutes": 5,
+      "verified": "2026-12-28",
+      "source": "AA Analiz",
+      "author": "Oral Toğa",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "İran ve Körfez",
+      "bio": "İRAM araştırmacısı. Yüksek lisansında Türkiye’nin İran’a ilişkin tehdit algısını, doktorasında İran dâhil üç ülkede güvenlik ve göç ilişkisini çalıştı.",
+      "proof": "https://iramcenter.org/uye-detay/oral-toga-156",
+      "assessment": {
+        "affiliation": "İRAM araştırmacısı. Yüksek lisansında Türkiye’nin İran’a ilişkin tehdit algısını, doktorasında İran dâhil üç ülkede güvenlik ve göç ilişkisini çalıştı.",
+        "authorSource": "https://iramcenter.org/uye-detay/oral-toga-156",
+        "stance": "",
+        "lens": "İran ve Körfez",
+        "confidence": "Low",
+        "method": "AI assessment",
+        "basis": "Toğa, Hürmüz’deki güç dengesini ölçmek için gemilerin hangi kurallara ve ücretlere tabi olduğuna bakmayı öneriyor."
+      }
+    },
+    {
       "url": "https://fikirturu.com/jeo-politika/zirve-natonun-gelecegine-dair-ne-soyled/",
       "title": "Zirve NATO’nun geleceğine dair ne söyledi?",
       "date": "2026-07-13",
@@ -1746,6 +1813,37 @@
         "confidence": "Medium",
         "method": "AI assessment",
         "basis": "Özerdem, NATO’nun caydırıcılık gündeminde barış inşasına ne kadar yer kaldığını sorguluyor ve Türkiye’nin arabuluculuk kapasitesini tartışıyor."
+      }
+    },
+    {
+      "expert": "oz",
+      "url": "https://yetkinreport.com/2026/05/30/iran-savasi-sonrasi-ortadogu-turkiye-icin-firsat-mi-tuzak-mi/",
+      "title": "İran Savaşı Sonrası Ortadoğu: Türkiye İçin Fırsat mı, Tuzak mı?",
+      "date": "2026-05-30",
+      "tags": [
+        "Türkiye",
+        "Iran",
+        "Hormuz"
+      ],
+      "note": "Öztürk, bölgesel arabuluculuğun sunduğu imkânları Ankara’nın diplomatik, ekonomik ve askerî kapasitesiyle karşılaştırıyor.",
+      "stance": "Türkiye’nin kapasitesini aşma riski",
+      "minutes": 3,
+      "verified": "2026-12-28",
+      "source": "Yetkin Report",
+      "author": "Ahmet Erdi Öztürk",
+      "language": "TR",
+      "kind": "Analiz",
+      "lens": "Türk dış politikası",
+      "bio": "London Metropolitan Üniversitesi’nde Türkiye’nin Orta Doğu ve Balkanlar ile ilişkilerini, din ve dış politika etkileşimini araştırıyor.",
+      "proof": "https://portal.londonmet.ac.uk/profiles/staff/ahmet-erdi-ozturk/",
+      "assessment": {
+        "affiliation": "London Metropolitan Üniversitesi’nde Türkiye’nin Orta Doğu ve Balkanlar ile ilişkilerini, din ve dış politika etkileşimini araştırıyor.",
+        "authorSource": "https://portal.londonmet.ac.uk/profiles/staff/ahmet-erdi-ozturk/",
+        "stance": "Türkiye’nin kapasitesini aşma riski",
+        "lens": "Türk dış politikası",
+        "confidence": "Medium",
+        "method": "AI assessment",
+        "basis": "Öztürk, bölgesel arabuluculuğun sunduğu imkânları Ankara’nın diplomatik, ekonomik ve askerî kapasitesiyle karşılaştırıyor."
       }
     },
     {
