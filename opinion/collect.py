@@ -332,6 +332,8 @@ def main():
             counts[key]=counts.get(key,0)+1
     keys=known.union(r['url'] for r in items)
     out=dict(items=items[:300],checked={k:v for k,v in checked.items() if k in keys},hidden=sorted(hidden),updated=now.isoformat(timespec='minutes'),feeds=sum(bool(b) for b in batches))
+    import turkish
+    out['turkish']=turkish.refresh(old.get('turkish',[]),fetch,inspect_article)
     print('Hidden picks:',[r['id'] for r in picks if r['url'] in hidden])
     print('Reviewed:',sum(u in reviews for u in keys-set(hidden)),'Automatic:',sum(r['url'] not in reviews and bool(r.get('assessment')) for r in out['items']))
     print(len(items),'auto articles;',len(hidden),'unavailable picks;',counts,flush=True)

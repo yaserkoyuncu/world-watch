@@ -1,0 +1,297 @@
+{
+  "authors": {
+    "uy": {
+      "name": "Hakkı Uygur",
+      "field": "İran siyaseti",
+      "bio": "Kazvin ve Tahran’da eğitim aldı. İran tarihi ve siyaseti üzerine çalışan Uygur, yazı yayımlandığında Millî İstihbarat Akademisi Başkan Yardımcısıydı.",
+      "proof": "https://www.iramcenter.org/uye-detay/hakki-uygur-5",
+      "scope": "İran|Tahran|Hürmüz"
+    },
+    "oz": {
+      "name": "Ahmet Erdi Öztürk",
+      "field": "Türk dış politikası",
+      "bio": "London Metropolitan Üniversitesi’nde Türkiye’nin Orta Doğu ve Balkanlar ile ilişkilerini, din ve dış politika etkileşimini araştırıyor.",
+      "proof": "https://portal.londonmet.ac.uk/profiles/staff/ahmet-erdi-ozturk/",
+      "scope": "Türkiye|Ankara|İsrail|Balkan|Ortadoğu|Orta Doğu"
+    },
+    "ke": {
+      "name": "Yusuf Bahadır Keskin",
+      "field": "İsrail siyaseti",
+      "bio": "Amasya Üniversitesi Sosyal ve Stratejik Araştırmalar Merkezi öğretim üyesi. İsrail’de hükümet krizleri ve bölgesel güvenlik üzerine çalışıyor.",
+      "proof": "https://aussam.amasya.edu.tr/yayin-i-a%C3%BCssam-dan-dr-ogr-%C3%BCyesi-yusuf-bahadir-keskin-israil-deki-hukumet-krizini-ntv-de-degerlendirdi.aspx",
+      "scope": "İsrail|Tel Aviv|Netanyahu|Eisenkot"
+    },
+    "ko": {
+      "name": "Muhammet Koçak",
+      "field": "Rusya ve güvenlik",
+      "bio": "Millî İstihbarat Akademisi Güvenlik Araştırmaları Ana Bilim Dalı Başkanı. Rusya’nın bölgesel stratejileri üzerine araştırmalar yayımladı.",
+      "proof": "https://mia.edu.tr/uploads/f/esed-sonrasi-rusyanin-orta-dogu-politikasi-ve-trkiye_1.pdf?v=1734097041#page=2",
+      "scope": "Rusya|Moskova|Ukrayna|Putin|Kremlin|Zelenskiy|Karadeniz"
+    },
+    "ac": {
+      "name": "Özlem Acar",
+      "field": "Orta Doğu güvenliği",
+      "bio": "Güvenlik stratejileri alanında doktoralı. Lübnan ve Irak’ta bulundu, Haşdi Şabi ile Irak–İran ilişkileri üzerine kitap yazdı.",
+      "proof": "https://fikirturu.com/jeo-politika/lubnan-yeni-bir-ic-catismanin-esiginde-mi/",
+      "scope": "Lübnan|Hizbullah|Beyrut|Irak|Bağdat|Haşdi|Suriye"
+    },
+    "do": {
+      "name": "Diren Doğan",
+      "field": "Doğu Asya güvenliği",
+      "bio": "Alanya Alaaddin Keykubat Üniversitesi’nde akademisyen. Tayvan ve Güney Çin Denizi üzerine çalıştı, Çin’in gri bölge stratejileri için TÜBİTAK desteği aldı.",
+      "proof": "https://alanya.edu.tr/haberler/alku-lu-akademisyene-oxford-universitesinden-davet/",
+      "scope": "Çin|Pekin|Tayvan|Kore|Pyongyang|Japonya|Asya|Pasifik"
+    },
+    "du": {
+      "name": "Bilgay Duman",
+      "field": "Irak siyaseti",
+      "bio": "Doktora tezinde 2003 sonrası Irak’ta etnisite ve mezhep ilişkilerini inceledi. Anadolu Ajansı Stratejik Analiz Müdürü.",
+      "proof": "https://fikirturu.com/jeo-politika/irakta-degisen-dengeler-parcali-egemenlikten-devlet-otoritesine-donus-mumkun-mu/",
+      "scope": "Irak|Bağdat|Erbil|Kerkük|Haşdi|Musul"
+    },
+    "og": {
+      "name": "Mehmet Öğütçü",
+      "field": "Enerji diplomasisi",
+      "bio": "Dışişleri Bakanlığı, OECD ve Uluslararası Enerji Ajansı deneyimine sahip. Enerji yatırımları ve dış politika üzerine çalışıyor.",
+      "proof": "https://fikirturu.com/ekonomi/enerji-sektoru-neden-donusmek-zorunda/",
+      "scope": "enerji|petrol|doğal gaz|doğalgaz|boru hattı|Hürmüz|LNG|OPEC"
+    },
+    "so": {
+      "name": "Engin Soysal",
+      "field": "Çok taraflı diplomasi",
+      "bio": "Büyükelçi olarak Türkiye’nin Avrupa Güvenlik ve İşbirliği Teşkilatı (AGİT) nezdindeki daimi temsilciliğini yürüttü.",
+      "proof": "https://agit-dt.mfa.gov.tr/Mission/MissionChiefHistory",
+      "scope": "BM|Birleşmiş Milletler|AGİT|diplomasi|Avrupa Konseyi|Sinirlioğlu"
+    },
+    "ogz": {
+      "name": "Tarık Oğuzlu",
+      "field": "Uluslararası güvenlik",
+      "bio": "Uluslararası ilişkiler profesörü. NATO, transatlantik ilişkiler ve Avrupa güvenliği üzerine hakemli dergilerde araştırmaları var.",
+      "proof": "https://fikirturu.com/jeo-politika/zirve-natonun-gelecegine-dair-ne-soyled/",
+      "scope": "NATO|AB|Avrupa|güvenlik|barış|savaş|küresel|ittifak|ABD"
+    },
+    "ye": {
+      "name": "Selim Yenel",
+      "field": "Avrupa Birliği",
+      "bio": "Türkiye’nin AB delegasyonunda ve katılım sürecinde görev aldı. Viyana Büyükelçiliği ve AB Bakanlığı Müsteşarlığı yaptı.",
+      "proof": "https://www.gif.org.tr/popupcontent.aspx?ID=3438",
+      "scope": "AB|Avrupa|Brüksel|genişleme|üyelik"
+    },
+    "to": {
+      "name": "Oral Toğa",
+      "field": "İran ve Körfez",
+      "bio": "İRAM araştırmacısı. Yüksek lisansında Türkiye’nin İran’a ilişkin tehdit algısını, doktorasında İran dâhil üç ülkede güvenlik ve göç ilişkisini çalıştı.",
+      "proof": "https://iramcenter.org/uye-detay/oral-toga-156",
+      "scope": "İran|Tahran|Hürmüz|Körfez"
+    },
+    "ozd": {
+      "name": "Alpaslan Özerdem",
+      "field": "Barış ve çatışma çalışmaları",
+      "bio": "George Mason Üniversitesi Carter School dekanı. Çatışma çözümü, barış inşası ve savaş sonrası yeniden yapılanma alanlarında uzman.",
+      "proof": "https://carterschool.gmu.edu/about/faculty?page=1",
+      "scope": "barış|çatışma|arabuluculuk|ateşkes|müzakere"
+    },
+    "kem": {
+      "name": "İlyas Kemaloğlu",
+      "field": "Rusya ve Avrasya",
+      "bio": "Tarih profesörü. 2004–2008 arasında Avrasya Stratejik Araştırmalar Merkezi’nin Rusya–Ukrayna Masası’nda çalıştı.",
+      "proof": "https://fikirturu.com/jeo-politika/vladimir-putinin-cin-ziyareti-nasil/",
+      "scope": "Rusya|Putin|Moskova|Kremlin|Ukrayna|Avrasya"
+    }
+  },
+  "items": [
+    {
+      "url": "https://www.aa.com.tr/tr/analiz/tahranin-2027-ajandasi-krizler-baskilar-ve-yeni-dengeler/4173098",
+      "title": "Tahran'ın 2027 ajandası: Krizler, baskılar ve yeni dengeler",
+      "date": "2026-12-28",
+      "tags": [
+        "Iran",
+        "Israel",
+        "US"
+      ],
+      "note": "Uygur, Tahran’ın kurumlarını işler tutabilmesi ile ekonomik baskıya ne kadar dayanabileceği arasındaki farkı ele alıyor. Müzakereler tıkanırsa hangi seçenekler kalır?",
+      "stance": "",
+      "expert": "uy"
+    },
+    {
+      "url": "https://yetkinreport.com/2026/12/23/netanyahu-gitti-abd-yoluyla-turkiyeyi-engelleme-nobeti-eisenkotta-mi/",
+      "title": "Netanyahu gitti: ABD yoluyla Türkiye’yi engelleme nöbeti Eisenkot’ta mı?",
+      "date": "2026-12-23",
+      "tags": [
+        "Türkiye",
+        "Israel",
+        "US"
+      ],
+      "note": "Öztürk, İsrail’deki iktidar değişiminin Ankara’ya yönelik politikayı ne kadar değiştirebileceğini iç siyasi baskılar ve Washington ile ilişkiler üzerinden tartışıyor.",
+      "stance": "İsrail politikasında süreklilik beklentisi",
+      "expert": "oz"
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/analiz/israilin-iran-stratejisi-ilimlilik-degil-es-gudum/4168597",
+      "title": "İsrail'in İran stratejisi: Ilımlılık değil, eş güdüm",
+      "date": "2026-12-23",
+      "tags": [
+        "Iran",
+        "Israel",
+        "US"
+      ],
+      "note": "Keskin’e göre Eisenkot döneminde asıl değişim, İran’a yönelik hedeflerden çok bu hedefler için Washington ile nasıl hareket edileceğinde.",
+      "stance": "ABD ile daha yakın eş güdüm beklentisi",
+      "expert": "ke"
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/analiz/putinin-zelenskiy-itirazi-ve-ukraynada-ateskesin-gelecegi/4166944",
+      "title": "Putin'in Zelenskiy itirazı ve Ukrayna'da ateşkesin geleceği",
+      "date": "2026-12-22",
+      "tags": [
+        "Russia",
+        "Ukraine",
+        "Türkiye"
+      ],
+      "note": "Koçak, esir takası ve geçici ateşkes konusunda ilerleme sağlansa bile toprak ve güvenlik anlaşmazlıklarının kalıcı barışı neden zorlaştırdığını açıklıyor.",
+      "stance": "",
+      "expert": "ko"
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/lubnan-yeni-bir-ic-catismanin-esiginde-mi/",
+      "title": "Lübnan yeni bir iç çatışmanın eşiğinde mi?",
+      "date": "2026-12-21",
+      "tags": [
+        "Lebanon",
+        "Iran",
+        "Syria"
+      ],
+      "note": "Acar, Hizbullah’ın silahsızlandırılması tartışmasının Lübnan ordusunun bütünlüğünü ve Suriye sınırındaki dengeleri nasıl etkileyebileceğini inceliyor.",
+      "stance": "Lübnan’da devlet kurumlarının korunması",
+      "expert": "ac"
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/analiz/pekine-donen-zirhli-tren-kim-jong-unun-devlet-ziyareti-ve-kuzey-korenin-cift-capali-dengesi/4152693",
+      "title": "Pekin'e dönen zırhlı tren: Kim Jong-un'un devlet ziyareti ve Kuzey Kore'nin çift çapalı dengesi",
+      "date": "2026-12-09",
+      "tags": [
+        "China",
+        "Russia",
+        "North Korea"
+      ],
+      "note": "Doğan, Pyongyang’ın Moskova ile askerî işbirliğini derinleştirirken Pekin ile bağlarını neden canlı tuttuğunu açıklıyor.",
+      "stance": "",
+      "expert": "do"
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/irakta-degisen-dengeler-parcali-egemenlikten-devlet-otoritesine-donus-mumkun-mu/",
+      "title": "Irak’ta değişen dengeler: Parçalı egemenlikten devlet otoritesine dönüş mümkün mü?",
+      "date": "2026-12-07",
+      "tags": [
+        "Iraq",
+        "Iran",
+        "US"
+      ],
+      "note": "Duman, milisler, petrol sahaları ve sınır kapıları üzerindeki denetim mücadelesini inceliyor. Bağdat’ın mevcut anayasal düzeni işletmesi gerektiğini savunuyor.",
+      "stance": "Irak’ta anayasal kurumların güçlendirilmesi",
+      "expert": "du"
+    },
+    {
+      "url": "https://yetkinreport.com/2026/12/01/iraktan-ortadoguya-bakmak-petrol-kurtler-ve-turkiyenin-tercihleri/",
+      "title": "Irak’tan Ortadoğu’ya Bakmak: Petrol, Kürtler ve Türkiye’nin Tercihleri",
+      "date": "2026-12-01",
+      "tags": [
+        "Iraq",
+        "Türkiye",
+        "Energy"
+      ],
+      "note": "Öğütçü, Türkiye ile Irak arasında petrol, ticaret ve yatırım bağlarının güvenlik politikalarına nasıl yön verebileceğini tartışıyor.",
+      "stance": "Bölgesel ekonomik işbirliği",
+      "expert": "og"
+    },
+    {
+      "url": "https://yetkinreport.com/2026/11/05/bm-genel-sekreterligi-adayi-buyukelci-sinirlioglunun-vizyonu/",
+      "title": "BM Genel Sekreterliği Adayı Büyükelçi Sinirlioğlu’nun Vizyonu",
+      "date": "2026-11-05",
+      "tags": [
+        "UN",
+        "Türkiye"
+      ],
+      "note": "Soysal, Feridun Sinirlioğlu’nun vizyon belgesini geçmiş genel sekreterlerin deneyimleri ışığında okuyor. BM Genel Sekreteri’nin hareket alanını hangi siyasi sınırlar belirliyor?",
+      "stance": "",
+      "expert": "so"
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/parcalanmis-bir-dunyada-barisin-siyaseti-guc-adalet-ve-umut/",
+      "title": "Parçalanmış bir dünyada barışın siyaseti: Güç, adalet ve umut",
+      "date": "2026-10-22",
+      "tags": [
+        "World order",
+        "Diplomacy"
+      ],
+      "note": "Oğuzlu, devletlerin hedeflerini imkânlarıyla sınırlamasının ve kriz anlarında itidalli davranmasının barışa nasıl katkı sağlayacağını tartışıyor.",
+      "stance": "Dış politikada ihtiyat",
+      "expert": "ogz"
+    },
+    {
+      "url": "https://yetkinreport.com/2026/09/18/ab-komisyon-baskaninin-kanadaya-ortak-uyelik-bombasi-ve-turkiye/",
+      "title": "AB Komisyonu Başkanı’nın Kanada’ya “Ortak Üyelik” Bombası ve Türkiye",
+      "date": "2026-09-18",
+      "tags": [
+        "EU",
+        "Türkiye",
+        "Canada"
+      ],
+      "note": "Yenel, Kanada için gündeme gelen ortak üyelik modelinin Türkiye’ye uygulanmasının önündeki siyasi ve kurumsal engelleri açıklıyor.",
+      "stance": "",
+      "expert": "ye"
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/analiz/altmis-gunun-ardindan-hurmuzde-duzen-arayisi-ve-bolgesel-dengeler/4044847",
+      "title": "Altmış günün ardından Hürmüz'de düzen arayışı ve bölgesel dengeler",
+      "date": "2026-09-02",
+      "tags": [
+        "Iran",
+        "Hormuz",
+        "US"
+      ],
+      "note": "Toğa, Hürmüz’deki güç dengesini ölçmek için gemilerin hangi kurallara ve ücretlere tabi olduğuna bakmayı öneriyor.",
+      "stance": "",
+      "expert": "to"
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/zirve-natonun-gelecegine-dair-ne-soyled/",
+      "title": "Zirve NATO’nun geleceğine dair ne söyledi?",
+      "date": "2026-07-13",
+      "tags": [
+        "NATO",
+        "US",
+        "Europe"
+      ],
+      "note": "Oğuzlu, Ankara Zirvesi’nde tartışılan yük paylaşımının Avrupa’nın stratejik özerkliğini ve ABD’nin ittifaktaki konumunu nasıl etkilediğini değerlendiriyor.",
+      "stance": "ABD liderliğinin süreceği beklentisi",
+      "expert": "ogz"
+    },
+    {
+      "url": "https://yetkinreport.com/2026/07/09/ankara-nato-zirvesi-guvenlik-vardi-peki-baris/",
+      "title": "Ankara NATO Zirvesi: Güvenlik Vardı, Peki Barış?",
+      "date": "2026-07-09",
+      "tags": [
+        "NATO",
+        "Türkiye",
+        "Diplomacy"
+      ],
+      "note": "Özerdem, NATO’nun caydırıcılık gündeminde barış inşasına ne kadar yer kaldığını sorguluyor ve Türkiye’nin arabuluculuk kapasitesini tartışıyor.",
+      "stance": "Arabuluculuğa daha fazla ağırlık",
+      "expert": "ozd"
+    },
+    {
+      "url": "https://fikirturu.com/jeo-politika/vladimir-putinin-cin-ziyareti-nasil/",
+      "title": "Vladimir Putin’in Çin ziyareti nasıl okunmalı?",
+      "date": "2026-05-22",
+      "tags": [
+        "Russia",
+        "China",
+        "Energy"
+      ],
+      "note": "Kemaloğlu, Putin’in Pekin ziyaretinde enerji ticareti, Japonya ile gerilimler ve teknoloji ortaklıklarının Moskova ile Pekin’i nasıl yakınlaştırdığını inceliyor.",
+      "stance": "",
+      "expert": "kem"
+    }
+  ]
+}
