@@ -108,17 +108,19 @@ jobs:
           python opinion/collect.py
 
       - name: Save monitoring results
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.event_name != 'workflow_run'
         shell: bash
         run: |
           git config user.name "world-watch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add opinion/feed.json
-          git add research/feed.json research/turkiye/methods.json research/resources/watch.json
-          git add "$PROJECT_DIR/auto_updates.json"
-          git add "$PROJECT_DIR/monitor_state.json"
-          git add "$PROJECT_DIR/monitor_health.json"
+          if [ "$GITHUB_EVENT_NAME" != "push" ]; then
+            git add research/feed.json research/turkiye/methods.json research/resources/watch.json
+            git add "$PROJECT_DIR/auto_updates.json"
+            git add "$PROJECT_DIR/monitor_state.json"
+            git add "$PROJECT_DIR/monitor_health.json"
+          fi
 
           if ! git diff --cached --quiet; then
             git commit -m "Automatic World Watch update"
@@ -144,7 +146,7 @@ jobs:
           cp "$PROJECT_DIR/ai_summaries.json" _site/
 
           mkdir -p _site/opinion
-          cp opinion/{desk.js,desk.css,picks.json,feed.json} _site/opinion/
+          cp opinion/{desk.js,desk.css,picks.json,feed.json,assessments.json} _site/opinion/
           mkdir -p _site/research
           cp research/index.html research/feed.json _site/research/
           mkdir -p _site/research/discovery
@@ -190,8 +192,10 @@ jobs:
         run: |
           for attempt in 1 2 3 4 5 6; do
             if curl --fail --silent --show-error --location --max-time 15 "${SITE_URL}?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/world-watch-live.html && grep -q 'id="opinion"' /tmp/world-watch-live.html && grep -q 'strategic-menu-20261126' /tmp/world-watch-live.html && grep -q 'id="reportSortButtons"' /tmp/world-watch-live.html && grep -q 'id="strategicMenu"' /tmp/world-watch-live.html && grep -q 'id="pdfReadingPanel"' /tmp/world-watch-live.html && grep -q 'id="aiRoboticsMenu"' /tmp/world-watch-live.html && grep -q 'Strategic edition · v2.6' /tmp/world-watch-live.html && grep -q 'id="summaryOnly"' /tmp/world-watch-live.html; then
-              echo "Verified public HTML: strategic menu, report sorting buttons and PDF reading panel are present."
-              exit 0
+              if curl -fsSL --max-time 15 "${SITE_URL%/}/opinion/assessments.json?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/opinion-assessments.json && python -c 'import json; d=json.load(open("/tmp/opinion-assessments.json")); assert d and all(x.get("basis") for x in d.values()); print("Verified public assessments",len(d))' && curl -fsSL --max-time 15 "${SITE_URL%/}/opinion/desk.js?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/opinion-desk.js && grep -q 'op-assessment' /tmp/opinion-desk.js; then
+                echo "Verified public report menu and opinion panels."
+                exit 0
+              fi
             fi
             sleep 10
           done

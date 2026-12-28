@@ -78,3 +78,15 @@
 #opinion{scroll-margin-top:95px}
 @media(min-width:1051px){#op-filters{grid-template-columns:2fr 1fr 1.25fr 1fr 1fr auto}}
 @media(max-width:730px){#opinion{scroll-margin-top:0}#op-filters [data-reset]{grid-column:span 2}}
+
+.op-eval-controls{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.25fr) 3.25fr;gap:8px;align-items:center}
+.op-eval-controls select{min-width:0;width:100%;font-size:14px;text-overflow:ellipsis}
+.op-eval-controls span,.op-method{font-size:12px;color:var(--muted);line-height:1.5}
+#opinion .op-assessment{background:color-mix(in srgb,var(--green) 6%,var(--panel));border:1px solid var(--line);border-radius:10px;padding:11px 13px;overflow-wrap:anywhere}
+#opinion .op-assessment summary{color:var(--green);font-size:14px;line-height:1.45}
+#opinion .op-assessment summary span{display:block;font-weight:500;color:var(--muted);font-size:12px;margin-top:3px}
+.op-assessment dl{border-top:1px solid var(--line);margin:10px 0 0;padding:0}
+.op-assessment dt{color:var(--muted);font-weight:500;font-size:12px;margin-top:9px}
+.op-assessment dd{margin:1px 0 0;font-size:14px;font-weight:600}
+.op-proof{display:flex;gap:6px 14px;flex-wrap:wrap;margin-top:8px;font-size:12px}
+@media(max-width:900px){.op-eval-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.op-eval-controls span{grid-column:1/-1}}

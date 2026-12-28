@@ -43,7 +43,34 @@ const day=s=>new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',m
 const byId=id=>articles.find(r=>r.id===id);
 const idOf=r=>articles.indexOf(r);
 const pairs=()=>topics.filter(t=>byId(t[2])&&byId(t[3]));
-const optionIds=['topic','lens','source','angle'];
+const optionIds=['topic','lens','source','angle','position','confidence'];
+const unknown='Insufficient evidence';
+const positions=r=>r.assessment.orientation||r.assessment.stance?[r.assessment.orientation,r.assessment.stance].filter(Boolean):[unknown];
+el('filters').insertAdjacentHTML('beforeend',`<div class="op-eval-controls">
+  <select id="op-position" aria-label="Article orientation or geopolitical stance"></select>
+  <select id="op-confidence" aria-label="Confidence in article interpretation"></select>
+  <span>Confidence reflects how clearly the text supports this reading. Outlet labels are separate.</span>
+</div>`);
+function prepare(r,reviews){
+  const a=reviews[r.url]||r.assessment||{confidence:'Low',method:'Unassessed',basis:'No article-level evidence is available yet.'};
+  const author=a.author||(/^editor\d+$/i.test(r.author)?'Byline unconfirmed':r.author);
+  return {...r,author,kind:a.kind||r.kind,assessment:a};
+}
+function assessment(r,open){
+  const a=r.assessment;
+  const field=(name,value)=>`<dt>${name}</dt><dd>${esc(value||unknown)}</dd>`;
+  const proof=(url,label)=>/^https:\/\//i.test(url||'')?link(url,label):'';
+  return `<details class="op-assessment" ${open?'open':''}>
+    <summary>Article · ${esc(a.stance||a.orientation||a.lens||unknown)}<span>${esc(a.confidence)} confidence</span></summary>
+    <dl>${field('Political orientation',a.orientation)}
+    ${field('Geopolitical stance',a.stance)}
+    ${field('Analytical lens',a.lens)}
+    ${field('Author role or affiliation',a.affiliation||'Unverified')}</dl>
+    <p><b>Why this reading?</b> ${esc(a.basis)}</p>
+    <div class="op-method">${esc(a.method==='Editorial assessment'?'AI assessment':a.method)} · Confidence in interpretation</div>
+    <div class="op-proof">${link(r.url,'Original text')} ${proof(a.authorSource,'Author background')} ${proof(a.bylineSource,'Byline')}</div>
+  </details>`;
+}
 function filteredBase(){
   let items=articles.filter(a=>!local.hidden.includes(a.url));
   if(tab==='Saved')items=items.filter(a=>local.saved.includes(a.url));
@@ -63,6 +90,8 @@ function reset(){
   el('lens').innerHTML=opts(rows.map(r=>r.lens),'All perspectives');
   el('source').innerHTML=opts(rows.map(r=>r.source),'All outlets');
   el('angle').innerHTML=opts(rows.map(r=>contexts[r.source]?.[0]).filter(Boolean),'All outlet labels');
+  el('position').innerHTML=opts(rows.flatMap(positions),'All article positions');
+  el('confidence').innerHTML=opts(rows.map(r=>r.assessment.confidence),'All confidence levels');
 }
 function change(name,who=''){
   if(name==='Russia Watch'||tab==='Russia Watch'){
@@ -88,6 +117,7 @@ function card(r,comparing=false){
     <div class="op-credits"><button data-author="${i}">${esc(r.author)}</button><span>${esc(r.source)}</span></div>
     <div class="op-small">${esc(r.lens)} · ${esc(r.tags.slice(0,3).join(' / '))}</div>
     ${evidence(r)}
+    ${assessment(r,comparing)}
     ${r.note?'<p>'+esc(r.note)+'</p>':''}
     <div class="op-links"><a data-read="${i}" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${read?'Reopen':'Read full text'} ↗</a>
       <button data-save="${i}" aria-pressed="${saved}">${saved?'Saved ✓':'Save'}</button>
@@ -121,11 +151,13 @@ function render(){
   el('menu').innerHTML=sections.map((s,i)=>`<button data-section="${i}" aria-pressed="${s===tab}">${s}</button>`).join('');
   el('filters').hidden=tab==='Compare';
   const base=filteredBase(), output=el('results');
-  const [topic,lens,source,angle]=optionIds.map(id=>el(id).value);
+  const [topic,lens,source,angle,position,confidence]=optionIds.map(id=>el(id).value);
   const query=el('search').value.trim().toLowerCase();
-  const rows=base.filter(r=>(!topic||r.tags.includes(topic))&&(!lens||r.lens===lens)&&(!source||r.source===source)&&(!angle||contexts[r.source]?.[0]===angle)&&(!query||[r.title,r.author,r.note,r.lens,r.source,...r.tags].join(' ').toLowerCase().includes(query)));
+  const rows=base.filter(r=>(!topic||r.tags.includes(topic))&&(!lens||r.lens===lens)&&(!source||r.source===source)&&(!angle||contexts[r.source]?.[0]===angle)&&
+    (!position||positions(r).includes(position))&&(!confidence||r.assessment.confidence===confidence)&&
+    (!query||[r.title,r.author,r.note,r.lens,r.source,r.assessment.affiliation,r.assessment.lens,r.assessment.basis,...positions(r),...r.tags].join(' ').toLowerCase().includes(query)));
   const t=pairs().find(t=>t.slice(2,4).every(id=>rows.includes(byId(id))));
-  el('feature').innerHTML=(tab==='Latest'||tab==='Russia Watch')&&t&&!query&&!topic&&!lens&&!source&&!angle?lead(t):'';
+  el('feature').innerHTML=(tab==='Latest'||tab==='Russia Watch')&&t&&!query&&!topic&&!lens&&!source&&!angle&&!position&&!confidence?lead(t):'';
   if(tab==='Compare'){
     output.innerHTML=comparison(base);return;
   }
@@ -199,13 +231,13 @@ window.openOpinionDesk=async()=>{
   if(pending||ready)return;
   pending=true;
   try{
-    const [picks,current]=await Promise.all([get('picks'),get('feed')]);
+    const [picks,current,reviews]=await Promise.all([get('picks'),get('feed'),get('assessments').catch(()=>({}))]);
     feed=current;
     const excluded=new Set(feed.hidden),seen=new Set();
     articles=[...picks,...feed.items].filter(r=>{
-      if(!/^https:\/\//i.test(r.url)||seen.has(r.url)||excluded.has(r.url))return false;
+      if(!/^https:\/\//i.test(r.url)||seen.has(r.url)||excluded.has(r.url)||/\b(?:members?|subscribers?)[\s-]+only\b/i.test(r.title))return false;
       seen.add(r.url);return true;
-    }).sort((a,b)=>b.date.localeCompare(a.date));
+    }).map(r=>prepare(r,reviews)).sort((a,b)=>b.date.localeCompare(a.date));
     el('date').textContent=feed.updated?'Checked '+new Date(feed.updated).toLocaleString([],{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'Selected reading · 28 Dec 2026';
     reset();render();ready=true;
     root.querySelector('[data-restore]').hidden=!local.hidden.length;

@@ -35,6 +35,8 @@ with sync_playwright() as pw:
   section('Saved');assert p.locator('.op-story').count()==1
   section('Latest');p.locator('[data-duo]').first.click()
   assert p.locator('.op-compare article').count()==2
+  assert p.locator('.op-compare .op-assessment[open]').count()==2
+  check()
   p.select_option('#op-pool','China')
   assert p.locator('.op-compare article').count()==2
   check()
@@ -57,7 +59,18 @@ with sync_playwright() as pw:
   section('Interviews');assert p.locator('.op-story').count()>=1
   section('Columns');p.select_option('#op-angle','Conservative');assert p.locator('.op-story').count()>=2
   p.locator('.op-story details summary').first.click();p.locator('.op-story details a').first.wait_for(state='visible')
+  p.select_option('#op-position','Supports US–Iran diplomacy')
+  assert p.locator('.op-story').count()==1
+  p.select_option('#op-confidence','High')
+  assert p.locator('.op-story').count()==1
+  p.click('.op-assessment summary')
+  panel=p.locator('.op-assessment')
+  assert 'Insufficient evidence' in panel.inner_text() and 'Managing editor' in panel.inner_text()
+  assert 'Russo urges direct contact' in panel.inner_text()
+  check()
   p.click('[data-reset]');p.fill('#op-search','Zarif');assert p.locator('.op-story').count()==1
+  p.click('.op-assessment summary')
+  assert 'University of Tehran' in p.locator('.op-assessment').inner_text()
   p.click('.op-access summary');p.click('[data-hide]');p.click('[data-restore]')
   for v in ['annual','mylist','sources','updates','overview']:
    p.click('[data-view='+v+']');assert p.is_visible('#'+v) and not p.is_visible('#opinion') and p.is_visible('#strategicMenu')

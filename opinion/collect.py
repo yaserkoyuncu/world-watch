@@ -128,6 +128,92 @@ def moscow_byline(raw):
             return name
     return ''
 
+
+RESTRICTED=re.compile(r'\b(?:members?|subscribers?)[\s-]+only\b',re.I)
+# Require an explicit first-person recommendation. A subject, quotation,
+# national origin or publisher is never enough to establish a position.
+POSITIONS=[
+ ('stance',r'(?:a |an |the )?(?:immediate |permanent |lasting )?ceasefire','a ceasefire'),
+ ('stance',r'(?:renewed |direct |peace )?(?:negotiations|talks|diplomacy)','diplomacy'),
+ ('stance',r'(?:a |an |the )?(?:military intervention|military strikes|airstrikes)','military intervention'),
+ ('stance',r'(?:military (?:assistance|aid|support)|arms deliveries) (?:for|to) Ukraine','military aid to Ukraine'),
+ ('stance',r'(?:a |the )?two-state solution','a two-state solution'),
+ ('orientation',r'(?:a |the )?wealth tax','a wealth tax'),
+ ('orientation',r'(?:universal health care|universal healthcare)','universal health care'),
+ ('orientation',r'(?:the )?Republican (?:Party|ticket|candidate)','the Republican ticket or party'),
+ ('orientation',r'(?:the )?Democratic (?:Party|ticket|candidate)','the Democratic ticket or party'),
+]
+LENSES={
+ 'Electoral politics':('ballots','electorate','voters','elections','polling','turnout'),
+ 'Military strategy':('military','missiles','troops','deterrence','air defence','armed forces'),
+ 'Economic policy':('tariffs','inflation','taxes','exports','imports','fiscal','trade policy'),
+ 'Diplomacy':('diplomacy','negotiations','ceasefire','peace talks','mediators','treaty'),
+ 'Civil liberties':('civil liberties','free speech','censorship','civil rights','human rights','press freedom'),
+}
+def affiliation(doc,author):
+    # Only use a publisher's structured biography for the matching byline.
+    for node in doc.xpath('//script[@type="application/ld+json"]'):
+        try:
+            data=json.loads(node.text or '')
+        except (ValueError,RecursionError):
+            continue
+        for entry in data if isinstance(data,list) else [data]:
+            if not isinstance(entry,dict):
+                continue
+            graph=entry.get('@graph')
+            for obj in graph if isinstance(graph,list) else [entry]:
+                if not isinstance(obj,dict):
+                    continue
+                authors=obj.get('author')
+                for person in authors if isinstance(authors,list) else [authors]:
+                    if not isinstance(person,dict) or str(person.get('name','')).strip().casefold()!=author.casefold():
+                        continue
+                    org=person.get('affiliation') or person.get('worksFor')
+                    if isinstance(org,dict):
+                        org=org.get('name')
+                    fields=[plain(s) for s in (person.get('jobTitle'),org) if isinstance(s,str) and 1<len(s)<130 and not re.search(r'[<>@]|https?://',s)]
+                    if fields:
+                        return ' · '.join(fields)
+    return ''
+
+def assess_article(raw,row):
+    doc=html.document_fromstring(raw,parser=html.HTMLParser(encoding='utf-8'))
+    a=dict(orientation='',stance='',lens='',confidence='Low',method='Automatic text check',
+           affiliation=affiliation(doc,row['author']),basis='No clear first-person policy position was detected in the available text.')
+    for block in doc.xpath('//header|//footer|//nav|//aside|//script|//noscript|//style|//blockquote|//figure|//form|//*[@hidden or @aria-hidden="true" or contains(@class,"comment-") or @id="comments" or contains(@class,"related")]'):
+        block.drop_tree()
+    areas=doc.xpath('//*[@itemprop="articleBody" or @id="article-body" or contains(@class,"entry-content") or contains(@class,"article-body") or contains(@class,"post-content")]') or doc.xpath('//article') or doc.xpath('//main')
+    if not areas:
+        return a
+    body=max(areas,key=lambda el:len(el.text_content()))
+    ps=[plain(p.text_content()) for p in body.xpath('.//p[not(.//q)]') if not any(re.search('display:none|visibility:hidden',el.get('style','').replace(' ','').lower()) for el in [p,*p.iterancestors()])]
+    text=' '.join(ps).lower()
+    signals=[]
+    for lens,terms in LENSES.items():
+        hits=[term for term in terms if len(re.findall(r'\b'+term+r'\b',text))>=2]
+        if len(hits)>=2:
+            signals.append((len(hits),lens,hits))
+    if signals:
+        _,a['lens'],hits=max(signals)
+        a['basis']='Repeated terms include “'+'” and “'.join(hits[:2])+'”. They indicate the subject but do not establish a political position.'
+    if row.get('kind') in ('Interview','Expert discussion') or re.search(r'\b(?:interview|transcript|roundtable)\b',row.get('title',''),re.I):
+        a['basis']='Multiple voices may be present. The automatic check cannot reliably attribute a position to one speaker.'
+        return a
+    matches=set()
+    for i,p in enumerate(ps):
+        if re.search(r'["“”‘’«»?]|(?:^|\s)\x27|\b(?:unless|except|but|if|however|would|never)\b',p,re.I) or (i and ps[i-1].endswith(':')):
+            continue
+        for field,phrase,label in POSITIONS:
+            m=re.match(r'^(?:I|We) (support|oppose|endorse|call for) '+phrase+r'(?=\.| because | in order to | to prevent | to end )',p,re.I)
+            if m:
+                matches.add((field,('Opposes ' if m[1].lower()=='oppose' else 'Supports ')+label,m[0]))
+    if len(matches)==1:
+        key,value,phrase=matches.pop()
+        a.update({key:value,'confidence':'Medium','basis':'A paragraph opens with “'+phrase+'”. This supports a reading of the specific policy argument. It does not establish party membership.'})
+    elif matches:
+        a['basis']='Several recommendations were detected. A single label could obscure the differences between them.'
+    return a
+
 def entries(src,raw):
     label,lens,kind,url,pattern=src
     doc=etree.fromstring(raw,parser=etree.XMLParser(load_dtd=False,resolve_entities=False,no_network=True))
@@ -144,7 +230,7 @@ def entries(src,raw):
             if label=='The Moscow Times' and (not author or author.lower() in ['the moscow times','moscow times']):
                 # Check the article byline before publishing a link from a byline-free feed.
                 author='__lookup__'
-            if not 5<len(title)<240 or not 3<len(author)<95 or '@' in author or author.lower() in ['admin','editor','staff','guest','editorial team',label.lower()] or re.search(r'podcast|\bvideo\b|webinar|live blog|weekly roundup|^letters|^the guardian view|^cartoon|^quiz',title,re.I):
+            if RESTRICTED.search(title) or not 5<len(title)<240 or not 3<len(author)<95 or '@' in author or author.lower() in ['admin','editor','staff','guest','editorial team',label.lower()] or re.search(r'podcast|\bvideo\b|webinar|live blog|weekly roundup|^letters|^the guardian view|^cartoon|^quiz',title,re.I):
                 continue
             stamp=field(item,'pubDate') or field(item,'published') or field(item,'updated') or field(item,'date')
             try: day=date.fromisoformat(stamp[:10])
@@ -181,12 +267,18 @@ def check_group(rows):
         try:
             raw=fetch(row['url'])
             n=inspect_article(raw)
-            if n and row['author']=='__lookup__':
+            if n and (row['author']=='__lookup__' or re.fullmatch(r'editor\d+',row['author'],re.I)):
                 row['author']=moscow_byline(raw)
                 if not row['author']:
                     n=0
         except Exception as exc:
             n=0 if isinstance(exc,HTTPError) and exc.code in [401,402,404,410,451] else None
+        if n:
+            try:
+                row['assessment']=assess_article(raw,row)
+            except Exception as exc:
+                print('Assessment unavailable:',host(row['url']),type(exc).__name__)
+                row.pop('assessment',None)
         results.append((row,n))
         time.sleep(.25)
     return results
@@ -199,7 +291,8 @@ def main():
     today=now.date().isoformat()
     checked=old.get('checked',{})
     hidden=set(old.get('hidden',[]))
-    live={r['url']:r for r in old['items']}
+    reviews=json.loads((ROOT/'assessments.json').read_text())
+    live={r['url']:r for r in old['items'] if not RESTRICTED.search(r['title'])}
     known={r['url'] for r in picks}
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
         batches=list(pool.map(gather,SOURCES))
@@ -208,7 +301,9 @@ def main():
         candidates.update({p['url']:p for p in picks})
         groups={}
         for link,r in candidates.items():
-            if checked.get(link)!=today:
+            if link in reviews:
+                r['author']=reviews[link]['author']
+            if checked.get(link)!=today or (link not in known and not r.get('assessment')):
                 groups.setdefault(host(link),[]).append(r)
         for results in pool.map(check_group,groups.values()):
             for r,n in results:
@@ -238,6 +333,7 @@ def main():
     keys=known.union(r['url'] for r in items)
     out=dict(items=items[:300],checked={k:v for k,v in checked.items() if k in keys},hidden=sorted(hidden),updated=now.isoformat(timespec='minutes'),feeds=sum(bool(b) for b in batches))
     print('Hidden picks:',[r['id'] for r in picks if r['url'] in hidden])
+    print('Reviewed:',sum(u in reviews for u in keys-set(hidden)),'Automatic:',sum(r['url'] not in reviews and bool(r.get('assessment')) for r in out['items']))
     print(len(items),'auto articles;',len(hidden),'unavailable picks;',counts,flush=True)
     tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
