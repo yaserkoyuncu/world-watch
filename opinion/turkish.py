@@ -119,15 +119,15 @@ def check(raw,row,site,inspect):
         start=re.search(r'AA\s+Analiz\s+için\s+kaleme\s+aldı',body,re.I)
         end=re.search(r'Makalelerdeki\s+fikirler|Anadolu Ajansının editoryal politikasını',body,re.I)
         words=len(body[start.end():end.start()].split()) if start and end else 0
-        if row['url'] in SEEDS:
-            print('TR AA check',row['expert'],len(raw),len(body),bool(start),bool(end),words,inspect(raw),norm(AUTHORS[row['expert']]['name']) in norm(body))
-        if words<350:
+        if words<350 or not end or not re.search(r'\[[^\]]{6,300}\]',body[end.start()-500:end.start()]):
             return
     if 'expert' not in row:
         row=aa_entry(doc,row['url'],body)
         if not row:
             return
     if row['expert'] not in AUTHORS or norm(AUTHORS[row['expert']]['name']) not in norm(body):
+        return
+    if aa and not re.search(r'\[(?:(?:Prof|Doç|Dr)\.?\s+)*'+re.escape(AUTHORS[row['expert']]['name'])+r'\s*,',body,re.I):
         return
     if row['url'] not in SEEDS:
         paragraphs=[clean(p.text_content()) for p in doc.xpath('//p') if len(clean(p.text_content()))>60]
@@ -156,6 +156,47 @@ def display(row):
 def refresh(previous,fetch,inspect):
     today=date.today()
     def group(site):
+        if site!='www.aa.com.tr':
+            return collect(site,fetch)
+        # This section is rendered in the browser. Read only visible, logged-out text.
+        try:
+            from playwright.sync_api import sync_playwright
+            from html import escape
+            with sync_playwright() as pw:
+                browser=pw.chromium.launch(channel='chrome')
+                page=browser.new_page(locale='tr-TR',accept_downloads=False,service_workers='block')
+                def route(req):
+                    u=urlsplit(req.request.url)
+                    if u.scheme=='https' and (u.hostname=='aa.com.tr' or (u.hostname or '').endswith('.aa.com.tr')) and req.request.resource_type in ('document','script','stylesheet','xhr','fetch'):
+                        req.continue_()
+                    else:
+                        req.abort()
+                page.route('**/*',route)
+                def visible(url):
+                    if url==SITES[site][1]:
+                        try:
+                            response=page.goto(url,wait_until='domcontentloaded',timeout=8500)
+                            page.wait_for_selector('a[href*="/tr/analiz/"]',timeout=3500)
+                            return page.content().encode()
+                        except Exception:
+                            return fetch(url)
+                    res=page.goto(url,wait_until='domcontentloaded',timeout=9000)
+                    if not res or res.status!=200 or not valid(page.url,site):
+                        return b''
+                    page.wait_for_selector('h1',timeout=3000)
+                    page.wait_for_timeout(500)
+                    if page.locator('[itemprop="isAccessibleForFree"][content="false"]').count():
+                        return b''
+                    title=page.locator('h1').first.inner_text(timeout=1500)
+                    body=page.locator('body').inner_text(timeout=1500)
+                    lines=[clean(p) for p in body.splitlines() if clean(p)]
+                    print('TR AA visible',url.split('/')[-1],len(body),len(lines),'makalelerdeki fikirler' in norm(body))
+                    return ('<article><h1>'+escape(title)+'</h1>'+''.join('<p>'+escape(p)+'</p>' for p in lines)+'</article>').encode()
+                return collect(site,visible)
+        except Exception as exc:
+            print('TR browser unavailable',type(exc).__name__)
+            return collect(site,fetch)
+    def collect(site,fetch):
         queue={r['url']:r for r in previous if valid(r['url'],site) and r.get('expert') in AUTHORS}
         cached=dict(queue)
         try:
@@ -165,7 +206,7 @@ def refresh(previous,fetch,inspect):
             print('TR discovery',site,type(exc).__name__,getattr(exc,'code',None))
         queue.update({u:r for u,r in SEEDS.items() if valid(u,site)})
         result=[]
-        for url,row in queue.items():
+        for url,row in sorted(queue.items(),key=lambda item:item[0] not in SEEDS):
             old=cached.get(url,{})
             if old.get('verified')==today.isoformat() and old.get('expert')==row.get('expert'):
                 result.append(display(dict(row,verified=old['verified'],minutes=old.get('minutes'))))

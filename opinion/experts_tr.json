@@ -292,6 +292,33 @@
       "note": "Kemaloğlu, Putin’in Pekin ziyaretinde enerji ticareti, Japonya ile gerilimler ve teknoloji ortaklıklarının Moskova ile Pekin’i nasıl yakınlaştırdığını inceliyor.",
       "stance": "",
       "expert": "kem"
+    },
+    {
+      "expert": "oz",
+      "url": "https://yetkinreport.com/2026/05/30/iran-savasi-sonrasi-ortadogu-turkiye-icin-firsat-mi-tuzak-mi/",
+      "title": "İran Savaşı Sonrası Ortadoğu: Türkiye İçin Fırsat mı, Tuzak mı?",
+      "date": "2026-05-30",
+      "tags": [
+        "Türkiye",
+        "Iran",
+        "Hormuz"
+      ],
+      "note": "Öztürk, bölgesel arabuluculuğun sunduğu imkânları Ankara’nın diplomatik, ekonomik ve askerî kapasitesiyle karşılaştırıyor.",
+      "stance": "Türkiye’nin kapasitesini aşma riski"
+    },
+    {
+      "expert": "ozd",
+      "url": "https://yetkinreport.com/2026/12/26/2026nin-baris-bilancosu-hukukun-sustugu-yerde-kim-guvende/",
+      "title": "2026’nın barış bilançosu: Hukukun sustuğu yerde kim güvende?",
+      "date": "2026-12-26",
+      "tags": [
+        "Diplomacy",
+        "Gaza",
+        "Ukraine",
+        "Sudan"
+      ],
+      "note": "Özerdem, Gazze, Sudan ve Ukrayna örnekleri üzerinden sivillerin korunmasında uluslararası hukukun rolünü ele alıyor. Arabulucu ülkelerin bu ilkelere öncelik vermesini savunuyor.",
+      "stance": "Uluslararası hukuka dayalı arabuluculuk"
     }
   ]
 }

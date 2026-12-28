@@ -103,7 +103,7 @@ jobs:
         timeout-minutes: 4
         continue-on-error: true
         run: |
-          pip install lxml
+          pip install lxml playwright
           python opinion/test_collect.py
           python opinion/collect.py
 

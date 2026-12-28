@@ -26,7 +26,7 @@ const contexts={
 };
 const TURKISH='Türkçe Analiz';
 const watchKeys={'Russia Watch':'russia',[TURKISH]:'turkish'};
-const trTopics={Iran:'İran',Iraq:'Irak',Israel:'İsrail',China:'Çin',Russia:'Rusya',Ukraine:'Ukrayna',US:'ABD',EU:'Avrupa Birliği',Lebanon:'Lübnan',Syria:'Suriye',Taiwan:'Tayvan',Hormuz:'Hürmüz',UN:'BM',Energy:'Enerji',Diplomacy:'Diplomasi','North Korea':'Kuzey Kore',Gaza:'Gazze','World order':'Dünya düzeni',Canada:'Kanada',Europe:'Avrupa'};
+const trTopics={Iran:'İran',Iraq:'Irak',Israel:'İsrail',China:'Çin',Russia:'Rusya',Ukraine:'Ukrayna',US:'ABD',EU:'Avrupa Birliği',Lebanon:'Lübnan',Syria:'Suriye',Taiwan:'Tayvan',Hormuz:'Hürmüz',UN:'BM',Energy:'Enerji',Diplomacy:'Diplomasi','North Korea':'Kuzey Kore',Gaza:'Gazze','World order':'Dünya düzeni',Sudan:'Sudan',Canada:'Kanada',Europe:'Avrupa'};
 const trTopic=t=>trTopics[t]||t;
 const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ı','i');
 const sections=['Latest',TURKISH,'Columns','Conflicts','Global Perspectives','China Watch','Russia Watch','Compare','Authors','Interviews','Saved','History'];
@@ -66,6 +66,7 @@ el('filters').insertAdjacentHTML('beforeend',`<div class="op-eval-controls">
   <span>Outlet and author labels describe the source. Article labels describe the argument. Context gives the region or field. Confidence applies to the article reading.</span>
 </div>`);
 function prepare(r,reviews){
+  if(r.language==='TR')return r;
   const a=reviews[r.url]||r.assessment||{confidence:'Low',method:'Unassessed',basis:'No article-level evidence is available yet.'};
   const author=a.author||(/^editor\d+$/i.test(r.author)?'Byline unconfirmed':r.author);
   return {...r,author,kind:a.kind||r.kind,assessment:a};
@@ -308,7 +309,7 @@ window.openOpinionDesk=async()=>{
     const [picks,current,reviews]=await Promise.all([get('picks'),get('feed'),get('assessments').catch(()=>({}))]);
     feed=current;
     const excluded=new Set(feed.hidden),seen=new Set();
-    articles=[...picks,...feed.items,...(feed.turkish||[]).filter(r=>r.language==='TR'&&r.bio&&r.proof&&r.verified)].filter(r=>{
+    articles=[...picks.filter(r=>r.language!=='TR'),...feed.items,...(feed.turkish||[]).filter(r=>r.language==='TR'&&r.bio&&r.proof&&r.verified)].filter(r=>{
       if(!/^https:\/\//i.test(r.url)||seen.has(r.url)||excluded.has(r.url)||/\b(?:members?|subscribers?)[\s-]+only\b/i.test(r.title))return false;
       seen.add(r.url);return true;
     }).map(r=>prepare(r,reviews)).sort((a,b)=>b.date.localeCompare(a.date));
