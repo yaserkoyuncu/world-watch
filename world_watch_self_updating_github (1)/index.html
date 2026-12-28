@@ -133,6 +133,7 @@ input,select{width:100%;border:1px solid var(--line);background:var(--panel);col
 @media(max-width:900px){.reportfiltergrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.reportfilters{padding:9px}.reportfiltergrid{gap:8px}.reportsearch{grid-column:1/-1}#readingCoverage{margin-left:0;flex-basis:100%}.reportdategrid{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="opinion/desk.css">
 </head>
 <body>
 <div class="app">
@@ -159,6 +160,7 @@ input,select{width:100%;border:1px solid var(--line);background:var(--panel);col
   <button class="tab" data-view="updates">Updates <span class="count" id="updatesCount" style="display:none"></span></button>
   <button class="tab" data-view="annual">Annual Reports</button>
   <button class="tab" data-view="mylist">My List</button>
+  <button class="tab" type="button" data-view="opinion">Opinion &amp; Analysis</button>
 </nav>
 <nav class="strategicnav" aria-label="Strategic report categories" id="strategicMenu">
   <button class="tab" type="button" data-category="All">All reports</button>
@@ -170,6 +172,24 @@ input,select{width:100%;border:1px solid var(--line);background:var(--panel);col
   <button class="tab" type="button" data-category="AI, LLMs &amp; Robotics" id="aiRoboticsMenu">AI, LLMs &amp; Robotics</button>
 </nav>
 
+<section class="view" id="opinion" aria-label="Opinion and analysis">
+  <div class="op-head">
+    <div><span class="op-kicker">World Watch &nbsp; / &nbsp; Commentary</span><h1>Opinion &amp; Analysis</h1></div>
+    <div class="op-status"><strong>Free full text</strong><br><span id="op-date">Opening collection</span></div>
+  </div>
+  <nav id="op-menu" aria-label="Opinion sections"></nav>
+  <div id="op-feature"></div>
+  <div id="op-filters">
+    <input type="search" id="op-search" placeholder="Search titles, authors and ideas" aria-label="Search opinions">
+    <select id="op-topic" aria-label="Topic"></select>
+    <select id="op-lens" aria-label="Publication or contributor context"></select>
+    <select id="op-source" aria-label="Outlet"></select>
+    <select id="op-angle" aria-label="Outlet leaning or affiliation"></select>
+    <button type="button" data-reset>Reset</button>
+  </div>
+  <div id="op-results" aria-live="polite">Loading the reading list…</div>
+  <p class="op-foot">Perspectives describe contributors or outlets. They do not represent a country’s public opinion. Full articles open at the publisher. Access can change. Saved items and reading history stay in this browser. <button hidden data-restore>Restore hidden links</button></p>
+</section>
 <section class="view active" id="overview">
   <div class="sectionhead"><div><h2>Latest updates</h2><p>New editions and substantive flagship updates.</p></div><button class="smallbtn" id="markSeen">Mark all seen</button></div>
   <div class="updategrid">
@@ -396,7 +416,10 @@ function markSeen(){const newest=[...updates].sort((a,b)=>b.date.localeCompare(a
 function renderCalendar(){const groups={"Jan–Mar":[],"Apr–Jun":[],"Jul–Sep":[],"Oct–Dec":[]};sources.filter(s=>s.flagship&&["Core","Strong"].includes(s.priority)).forEach(s=>{let w=(s.releaseWindow||"").toLowerCase(),g=w.includes("january")||w.includes("february")||w.includes("march")||w.includes("spring")?"Jan–Mar":w.includes("april")||w.includes("may")||w.includes("june")?"Apr–Jun":w.includes("july")||w.includes("august")||w.includes("september")?"Jul–Sep":w.includes("october")||w.includes("autumn")||w.includes("november")||w.includes("december")?"Oct–Dec":"Jul–Sep";groups[g].push(s)});$("calendar").innerHTML=Object.entries(groups).map(([g,a])=>`<div class="monthbox"><h3>${g}</h3>${a.length?a.slice(0,14).map(s=>`<div class="entry"><b>${esc(s.name)}</b><span>${esc(s.releaseWindow)} · ${esc(s.org)}</span></div>`).join(""):`<span style="color:var(--muted)">No scheduled flagships</span>`}</div>`).join("")}
 function renderMyList(){let f=sources.filter(s=>favorites.has(s.id)),t=sources.filter(s=>statusLabel(s.id)==="To read");$("favoriteGrid").innerHTML=f.length?f.map(card).join(""):`<div class="empty">Star sources to keep them here.</div>`;$("toReadGrid").innerHTML=t.length?t.map(card).join(""):`<div class="empty">Mark a source “To read” and it will appear here.</div>`}
 function renderAll(){renderCore();renderSources();renderUpdates();renderCalendar();renderMyList()}
-function goView(v){document.querySelectorAll(".view").forEach(x=>x.classList.remove("active"));document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));$(v).classList.add("active");document.querySelector(`.tab[data-view="${v}"]`).classList.add("active");if(v==="updates")renderUpdates();window.scrollTo({top:0,behavior:"smooth"})}
+function goView(v){
+  if(v==="opinion" && !$("pdfReadingPanel").hidden)closePdfPanel();
+  if(v==="opinion")window.openOpinionDesk?.();
+  document.querySelectorAll(".view").forEach(x=>x.classList.remove("active"));document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));$(v).classList.add("active");document.querySelector(`.tab[data-view="${v}"]`).classList.add("active");if(v==="updates")renderUpdates();window.scrollTo({top:0,behavior:"smooth"})}
 document.querySelectorAll(".tab[data-view]").forEach(b=>b.onclick=()=>goView(b.dataset.view));
 document.querySelectorAll("#strategicMenu [data-category]").forEach(b=>b.onclick=()=>{
   $("resetUpdates").click();updateFilters.category=b.dataset.category;goView("updates");renderUpdates();
@@ -503,5 +526,6 @@ try{const q=new URLSearchParams(location.search);if(q.get("view")==="updates")go
 loadUpdates();
 Promise.allSettled([getPdfIndex(),getAiIndex()]).then(([p,a])=>{readingPdf=p.status==="fulfilled"?p.value.reports||{}:{};readingAi=a.status==="fulfilled"?a.value.reports||{}:{};readingPdfByUrl=new Map(Object.values(readingPdf).filter(v=>v.report_url).map(v=>[v.report_url,v]));readingAiByUrl=new Map(Object.values(readingAi).filter(v=>v.report_url).map(v=>[v.report_url,v]));renderUpdates()});
 </script>
+<script src="opinion/desk.js"></script>
 </body>
 </html>

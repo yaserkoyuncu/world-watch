@@ -9,6 +9,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "opinion/**"
       - "research/**"
       - ".github/workflows/world-watch.yml"
       - "world_watch_self_updating_github (1)/index.html"
@@ -97,6 +98,15 @@ jobs:
         timeout-minutes: 3
         run: python research/resources/watch.py
 
+      - name: Refresh public opinion links independently
+        if: github.event_name != 'workflow_run'
+        timeout-minutes: 4
+        continue-on-error: true
+        run: |
+          pip install lxml
+          python opinion/test_collect.py
+          python opinion/collect.py
+
       - name: Save monitoring results
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         shell: bash
@@ -104,6 +114,7 @@ jobs:
           git config user.name "world-watch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          git add opinion/feed.json
           git add research/feed.json research/turkiye/methods.json research/resources/watch.json
           git add "$PROJECT_DIR/auto_updates.json"
           git add "$PROJECT_DIR/monitor_state.json"
@@ -132,6 +143,8 @@ jobs:
           cp "$PROJECT_DIR/pdf_summaries.json" _site/
           cp "$PROJECT_DIR/ai_summaries.json" _site/
 
+          mkdir -p _site/opinion
+          cp opinion/{desk.js,desk.css,picks.json,feed.json} _site/opinion/
           mkdir -p _site/research
           cp research/index.html research/feed.json _site/research/
           mkdir -p _site/research/discovery
@@ -176,7 +189,7 @@ jobs:
           SITE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
           for attempt in 1 2 3 4 5 6; do
-            if curl --fail --silent --show-error --location --max-time 15 "${SITE_URL}?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/world-watch-live.html && grep -q 'strategic-menu-20261126' /tmp/world-watch-live.html && grep -q 'id="reportSortButtons"' /tmp/world-watch-live.html && grep -q 'id="strategicMenu"' /tmp/world-watch-live.html && grep -q 'id="pdfReadingPanel"' /tmp/world-watch-live.html && grep -q 'id="aiRoboticsMenu"' /tmp/world-watch-live.html && grep -q 'Strategic edition · v2.6' /tmp/world-watch-live.html && grep -q 'id="summaryOnly"' /tmp/world-watch-live.html; then
+            if curl --fail --silent --show-error --location --max-time 15 "${SITE_URL}?build=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/world-watch-live.html && grep -q 'id="opinion"' /tmp/world-watch-live.html && grep -q 'strategic-menu-20261126' /tmp/world-watch-live.html && grep -q 'id="reportSortButtons"' /tmp/world-watch-live.html && grep -q 'id="strategicMenu"' /tmp/world-watch-live.html && grep -q 'id="pdfReadingPanel"' /tmp/world-watch-live.html && grep -q 'id="aiRoboticsMenu"' /tmp/world-watch-live.html && grep -q 'Strategic edition · v2.6' /tmp/world-watch-live.html && grep -q 'id="summaryOnly"' /tmp/world-watch-live.html; then
               echo "Verified public HTML: strategic menu, report sorting buttons and PDF reading panel are present."
               exit 0
             fi
@@ -184,3 +197,20 @@ jobs:
           done
           echo "Public site did not return the expected menu yet."
           exit 1
+
+  opinion-tests:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test access filters and the opinion UI on desktop and mobile
+        run: |
+          pip install lxml playwright
+          python opinion/test_collect.py
+          python opinion/test_ui.py
