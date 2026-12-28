@@ -1,9 +1,17 @@
-from collect import entries,inspect_article,SOURCES,ROOT,host
+from collect import classify,entries,inspect_article,SOURCES,ROOT,host
 import unittest,json
 from datetime import date
 class Tests(unittest.TestCase):
     paragraph='<p>'+('A passage of ordinary article text. '*15)+'</p>'
     full='<article>'+paragraph*9+'</article>'
+    def test_russia(self):
+        self.assertIn('Russia',classify('Riddle Russia','The year of great fatigue'))
+        self.assertIn('Political economy',classify('The Moscow Times','Budget pressures mount'))
+        self.assertNotIn('Russia',classify('RIAC','A new direction for India'))
+        self.assertNotIn('Russia',classify('The Guardian','Ukraine’s schools reopen'))
+        self.assertIn('Domestic politics',classify('The Guardian','Kremlin reshuffle'))
+        self.assertIn('Türkiye',classify('RIAC','Russia and Turkey'))
+        self.assertIn('China',classify('RIAC','Russia and China'))
     def test_access(self):
         self.assertGreater(inspect_article(self.full.encode()),350)
         for body in [self.paragraph, self.full+'<div>Subscribe to continue reading</div>',self.full+'<script>{"isAccessibleForFree":false}</script>',self.full+'<p>Log in to read more</p>','<div hidden>'+self.full+'</div>']:

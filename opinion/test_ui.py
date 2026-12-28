@@ -25,30 +25,42 @@ with sync_playwright() as pw:
   p.click('[data-view=opinion]');p.wait_for_selector('.op-story')
   assert not p.is_visible('.hero') and not p.is_visible('#strategicMenu')
   p.wait_for_timeout(300)
-  def section(i):p.locator('#op-menu button').nth(i).click()
+  def section(name):p.locator('#op-menu').get_by_role('button',name=name,exact=True).click()
   def check():
    assert p.evaluate("document.documentElement.scrollWidth <= window.innerWidth"),(width,p.evaluate('document.documentElement.scrollWidth'))
   check()
   p.locator('[data-save]').first.click()
   p.locator('[data-read]').first.evaluate("(a)=>{a.addEventListener('click',e=>e.preventDefault());a.click()}")
-  section(9);assert p.locator('.op-story').count()==1
-  section(8);assert p.locator('.op-story').count()==1
-  section(0);p.locator('[data-duo]').first.click()
+  section('History');assert p.locator('.op-story').count()==1
+  section('Saved');assert p.locator('.op-story').count()==1
+  section('Latest');p.locator('[data-duo]').first.click()
   assert p.locator('.op-compare article').count()==2
   p.select_option('#op-pool','China')
   assert p.locator('.op-compare article').count()==2
   check()
-  section(2);p.click('[data-tag=Gaza]');assert p.locator('.op-story').count()>=2
-  section(3);check()
-  section(4);assert p.locator('.op-story').count()>=5
-  section(6);p.locator('.op-author').first.click();assert p.locator('.op-story').count()
-  section(7);assert p.locator('.op-story').count()>=1
-  section(1);p.select_option('#op-angle','Conservative');assert p.locator('.op-story').count()>=2
+  section('Conflicts');p.click('[data-tag=Gaza]');assert p.locator('.op-story').count()>=2
+  section('Global Perspectives');check()
+  section('China Watch');assert p.locator('.op-story').count()>=5
+  section('Russia Watch');check()
+  assert 'watch=russia' in p.url and p.locator('.op-story').count()>=10
+  assert not p.is_visible('#strategicMenu')
+  p.click('[data-tag="Türkiye"]');assert p.locator('.op-story').count()==2
+  p.click('[data-reset]');p.click('#op-feature [data-duo]')
+  assert p.locator('#op-pool').input_value()=='Russia'
+  assert p.locator('.op-compare article').count()==2
+  p.goto(address+'?view=opinion&watch=russia')
+  p.get_by_role('heading',name='Russian politics, economy & foreign affairs',exact=False).wait_for()
+  p.locator('.op-credits button').first.click()
+  p.get_by_role('button',name='All authors',exact=True).click()
+  assert p.locator('.op-author').count()>10
+  section('Authors');p.locator('.op-author').first.click();assert p.locator('.op-story').count()
+  section('Interviews');assert p.locator('.op-story').count()>=1
+  section('Columns');p.select_option('#op-angle','Conservative');assert p.locator('.op-story').count()>=2
   p.locator('.op-story details summary').first.click();p.locator('.op-story details a').first.wait_for(state='visible')
   p.click('[data-reset]');p.fill('#op-search','Zarif');assert p.locator('.op-story').count()==1
   p.click('.op-access summary');p.click('[data-hide]');p.click('[data-restore]')
   for v in ['annual','mylist','sources','updates','overview']:
    p.click('[data-view='+v+']');assert p.is_visible('#'+v) and not p.is_visible('#opinion') and p.is_visible('#strategicMenu')
-  p.goto(address+'?view=opinion');p.wait_for_selector('.op-story');section(8);assert p.locator('.op-story').count()==1
+  p.goto(address+'?view=opinion');p.wait_for_selector('.op-story');section('Saved');assert p.locator('.op-story').count()==1
   assert not errors, errors
   print(width,'OK')

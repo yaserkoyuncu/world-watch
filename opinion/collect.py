@@ -14,6 +14,9 @@ from lxml import html, etree
 ROOT = Path(__file__).parent
 # Outlet, publishing context (not an author's nationality), form, public feed, permitted article paths
 SOURCES = [
+    ('Riddle Russia','Russia studies','Analysis','https://ridl.io/feed/',r'/(?!ru/)[a-z]'),
+    ('The Moscow Times','Russia · independent press','Column','https://www.themoscowtimes.com/rss/opinion',r'/20'),
+    ('RIAC','Russia · foreign policy','Analysis','https://russiancouncil.ru/en/rss/analytics-and-comments/',r'/en/analytics-and-comments/(analytics|interview)/'),
     ("The American Conservative","US","Column","https://www.theamericanconservative.com/feed/",r"/[a-z]"),
     ("JNS","Israel","Column","https://www.jns.org/feed/",r"/opinion/"),
     ('The Guardian','UK','Column','https://www.theguardian.com/commentisfree/rss',r'/commentisfree/20'),
@@ -43,7 +46,7 @@ TOPICS = {
     'Ukraine':r'ukrain\w*|kyiv|zelensk\w*','Sudan':r'sudan\w*|darfur',
     'Taiwan':r'taiwan\w*|taipei|cross.strait',
     'China':r'china|chinese|beijing|xi jinping|ccp|hong kong|taiwan\w*',
-    'Russia':r'russia\w*|kremlin|putin', 'Lebanon':r'leban\w*|hezbollah',
+    'Russia':r'russia\w*|kremlin|putin\w*|moscow|rosneft|gazprom|state duma|navalny|medvedev|st\.? petersburg', 'Lebanon':r'leban\w*|hezbollah',
     'Syria':r'syria\w*|damascus', 'Democracy':r'democra\w*|election\w*|autocra\w*|vot\w*|parties',
     'Technology':r'ai|tech\w*|digital|chips|artificial intelligence',
     'Political economy':r'econom\w*|tariff\w*|inequality|inflation|fiscal|debt|workers|trade|finance',
@@ -96,6 +99,24 @@ def inspect_article(raw):
 
 def field(node,name):
     return next((plain(''.join(c.itertext())) for c in node if isinstance(c.tag,str) and c.tag.split('}')[-1]==name),'')
+def classify(label,title):
+    tags=[name for name,pat in TOPICS.items() if re.search(r'\b(?:'+pat+r')\b',title,re.I)]
+    # RIAC also covers other countries. Require a Russia cue for that feed.
+    if label in ('Riddle Russia','The Moscow Times') and 'Russia' not in tags:
+        tags.append('Russia')
+    if 'Russia' in tags:
+        if label=='RIAC' or re.search(r'\b(?:nato|diploma\w*|foreign policy|geopolitic\w*|treaty|alliances?|bilateral)\b',title,re.I):
+            tags.append('Foreign policy')
+        if re.search(r'\b(?:turkish|turkey|türkiye|ankara)\b',title,re.I):
+            tags.append('Türkiye')
+        if re.search(r'\b(?:ratings?|opinion|polls?|polling|survey\w*|public mood|public support|attitudes?)\b',title,re.I):
+            tags.append('Public opinion')
+        if re.search(r'\b(?:duma|elites?|election\w*|parties|governors?|opposition|censorship|repression|succession|domestic|reshuffle\w*|kremlin)\b',title,re.I):
+            tags.append('Domestic politics')
+        if 'Political economy' not in tags and re.search(r'\b(?:oil|gas|bank\w*|sanctions?|rou?ble|inflation|budget\w*|industr\w*|revenues?|gdp)\b',title,re.I):
+            tags.append('Political economy')
+    return tags
+
 def entries(src,raw):
     label,lens,kind,url,pattern=src
     doc=etree.fromstring(raw,parser=etree.XMLParser(load_dtd=False,resolve_entities=False,no_network=True))
@@ -116,14 +137,14 @@ def entries(src,raw):
             except ValueError: day=parsedate_to_datetime(stamp).date()
             if not date.today()-timedelta(days=120)<=day<=date.today():
                 continue
-            tags=[name for name,pat in TOPICS.items() if re.search(r'\b(?:'+pat+r')\b',title,re.I)]
+            tags=classify(label,title)
             if label in ['China Leadership Monitor','Sinification','Pekingnology'] and 'China' not in tags:
                 tags.append('China')
             if label=='Global Taiwan Institute' and 'Taiwan' not in tags:
                 tags.extend(['Taiwan','China'])
             if not tags and label in ['The Guardian','Al Jazeera','The Conversation']:
                 continue
-            form='Interview' if re.search(r'\b(interview|Q&A|in conversation)\b',title,re.I) else kind
+            form='Interview' if '/interview/' in u.path or re.search(r'\b(interview|Q&A|in conversation)\b',title,re.I) else kind
             yield dict(title=title,author=author,source=label,lens=lens,kind=form,tags=tags or ['Commentary'],date=day.isoformat(),url=urlunsplit(('https',u.netloc,u.path,'','')),language='EN')
         except (ValueError,TypeError,OverflowError):
             continue
@@ -131,6 +152,10 @@ def entries(src,raw):
 def gather(src):
     try:
         rows=list(entries(src,fetch(src[3])))
+        if src[0]=='RIAC':
+            rows=[r for r in rows if 'Russia' in r['tags']]
+        if src[0] in ('RIAC','Riddle Russia','The Moscow Times'):
+            print(src[0],len(rows),'Russia candidates')
         return rows[:4]
     except Exception as e:
         print(src[0],type(e).__name__)

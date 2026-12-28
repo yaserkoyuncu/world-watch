@@ -119,7 +119,8 @@
     "lens": "UK",
     "kind": "Column",
     "tags": [
-      "Ukraine"
+      "Ukraine",
+      "Russia"
     ],
     "note": "Behr questions the Kremlin’s account of military progress and how that account shapes expectations for negotiations.",
     "url": "https://www.theguardian.com/commentisfree/2026/dec/16/vladimir-putin-russia-winning-ukraine-war-reality-kremlin",
@@ -374,5 +375,157 @@
       "Iran",
       "Lebanon"
     ]
+  },
+  {
+    "id": "rurd3",
+    "title": "The Year of Great Fatigue",
+    "date": "2026-12-25",
+    "author": "Andrey Pertsev",
+    "source": "Riddle Russia",
+    "lens": "Russia studies",
+    "kind": "Analysis",
+    "tags": [
+      "Russia",
+      "Domestic politics",
+      "Public opinion"
+    ],
+    "note": "Pertsev contrasts Putin’s account of a stable economy with household concerns about prices and mounting fatigue inside the political system.",
+    "url": "https://ridl.io/the-year-of-great-fatigue/",
+    "language": "EN"
+  },
+  {
+    "id": "rurd2",
+    "title": "A Relatively “Successful” Year",
+    "date": "2026-12-14",
+    "author": "Vladislav Inozemtsev",
+    "source": "Riddle Russia",
+    "lens": "Russia studies",
+    "kind": "Analysis",
+    "tags": [
+      "Russia",
+      "Political economy",
+      "Ukraine"
+    ],
+    "note": "Inozemtsev asks how Moscow avoided an economic shock in 2026 and which difficult budget decisions it has postponed.",
+    "url": "https://ridl.io/a-relatively-successful-year/",
+    "language": "EN"
+  },
+  {
+    "id": "rucp2",
+    "title": "Putin’s Post-Election Reshuffle Advances Russian State Erosion",
+    "date": "2026-10-27",
+    "author": "Tatiana Stanovaya",
+    "source": "Carnegie Politika",
+    "lens": "Carnegie Russia Eurasia Center",
+    "kind": "Analysis",
+    "tags": [
+      "Russia",
+      "Domestic politics"
+    ],
+    "note": "Stanovaya reads changes in senior appointments as evidence that wartime priorities are weakening the institutions Putin relies on.",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-post-election-reshuffles",
+    "language": "EN"
+  },
+  {
+    "id": "rucp3",
+    "title": "Russia’s Elite Conflict Over Internet Restrictions Does Not Herald Regime Collapse",
+    "date": "2026-06-05",
+    "author": "Alexandra Prokopenko",
+    "source": "Carnegie Politika",
+    "lens": "Carnegie Russia Eurasia Center",
+    "kind": "Analysis",
+    "tags": [
+      "Russia",
+      "Domestic politics",
+      "Technology"
+    ],
+    "note": "Prokopenko argues that officials fighting over internet restrictions were defending their own interests while remaining loyal to the political system.",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-internet-blockade-dispute",
+    "language": "EN"
+  },
+  {
+    "id": "rusv2",
+    "title": "In Russia, the Public Mood Is Souring",
+    "date": "2026-05-07",
+    "author": "Alexander Baunov",
+    "source": "Carnegie Politika",
+    "lens": "Carnegie Russia Eurasia Center",
+    "kind": "Analysis",
+    "tags": [
+      "Russia",
+      "Public opinion",
+      "Domestic politics"
+    ],
+    "note": "Baunov examines why even some government supporters have begun to complain about repression, the economy and everyday restrictions.",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/04/russia-fear-politics",
+    "language": "EN"
+  },
+  {
+    "id": "rumt3",
+    "title": "Russia’s Economic Doomsayers Were Wrong. So Were the Optimists.",
+    "date": "2026-08-31",
+    "author": "Sergei Shelin",
+    "source": "The Moscow Times",
+    "lens": "Russia · independent press",
+    "kind": "Column",
+    "tags": [
+      "Russia",
+      "Political economy",
+      "Ukraine"
+    ],
+    "note": "Shelin compares forecasts with Russia’s economic performance since 2022 to explain where both pessimists and optimists went wrong.",
+    "url": "https://www.themoscowtimes.com/2026/08/31/russias-economic-doomsayers-were-wrong-so-were-the-optimists-a93608",
+    "language": "EN"
+  },
+  {
+    "id": "ruri0",
+    "title": "Russian-Turkish Relations in the Context of Regional Crises: The Limits of Rapprochement",
+    "date": "2026-10-28",
+    "author": "Alina Vernigora",
+    "source": "RIAC",
+    "lens": "Russia · foreign policy",
+    "kind": "Analysis",
+    "tags": [
+      "Russia",
+      "Foreign policy",
+      "Türkiye"
+    ],
+    "note": "Vernigora examines how Moscow and Ankara keep trade and energy ties intact as they compete over regional security and Black Sea shipping.",
+    "url": "https://russiancouncil.ru/en/analytics-and-comments/analytics/russian-turkish-relations-in-the-context-of-regional-crises-the-limits-of-rapprochement/",
+    "language": "EN"
+  },
+  {
+    "id": "ruri3",
+    "title": "Russia and Turkey: Partners, Rivals, or Neighbors by Necessity?",
+    "date": "2026-05-29",
+    "author": "Dmitriy Trenin",
+    "source": "RIAC",
+    "lens": "Russia · foreign policy",
+    "kind": "Interview",
+    "tags": [
+      "Russia",
+      "Foreign policy",
+      "Türkiye"
+    ],
+    "note": "In a written interview, Trenin weighs Turkey’s economic ties to Russia against its NATO commitments and regional ambitions.",
+    "url": "https://russiancouncil.ru/en/analytics-and-comments/interview/russia-and-turkey-partners-rivals-or-neighbors-by-necessity/",
+    "language": "EN"
+  },
+  {
+    "id": "ruri1",
+    "title": "Can Russia Broker a New US-Iran Deal?",
+    "date": "2026-10-23",
+    "author": "Dmitriy Trenin",
+    "source": "RIAC",
+    "lens": "Russia · foreign policy",
+    "kind": "Analysis",
+    "tags": [
+      "Russia",
+      "Foreign policy",
+      "Iran"
+    ],
+    "note": "Trenin argues that Moscow has reasons to help Washington and Tehran negotiate a nuclear deal despite its strategic ties with Iran.",
+    "url": "https://russiancouncil.ru/en/analytics-and-comments/analytics/can-russia-broker-a-new-us-iran-deal/",
+    "language": "EN"
   }
 ]
