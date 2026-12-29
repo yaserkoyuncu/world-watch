@@ -1678,8 +1678,8 @@
     "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-internet-blockade-dispute",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-post-election-reshuffles"
   ],
-  "updated": "2026-12-29T13:28+00:00",
-  "feeds": 15,
+  "updated": "2026-12-29T13:30+00:00",
+  "feeds": 16,
   "turkish": [
     {
       "expert": "kem",
@@ -1997,9 +1997,10 @@
       "lens": "Türkiye’nin güvenlik siyaseti",
       "role": "SETA yazarı",
       "outletInfo": [
-        "AK Parti’ye yakın",
-        "Deutsche Welle’nin araştırması SETA’nın hükümetle ilişkilerini ve yayın çizgisini inceliyor.",
-        "https://amp.dw.com/en/erdogans-akp-basks-in-glow-of-think-tank-financed-by-influential-family-dw-finds/a-51258757"
+        "Muhafazakâr · AK Parti’ye yakın",
+        "Hacettepe Üniversitesi ders materyalinde SETA muhafazakâr demokrat olarak sınıflandırılıyor. Gürpınar ve Aydın’ın 2022 tarihli araştırması kurumun AK Parti ile bağlarını inceliyor.",
+        "https://journals.sagepub.com/doi/10.1177/21582440221086660",
+        "https://yunus.hacettepe.edu.tr/~myildiz/KAY%20203%20WEEK4.ppt.pdf#page=18"
       ],
       "archive": false,
       "bio": "Uluslararası ilişkiler eğitiminin ardından Türkiye’de güvenlikleştirme siyaseti üzerine doktora yaptı. Sivil-asker ilişkileri ve Orta Doğu üzerine çalışıyor.",
@@ -2181,10 +2182,10 @@
       "role": "Dış politika yazarı",
       "outletInfo": null,
       "archive": false,
-      "bio": "Kuşak ve Yol ve Büyük Avrasya Ortaklığı üzerine kitap yazmış dış politika gazetecisi. Bu seçkide Çin, Rusya ve Avrasya güvenliği hakkındaki yazıları yer alıyor.",
+      "bio": "Çin’in Kuşak ve Yol girişimi ile Büyük Avrasya Ortaklığı üzerine kitap yazan dış politika gazetecisi. Bu seçkide Avrasya güvenliği konusundaki yazıları yer alıyor.",
       "proof": "https://mehmetaliguller.com/kitaplari/",
       "assessment": {
-        "affiliation": "Kuşak ve Yol ve Büyük Avrasya Ortaklığı üzerine kitap yazmış dış politika gazetecisi. Bu seçkide Çin, Rusya ve Avrasya güvenliği hakkındaki yazıları yer alıyor.",
+        "affiliation": "Çin’in Kuşak ve Yol girişimi ile Büyük Avrasya Ortaklığı üzerine kitap yazan dış politika gazetecisi. Bu seçkide Avrasya güvenliği konusundaki yazıları yer alıyor.",
         "authorSource": "https://mehmetaliguller.com/kitaplari/",
         "orientation": "Çok kutupluluk yanlısı",
         "stance": "Atlantik merkezli düzene eleştiri",
@@ -2537,9 +2538,10 @@
       "lens": "Türkiye’nin güvenlik siyaseti",
       "role": "SETA yazarı",
       "outletInfo": [
-        "AK Parti’ye yakın",
-        "Deutsche Welle’nin araştırması SETA’nın hükümetle ilişkilerini ve yayın çizgisini inceliyor.",
-        "https://amp.dw.com/en/erdogans-akp-basks-in-glow-of-think-tank-financed-by-influential-family-dw-finds/a-51258757"
+        "Muhafazakâr · AK Parti’ye yakın",
+        "Hacettepe Üniversitesi ders materyalinde SETA muhafazakâr demokrat olarak sınıflandırılıyor. Gürpınar ve Aydın’ın 2022 tarihli araştırması kurumun AK Parti ile bağlarını inceliyor.",
+        "https://journals.sagepub.com/doi/10.1177/21582440221086660",
+        "https://yunus.hacettepe.edu.tr/~myildiz/KAY%20203%20WEEK4.ppt.pdf#page=18"
       ],
       "archive": false,
       "bio": "Uluslararası ilişkiler eğitiminin ardından Türkiye’de güvenlikleştirme siyaseti üzerine doktora yaptı. Sivil-asker ilişkileri ve Orta Doğu üzerine çalışıyor.",
@@ -2689,10 +2691,10 @@
       "role": "Dış politika yazarı",
       "outletInfo": null,
       "archive": true,
-      "bio": "Kuşak ve Yol ve Büyük Avrasya Ortaklığı üzerine kitap yazmış dış politika gazetecisi. Bu seçkide Çin, Rusya ve Avrasya güvenliği hakkındaki yazıları yer alıyor.",
+      "bio": "Çin’in Kuşak ve Yol girişimi ile Büyük Avrasya Ortaklığı üzerine kitap yazan dış politika gazetecisi. Bu seçkide Avrasya güvenliği konusundaki yazıları yer alıyor.",
       "proof": "https://mehmetaliguller.com/kitaplari/",
       "assessment": {
-        "affiliation": "Kuşak ve Yol ve Büyük Avrasya Ortaklığı üzerine kitap yazmış dış politika gazetecisi. Bu seçkide Çin, Rusya ve Avrasya güvenliği hakkındaki yazıları yer alıyor.",
+        "affiliation": "Çin’in Kuşak ve Yol girişimi ile Büyük Avrasya Ortaklığı üzerine kitap yazan dış politika gazetecisi. Bu seçkide Avrasya güvenliği konusundaki yazıları yer alıyor.",
         "authorSource": "https://mehmetaliguller.com/kitaplari/",
         "orientation": "Avrasyacı",
         "stance": "Avrasya güvenlik mimarisi",
