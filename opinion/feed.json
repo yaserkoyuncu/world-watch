@@ -1,6 +1,237 @@
 {
   "items": [
     {
+      "title": "The Cuban Missile Non-Crisis",
+      "author": "Juan David Rojas",
+      "source": "The American Conservative",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.theamericanconservative.com/the-cuban-missile-non-crisis/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Can the European Right Break with Israel?",
+      "author": "Eldar Mamedov",
+      "source": "The American Conservative",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.theamericanconservative.com/can-the-european-right-break-with-israel/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 5
+    },
+    {
+      "title": "Taki’s Family Christmas",
+      "author": "Taki",
+      "source": "The American Conservative",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.theamericanconservative.com/takis-family-christmas/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 3
+    },
+    {
+      "title": "Between Nicosia and Jerusalem, it remains business as usual",
+      "author": "Yaakov Chaliotis",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.jns.org/opinion/yaakov-chaliotis/between-nicosia-and-jerusalem-it-remains-business-as-usual",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 5
+    },
+    {
+      "title": "Who played in the Palestine orchestra?",
+      "author": "Max Blankfeld",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Gaza"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.jns.org/opinion/max-blankfeld/who-played-in-the-palestine-orchestra",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "The threat right off the American coast",
+      "author": "Daniel Seaman",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.jns.org/opinion/daniel-seaman/the-threat-right-off-the-american-coast",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 3
+    },
+    {
+      "title": "The condemnations of Netanyahu are partisan, not principled",
+      "author": "Jonathan S. Tobin",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.jns.org/opinion/column/jonathan-s-tobin/the-condemnations-of-netanyahu-are-partisan-not-principled",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 10
+    },
+    {
+      "title": "Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us",
+      "author": "Valerii Zaluzhnyi",
+      "source": "The Guardian",
+      "lens": "UK",
+      "kind": "Column",
+      "tags": [
+        "Ukraine"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/ukraine-modern-warfare-drones-technology-military-transform",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "Military strategy",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "Repeated terms include “military” and “armed forces”. They indicate the subject but do not establish a political position."
+      },
+      "minutes": 5
+    },
+    {
+      "title": "Trump will fail in Cuba for the same reason he failed in Iran",
+      "author": "Stephen Crowley",
+      "source": "Responsible Statecraft",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "Iran",
+        "World order"
+      ],
+      "date": "2026-12-29",
+      "url": "https://responsiblestatecraft.org/cuba-attack-trump/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Why Europeans should be very afraid of Trump's Cuba attack",
+      "author": "Eldar Mamedov",
+      "source": "Responsible Statecraft",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-29",
+      "url": "https://responsiblestatecraft.org/europe-trump-cuba-attack/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
       "title": "BREAKING: U.S. Attacks Cuba With ‘Precision Strike’",
       "author": "Charlie Spiering",
       "source": "The American Conservative",
@@ -1406,14 +1637,24 @@
     "https://responsiblestatecraft.org/trump-press-conference-cuba/": "2026-12-29",
     "https://responsiblestatecraft.org/congress-cuba-attack/": "2026-12-29",
     "https://responsiblestatecraft.org/trump-cuba-attack/": "2026-12-29",
-    "https://www.jns.org/opinion/rabbi-yossy-goldman/a-date-with-destiny": "2026-12-29"
+    "https://www.jns.org/opinion/rabbi-yossy-goldman/a-date-with-destiny": "2026-12-29",
+    "https://www.theamericanconservative.com/the-cuban-missile-non-crisis/": "2026-12-29",
+    "https://www.theamericanconservative.com/can-the-european-right-break-with-israel/": "2026-12-29",
+    "https://www.theamericanconservative.com/takis-family-christmas/": "2026-12-29",
+    "https://www.jns.org/opinion/yaakov-chaliotis/between-nicosia-and-jerusalem-it-remains-business-as-usual": "2026-12-29",
+    "https://www.jns.org/opinion/max-blankfeld/who-played-in-the-palestine-orchestra": "2026-12-29",
+    "https://www.jns.org/opinion/daniel-seaman/the-threat-right-off-the-american-coast": "2026-12-29",
+    "https://www.jns.org/opinion/column/jonathan-s-tobin/the-condemnations-of-netanyahu-are-partisan-not-principled": "2026-12-29",
+    "https://www.theguardian.com/commentisfree/2026/dec/29/ukraine-modern-warfare-drones-technology-military-transform": "2026-12-29",
+    "https://responsiblestatecraft.org/cuba-attack-trump/": "2026-12-29",
+    "https://responsiblestatecraft.org/europe-trump-cuba-attack/": "2026-12-29"
   },
   "hidden": [
     "https://carnegieendowment.org/russia-eurasia/politika/2026/04/russia-fear-politics",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-internet-blockade-dispute",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-post-election-reshuffles"
   ],
-  "updated": "2026-12-29T00:27+00:00",
+  "updated": "2026-12-29T11:17+00:00",
   "feeds": 15,
   "turkish": [
     {
@@ -1456,8 +1697,8 @@
       "note": "Uygur, Tahran’ın kurumlarını işler tutabilmesi ile ekonomik baskıya ne kadar dayanabileceği arasındaki farkı ele alıyor. Müzakereler tıkanırsa hangi seçenekler kalır?",
       "stance": "",
       "expert": "uy",
-      "minutes": 5,
       "verified": "2026-12-29",
+      "minutes": 5,
       "source": "AA Analiz",
       "author": "Hakkı Uygur",
       "language": "TR",
@@ -1488,8 +1729,8 @@
       ],
       "note": "Özerdem, Gazze, Sudan ve Ukrayna örnekleri üzerinden sivillerin korunmasında uluslararası hukukun rolünü ele alıyor. Arabulucu ülkelerin bu ilkelere öncelik vermesini savunuyor.",
       "stance": "Uluslararası hukuka dayalı arabuluculuk",
-      "minutes": 4,
       "verified": "2026-12-29",
+      "minutes": 4,
       "source": "Yetkin Report",
       "author": "Alpaslan Özerdem",
       "language": "TR",
@@ -1519,8 +1760,8 @@
       "note": "Öztürk, İsrail’deki iktidar değişiminin Ankara’ya yönelik politikayı ne kadar değiştirebileceğini iç siyasi baskılar ve Washington ile ilişkiler üzerinden tartışıyor.",
       "stance": "İsrail politikasında süreklilik beklentisi",
       "expert": "oz",
-      "minutes": 4,
       "verified": "2026-12-29",
+      "minutes": 4,
       "source": "Yetkin Report",
       "author": "Ahmet Erdi Öztürk",
       "language": "TR",
@@ -1550,8 +1791,8 @@
       "note": "Keskin’e göre Eisenkot döneminde asıl değişim, İran’a yönelik hedeflerden çok bu hedefler için Washington ile nasıl hareket edileceğinde.",
       "stance": "ABD ile daha yakın eş güdüm beklentisi",
       "expert": "ke",
-      "minutes": 4,
       "verified": "2026-12-29",
+      "minutes": 4,
       "source": "AA Analiz",
       "author": "Yusuf Bahadır Keskin",
       "language": "TR",
@@ -1581,8 +1822,8 @@
       "note": "Koçak, esir takası ve geçici ateşkes konusunda ilerleme sağlansa bile toprak ve güvenlik anlaşmazlıklarının kalıcı barışı neden zorlaştırdığını açıklıyor.",
       "stance": "",
       "expert": "ko",
-      "verified": "2026-12-28",
       "minutes": 4,
+      "verified": "2026-12-29",
       "source": "AA Analiz",
       "author": "Muhammet Koçak",
       "language": "TR",
@@ -1612,8 +1853,8 @@
       "note": "Acar, Hizbullah’ın silahsızlandırılması tartışmasının Lübnan ordusunun bütünlüğünü ve Suriye sınırındaki dengeleri nasıl etkileyebileceğini inceliyor.",
       "stance": "Lübnan’da devlet kurumlarının korunması",
       "expert": "ac",
-      "minutes": 12,
       "verified": "2026-12-29",
+      "minutes": 12,
       "source": "Fikir Turu",
       "author": "Özlem Acar",
       "language": "TR",
@@ -1643,8 +1884,8 @@
       "note": "Doğan, Pyongyang’ın Moskova ile askerî işbirliğini derinleştirirken Pekin ile bağlarını neden canlı tuttuğunu açıklıyor.",
       "stance": "",
       "expert": "do",
-      "minutes": 4,
       "verified": "2026-12-29",
+      "minutes": 4,
       "source": "AA Analiz",
       "author": "Diren Doğan",
       "language": "TR",
@@ -1674,8 +1915,8 @@
       "note": "Duman, milisler, petrol sahaları ve sınır kapıları üzerindeki denetim mücadelesini inceliyor. Bağdat’ın mevcut anayasal düzeni işletmesi gerektiğini savunuyor.",
       "stance": "Irak’ta anayasal kurumların güçlendirilmesi",
       "expert": "du",
-      "minutes": 19,
       "verified": "2026-12-29",
+      "minutes": 19,
       "source": "Fikir Turu",
       "author": "Bilgay Duman",
       "language": "TR",
@@ -1705,8 +1946,8 @@
       "note": "Öğütçü, Türkiye ile Irak arasında petrol, ticaret ve yatırım bağlarının güvenlik politikalarına nasıl yön verebileceğini tartışıyor.",
       "stance": "Bölgesel ekonomik işbirliği",
       "expert": "og",
-      "minutes": 5,
       "verified": "2026-12-29",
+      "minutes": 5,
       "source": "Yetkin Report",
       "author": "Mehmet Öğütçü",
       "language": "TR",
@@ -1735,8 +1976,8 @@
       "note": "Soysal, Feridun Sinirlioğlu’nun vizyon belgesini geçmiş genel sekreterlerin deneyimleri ışığında okuyor. BM Genel Sekreteri’nin hareket alanını hangi siyasi sınırlar belirliyor?",
       "stance": "",
       "expert": "so",
-      "minutes": 5,
       "verified": "2026-12-29",
+      "minutes": 5,
       "source": "Yetkin Report",
       "author": "Engin Soysal",
       "language": "TR",
@@ -1765,8 +2006,8 @@
       "note": "Oğuzlu, devletlerin hedeflerini imkânlarıyla sınırlamasının ve kriz anlarında itidalli davranmasının barışa nasıl katkı sağlayacağını tartışıyor.",
       "stance": "Dış politikada ihtiyat",
       "expert": "ogz",
-      "minutes": 14,
       "verified": "2026-12-29",
+      "minutes": 14,
       "source": "Fikir Turu",
       "author": "Tarık Oğuzlu",
       "language": "TR",
@@ -1796,8 +2037,8 @@
       "note": "Yenel, Kanada için gündeme gelen ortak üyelik modelinin Türkiye’ye uygulanmasının önündeki siyasi ve kurumsal engelleri açıklıyor.",
       "stance": "",
       "expert": "ye",
-      "minutes": 8,
       "verified": "2026-12-29",
+      "minutes": 8,
       "source": "Yetkin Report",
       "author": "Selim Yenel",
       "language": "TR",
@@ -1827,8 +2068,8 @@
       "note": "Toğa, Hürmüz’deki güç dengesini ölçmek için gemilerin hangi kurallara ve ücretlere tabi olduğuna bakmayı öneriyor.",
       "stance": "",
       "expert": "to",
-      "minutes": 5,
       "verified": "2026-12-29",
+      "minutes": 5,
       "source": "AA Analiz",
       "author": "Oral Toğa",
       "language": "TR",
@@ -1858,8 +2099,8 @@
       "note": "Oğuzlu, Ankara Zirvesi’nde tartışılan yük paylaşımının Avrupa’nın stratejik özerkliğini ve ABD’nin ittifaktaki konumunu nasıl etkilediğini değerlendiriyor.",
       "stance": "ABD liderliğinin süreceği beklentisi",
       "expert": "ogz",
-      "minutes": 14,
       "verified": "2026-12-29",
+      "minutes": 14,
       "source": "Fikir Turu",
       "author": "Tarık Oğuzlu",
       "language": "TR",
@@ -1889,8 +2130,8 @@
       "note": "Özerdem, NATO’nun caydırıcılık gündeminde barış inşasına ne kadar yer kaldığını sorguluyor ve Türkiye’nin arabuluculuk kapasitesini tartışıyor.",
       "stance": "Arabuluculuğa daha fazla ağırlık",
       "expert": "ozd",
-      "minutes": 4,
       "verified": "2026-12-29",
+      "minutes": 4,
       "source": "Yetkin Report",
       "author": "Alpaslan Özerdem",
       "language": "TR",
@@ -1920,8 +2161,8 @@
       ],
       "note": "Öztürk, bölgesel arabuluculuğun sunduğu imkânları Ankara’nın diplomatik, ekonomik ve askerî kapasitesiyle karşılaştırıyor.",
       "stance": "Türkiye’nin kapasitesini aşma riski",
-      "minutes": 3,
       "verified": "2026-12-29",
+      "minutes": 3,
       "source": "Yetkin Report",
       "author": "Ahmet Erdi Öztürk",
       "language": "TR",
@@ -1951,8 +2192,8 @@
       "note": "Kemaloğlu, Putin’in Pekin ziyaretinde enerji ticareti, Japonya ile gerilimler ve teknoloji ortaklıklarının Moskova ile Pekin’i nasıl yakınlaştırdığını inceliyor.",
       "stance": "",
       "expert": "kem",
-      "minutes": 10,
       "verified": "2026-12-29",
+      "minutes": 10,
       "source": "Fikir Turu",
       "author": "İlyas Kemaloğlu",
       "language": "TR",
