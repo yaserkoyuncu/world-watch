@@ -105,3 +105,8 @@
 .op-assessment dd{margin:1px 0 0;font-size:14px;font-weight:600}
 .op-proof{display:flex;gap:6px 14px;flex-wrap:wrap;margin-top:8px;font-size:12px}
 @media(max-width:900px){.op-eval-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.op-eval-controls span{grid-column:1/-1}}
+
+.op-tr-filter{display:flex;gap:8px;flex-wrap:wrap;grid-column:1/-1}
+.op-tr-filter select{flex:1 1 220px;min-width:0;max-width:100%;text-overflow:ellipsis}
+#op-feature .op-choice{align-items:center;font-size:13px}
+#opinion .op-turkish .op-label{letter-spacing:.08em}

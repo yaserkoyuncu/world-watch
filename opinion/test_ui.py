@@ -42,6 +42,22 @@ with sync_playwright() as pw:
   assert p.locator('.op-bio a').count()==len(tr)
   assert not p.is_visible('#strategicMenu')
   badges()
+  p.select_option('#op-outlook',label='Devlet bağlantılı · iktidara yakın')
+  assert p.locator('.op-turkish').count()>0
+  assert not p.locator('.op-turkish .op-badge-orientation').count()
+  p.locator('.op-outlet-proof summary').first.click()
+  assert p.locator('.op-outlet-proof a').first.is_visible()
+  p.click('[data-reset]')
+  p.select_option('#op-line',label='Atatürkçü')
+  assert p.locator('.op-story').count()==1 and 'Hüner Tuncer' in p.locator('.op-story').inner_text()
+  p.select_option('#op-period','archive')
+  assert 'ARŞİV' in p.locator('.op-story').inner_text()
+  p.click('[data-reset]')
+  p.locator('[data-tr-duo]').first.click()
+  assert p.locator('.op-compare .op-turkish').count()==2
+  assert 'Nebi Miş' in p.locator('.op-compare').inner_text() and 'Ahmet Süha Umar' in p.locator('.op-compare').inner_text()
+  check()
+  section('Türkçe Analiz')
   p.click('[data-tag="China"]')
   assert p.locator('.op-turkish').count()>=2
   p.select_option('#op-expert','Diren Doğan')
