@@ -14,6 +14,11 @@ CATALOG=json.loads(Path(__file__).with_name('experts_tr.json').read_text(encodin
 AUTHORS=CATALOG['authors']
 SEEDS={p['url']:p for p in CATALOG['items']}
 SITES={
+    'www.cumhuriyet.com.tr':('Cumhuriyet',None,r'/yazarlar/(?:ahmet-suha-umar|olaylar-ve-gorusler)/[^/]+'),
+    'www.setav.org':('SETA',None,r'/[a-z0-9-]+'),
+    'haber.sol.org.tr':('soL',None,r'/yazarlar/(?:engin-solakoglu|korkut-boratav)/[^/]+'),
+    'mehmetaliguller.com':('Mehmet Ali Güller','https://mehmetaliguller.com/feed/',r'/20\d\d/\d\d/\d\d/[^/]+/'),
+    'www.turkocaklari.org.tr':('Türk Ocakları',None,r'/[^/]+/\d+'),
     'fikirturu.com':('Fikir Turu','https://fikirturu.com/feed/',r'/jeo-politika/[^/]+/'),
     'yetkinreport.com':('Yetkin Report','https://yetkinreport.com/feed/',r'/20\d\d/\d\d/\d\d/[^/]+/'),
     'www.aa.com.tr':('AA Analiz','https://www.aa.com.tr/tr/analiz',r'/tr/analiz/[^/]+/\d+')
@@ -58,6 +63,8 @@ def parse(raw):
 
 def discover(site,fetch):
     feed=SITES[site][1]
+    if not feed:
+        return
     data=fetch(feed)
     if site=='www.aa.com.tr':
         links={}
@@ -125,7 +132,7 @@ def check(raw,row,site,inspect):
         row=aa_entry(doc,row['url'],body)
         if not row:
             return
-    if row['expert'] not in AUTHORS or norm(AUTHORS[row['expert']]['name']) not in norm(body):
+    if row['expert'] not in AUTHORS or norm(AUTHORS[row['expert']]['name']).replace('ı','i') not in norm(body).replace('ı','i'):
         return
     if aa and not re.search(r'\[(?:(?:Prof|Doç|Dr)\.?\s+)*'+re.escape(AUTHORS[row['expert']]['name'])+r'\s*,',body,re.I):
         return
@@ -148,8 +155,10 @@ def display(row):
     a=AUTHORS[row['expert']]
     site=urlsplit(row['url']).netloc
     return dict(row,source=SITES[site][0],author=a['name'],language='TR',kind='Analiz',lens=a['field'],
+                role=a.get('role',''),outletInfo=CATALOG['outlets'].get(SITES[site][0]),
+                archive=(date.today()-date.fromisoformat(row['date'])).days>365,
                 bio=a['bio'],proof=a['proof'],assessment=dict(affiliation=a['bio'],authorSource=a['proof'],
-                stance=row.get('stance',''),lens=a['field'],confidence='Medium' if row.get('stance') else 'Low',
+                orientation=row.get('perspective',''),stance=row.get('stance',''),lens=a['field'],confidence='Medium' if row.get('stance') else 'Low',
                 method='AI assessment' if row.get('note') else 'Automatic text check',
                 basis=row.get('note') or 'Yazar ve konu doğrulandı. Yazının siyasi tutumu henüz değerlendirilmedi.'))
 

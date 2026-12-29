@@ -97,6 +97,78 @@
       "bio": "Tarih profesörü. 2004–2008 arasında Avrasya Stratejik Araştırmalar Merkezi’nin Rusya–Ukrayna Masası’nda çalıştı.",
       "proof": "https://fikirturu.com/jeo-politika/vladimir-putinin-cin-ziyareti-nasil/",
       "scope": "Rusya|Putin|Moskova|Kremlin|Ukrayna|Avrasya"
+    },
+    "mi": {
+      "name": "Nebi Miş",
+      "field": "Türkiye’nin güvenlik siyaseti",
+      "bio": "Uluslararası ilişkiler eğitiminin ardından Türkiye’de güvenlikleştirme siyaseti üzerine doktora yaptı. Sivil-asker ilişkileri ve Orta Doğu üzerine çalışıyor.",
+      "proof": "https://www.setav.org/yazar/nebi-mis",
+      "scope": "Türkiye|güvenlik|dış politika|Suriye",
+      "role": "SETA yazarı"
+    },
+    "um": {
+      "name": "Ahmet Süha Umar",
+      "field": "Türk diplomasisi",
+      "bio": "Türkiye’nin Belgrad Büyükelçisi olarak görev yaptı. Bölgesel güvenlik ve diplomasiye ilişkin değerlendirmelerini mesleki deneyimine dayandırıyor.",
+      "proof": "https://belgrad-be.mfa.gov.tr/Mission/MissionChiefHistory",
+      "scope": "Türkiye|Kıbrıs|dış politika|NATO|Suriye",
+      "role": "Eski Belgrad Büyükelçisi"
+    },
+    "sa": {
+      "name": "Özdem Sanberk",
+      "field": "Türkiye–AB ilişkileri",
+      "bio": "Avrupa Toplulukları nezdinde Türkiye’nin daimi temsilcisi olarak görev yaptı. Üyelik sürecini müzakere deneyimiyle değerlendiriyor.",
+      "proof": "https://avbir-dt.mfa.gov.tr/Mission/MissionChiefHistory",
+      "scope": "AB|Avrupa|Türkiye|üyelik",
+      "role": "Eski daimi temsilci"
+    },
+    "al": {
+      "name": "Zeynep Alemdar",
+      "field": "Küresel yönetişim",
+      "bio": "Uluslararası ilişkiler profesörü ve EDAM Dış Politika Programı Direktörü. Avrupa-Atlantik güvenliği ve uluslararası kurumlar üzerine çalışıyor.",
+      "proof": "https://fikirturu.com/jeo-politika/al-vercilik-caginda-dis-politika/",
+      "scope": "dış politika|Türkiye|AB|NATO|güvenlik",
+      "role": "EDAM"
+    },
+    "bo": {
+      "name": "Korkut Boratav",
+      "field": "Eleştirel politik iktisat",
+      "bio": "İktisat profesörü. Politik iktisat geleneği içindeki çalışmalarını ve Marx’ın araştırmalarındaki yerini Mülkiye söyleşisinde anlatıyor.",
+      "proof": "https://dergipark.org.tr/tr/download/issue-file/12482#page=119",
+      "scope": "ABD|Çin|ekonomi|sermaye|emperyalizm|küreselleşme",
+      "role": "Politik iktisatçı"
+    },
+    "gu": {
+      "name": "Mehmet Ali Güller",
+      "field": "Avrasya jeopolitiği",
+      "bio": "Kuşak ve Yol ve Büyük Avrasya Ortaklığı üzerine kitap yazmış dış politika gazetecisi. Bu seçkide Çin, Rusya ve Avrasya güvenliği hakkındaki yazıları yer alıyor.",
+      "proof": "https://mehmetaliguller.com/kitaplari/",
+      "scope": "Çin|Avrasya|Rusya|Pekin|NATO|ŞİÖ",
+      "role": "Dış politika yazarı"
+    },
+    "tu": {
+      "name": "Hüner Tuncer",
+      "field": "Diplomasi tarihi",
+      "bio": "1977–1997 arasında Dışişleri Bakanlığında diplomat olarak görev yaptı. Siyasi tarih doçenti olarak üniversitelerde ders verdi.",
+      "proof": "https://www.kolej.org/wp-content/uploads/132.say%C4%B1.pdf#page=78",
+      "scope": "Atatürk|diplomasi|dış politika",
+      "role": "Diplomat ve siyasi tarihçi"
+    },
+    "nu": {
+      "name": "Nuri Gürgür",
+      "field": "Türk dünyası kurumları",
+      "bio": "1996–2012 arasında Türk Ocakları Genel Başkanlığı yaptı. Burada Türk dünyası kuruluşlarını bir sivil toplum yöneticisinin deneyimiyle değerlendiriyor.",
+      "proof": "https://www.turkocaklari.org.tr/190-a-tibbiyelinin-mektubu/1080",
+      "scope": "Türk dünyası|Türk devletleri",
+      "role": "Eski Türk Ocakları Genel Başkanı"
+    },
+    "es": {
+      "name": "Engin Solakoğlu",
+      "field": "Diplomasi ve ittifaklar",
+      "bio": "1991–2020 arasında Dışişleri Bakanlığında çalıştı. Rusya, Fransa ve Belçika’da görev yaptı. soL biyografisi 2021’de TKP’ye katıldığını belirtiyor.",
+      "proof": "https://haber.sol.org.tr/yazarlar?page=2",
+      "scope": "NATO|emperyalizm|Kıbrıs|Rusya|İran",
+      "role": "Emekli diplomat · 2021’de TKP’ye katıldı"
     }
   },
   "items": [
@@ -319,6 +391,194 @@
       ],
       "note": "Özerdem, Gazze, Sudan ve Ukrayna örnekleri üzerinden sivillerin korunmasında uluslararası hukukun rolünü ele alıyor. Arabulucu ülkelerin bu ilkelere öncelik vermesini savunuyor.",
       "stance": "Uluslararası hukuka dayalı arabuluculuk"
+    },
+    {
+      "expert": "mi",
+      "url": "https://www.setav.org/bagimliligi-dis-politika-diye-onerme-sorunu",
+      "title": "Bağımlılığı Dış Politika Diye Önerme Sorunu",
+      "date": "2026-12-09",
+      "tags": [
+        "Türkiye",
+        "US"
+      ],
+      "perspective": "Hükümet politikalarını savunan",
+      "stance": "Stratejik özerklik",
+      "note": "Miş, AK Parti döneminin dış politika tercihlerini değerlendirirken alternatiflerin de maliyetinin hesaba katılmasını istiyor. Büyük güçlerin onayını ölçüt alan yaklaşıma karşı çıkıyor."
+    },
+    {
+      "expert": "mi",
+      "url": "https://www.setav.org/stratejik-birikim-ongoru-ve-istikrarli-dis-politika",
+      "title": "Stratejik Birikim, Öngörü ve İstikrarlı Dış Politika",
+      "date": "2026-04-01",
+      "tags": [
+        "Türkiye",
+        "Iran",
+        "Diplomacy"
+      ],
+      "perspective": "Hükümet politikalarını savunan",
+      "stance": "Erdoğan döneminde süreklilik",
+      "note": "Miş, Türkiye’nin savaşın dışında kalmasını ve farklı taraflarla görüşebilmesini Erdoğan döneminde izlenen uzun vadeli stratejiye bağlıyor."
+    },
+    {
+      "expert": "um",
+      "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-suha-umar/basarili-dis-politika-2567315",
+      "title": "Başarılı dış politika!",
+      "date": "2026-12-23",
+      "tags": [
+        "Türkiye",
+        "US",
+        "NATO"
+      ],
+      "perspective": "Laik cumhuriyetçi",
+      "stance": "Hükümetin bölge politikasına eleştiri",
+      "note": "Umar, Türkiye’nin önceki diplomatik ağırlığını laik hukuk devleti niteliğiyle ilişkilendiriyor. Yeni Osmanlıcı çizgiden uzaklaşılmasını savunuyor."
+    },
+    {
+      "expert": "tu",
+      "url": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/ataturkun-dis-politika-stratejisi-ve-gunumuz-doc-dr-huner-tuncer-2279039",
+      "title": "Atatürk’ün dış politika stratejisi ve günümüz",
+      "date": "2024-12-14",
+      "tags": [
+        "Türkiye",
+        "Diplomacy"
+      ],
+      "perspective": "Atatürkçü",
+      "stance": "Barışçı ve gerçekçi diplomasi",
+      "note": "Tuncer, Atatürk’ün ulusal çıkarı ve çok taraflı işbirliğini birlikte ele alan diplomasi anlayışını bugünün Orta Doğu politikasına öneriyor."
+    },
+    {
+      "expert": "sa",
+      "url": "https://yetkinreport.com/2026/05/14/turkiye-ab-tam-uyelik-sureci-neden-yurumedi/",
+      "title": "Türkiye-AB Tam Üyelik Süreci Neden Yürümedi?",
+      "date": "2026-05-14",
+      "tags": [
+        "Türkiye",
+        "EU"
+      ],
+      "perspective": "AB üyeliği yanlısı",
+      "stance": "Hukuk devleti ve tam üyelik",
+      "note": "Sanberk, müzakerelerdeki ivme kaybını Türkiye’nin iç reformları ve siyasi iradesiyle ilişkilendiriyor. Üyelik için temel hakları ve hukuk devletini öncelikli görüyor."
+    },
+    {
+      "expert": "al",
+      "url": "https://fikirturu.com/jeo-politika/al-vercilik-caginda-dis-politika/",
+      "title": "Al-vercilik çağında dış politika",
+      "date": "2026-01-05",
+      "tags": [
+        "World order",
+        "Diplomacy"
+      ],
+      "perspective": "Liberal kurumsalcı",
+      "stance": "Kurallara dayalı işbirliği",
+      "note": "Alemdar, liberal değerlerdeki aşınmayı ve her pazarlığın tek kazananı olması gerektiği fikrini eleştiriyor. Orta güçlerin ortak hareket etme imkânlarını inceliyor."
+    },
+    {
+      "expert": "es",
+      "url": "https://haber.sol.org.tr/yazarlar/engin-solakoglu/emperyalizme-teslim-olmanin-maliyeti-413605",
+      "title": "Emperyalizme teslim olmanın maliyeti",
+      "date": "2026-09-07",
+      "tags": [
+        "Türkiye",
+        "US",
+        "NATO",
+        "Russia",
+        "Energy"
+      ],
+      "perspective": "Sosyalist ve antiemperyalist",
+      "stance": "NATO ve ABD çizgisine itiraz",
+      "note": "Solakoğlu, Türkiye’nin ittifak tercihlerini sınıfsal bir açıdan tartışıyor. Enerji ithalatı ve taşımacılık maliyetlerinin emekçilere nasıl yansıdığını sorguluyor."
+    },
+    {
+      "expert": "bo",
+      "url": "https://haber.sol.org.tr/yazarlar/korkut-boratav/neoliberal-kuresellesmeden-kopuslar-abd-ve-cin-402018",
+      "title": "Neoliberal küreselleşmeden kopuşlar: ABD ve Çin",
+      "date": "2025-10-09",
+      "tags": [
+        "US",
+        "China",
+        "Political economy"
+      ],
+      "perspective": "Eleştirel politik iktisat",
+      "stance": "Neoliberal küreselleşme eleştirisi",
+      "note": "Boratav, Çin’in sanayi politikası ile ABD’nin gümrük vergilerini ve sübvansiyonlarını karşılaştırıyor. Serbest piyasa söylemi ile devlet müdahalesi arasındaki gerilimi inceliyor."
+    },
+    {
+      "expert": "gu",
+      "url": "https://mehmetaliguller.com/2024/06/20/avrasya-guvenlik-sistemi/",
+      "title": "Avrasya güvenlik sistemi",
+      "date": "2024-06-20",
+      "tags": [
+        "Russia",
+        "China",
+        "Europe",
+        "NATO"
+      ],
+      "perspective": "Avrasyacı",
+      "stance": "Avrasya güvenlik mimarisi",
+      "note": "Güller, Avrupa’nın ABD stratejisini izlemesi ile Rusya ve Çin’i de içeren bir güvenlik düzenine katılması arasında tercih yapması gerektiğini savunuyor."
+    },
+    {
+      "expert": "gu",
+      "url": "https://mehmetaliguller.com/2026/10/22/g3-abd-cin-rusya-zirvesi/",
+      "title": "G3: ABD-Çin-Rusya zirvesi",
+      "date": "2026-10-22",
+      "tags": [
+        "Russia",
+        "US",
+        "China"
+      ],
+      "perspective": "Çok kutupluluk yanlısı",
+      "stance": "Atlantik merkezli düzene eleştiri",
+      "note": "Güller, olası üçlü zirveyi Washington’ın küresel sorunlarda Çin ve Rusya ile birlikte hareket etme ihtiyacının işareti olarak okuyor."
+    },
+    {
+      "expert": "nu",
+      "url": "https://www.turkocaklari.org.tr/turklerin-birligi-ulkusunde-tarihi-bir-asama-turk-devletleri-teskilati/2468",
+      "title": "Türklerin birliği ülküsünde tarihî bir aşama: Türk Devletleri Teşkilatı",
+      "date": "2021-11-14",
+      "tags": [
+        "Türkiye",
+        "Central Asia"
+      ],
+      "perspective": "Türk milliyetçisi",
+      "stance": "Türk devletleri arasında kurumsal birlik",
+      "note": "Gürgür, Türk Devletleri Teşkilatını tarihsel bir birlik idealinin parçası olarak değerlendiriyor. Türkiye’nin başkanlığında kalıcı kurum ve kurallar geliştirilmesini istiyor."
+    },
+    {
+      "expert": "kem",
+      "url": "https://fikirturu.com/jeo-politika/hayalden-gercege-turk-devri/",
+      "title": "Hayalden gerçeğe Türk Devri",
+      "date": "2023-11-08",
+      "tags": [
+        "Türkiye",
+        "Central Asia",
+        "Energy"
+      ],
+      "perspective": "Türk dünyasında bütünleşme",
+      "stance": "Ortak kurumlar ve kültürel bağlar",
+      "note": "Kemaloğlu, Türk Devletleri Teşkilatının ekonomik ve askerî işbirliğini ortak alfabe ve tarih çalışmalarıyla birlikte ele alıyor."
     }
-  ]
+  ],
+  "outlets": {
+    "AA Analiz": [
+      "Devlet bağlantılı · iktidara yakın",
+      "Media Ownership Monitor, AA’nın devletle kurumsal bağını ve iktidar yanlısı yayıncılık eleştirilerini aktarıyor. Bu değerlendirme konuk yazara parti aidiyeti atfetmez.",
+      "https://turkey.mom-rsf.org/en/owners/"
+    ],
+    "SETA": [
+      "AK Parti’ye yakın",
+      "Deutsche Welle’nin araştırması SETA’nın hükümetle ilişkilerini ve yayın çizgisini inceliyor.",
+      "https://amp.dw.com/en/erdogans-akp-basks-in-glow-of-think-tank-financed-by-influential-family-dw-finds/a-51258757"
+    ],
+    "Cumhuriyet": [
+      "Laik · Atatürkçü",
+      "Gazetenin yayın ilkeleri laikliği ve Atatürk devrimlerini açıkça benimsiyor.",
+      "https://www.cumhuriyet.com.tr/yayin-ilkeleri"
+    ],
+    "Türk Ocakları": [
+      "Türk milliyetçisi",
+      "Dernek tüzüğünün ikinci maddesi Türk milliyetçiliğini kuruluşun ülküsü olarak tanımlıyor.",
+      "https://www.turkocaklari.org.tr/tuzuk/24"
+    ]
+  }
 }

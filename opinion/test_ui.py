@@ -37,6 +37,7 @@ with sync_playwright() as pw:
   badges()
   assert not p.locator('.op-turkish').count()
   section('Türkçe Analiz')
+  if p.locator('[data-more]').count(): p.click('[data-more]')
   assert 'watch=turkish' in p.url and p.locator('.op-turkish').count()==len(tr)
   assert p.locator('.op-bio a').count()==len(tr)
   assert not p.is_visible('#strategicMenu')
