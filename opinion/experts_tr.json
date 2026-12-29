@@ -141,7 +141,7 @@
     "gu": {
       "name": "Mehmet Ali Güller",
       "field": "Avrasya jeopolitiği",
-      "bio": "Kuşak ve Yol ve Büyük Avrasya Ortaklığı üzerine kitap yazmış dış politika gazetecisi. Bu seçkide Çin, Rusya ve Avrasya güvenliği hakkındaki yazıları yer alıyor.",
+      "bio": "Çin’in Kuşak ve Yol girişimi ile Büyük Avrasya Ortaklığı üzerine kitap yazan dış politika gazetecisi. Bu seçkide Avrasya güvenliği konusundaki yazıları yer alıyor.",
       "proof": "https://mehmetaliguller.com/kitaplari/",
       "scope": "Çin|Avrasya|Rusya|Pekin|NATO|ŞİÖ",
       "role": "Dış politika yazarı"
@@ -566,9 +566,10 @@
       "https://turkey.mom-rsf.org/en/owners/"
     ],
     "SETA": [
-      "AK Parti’ye yakın",
-      "Deutsche Welle’nin araştırması SETA’nın hükümetle ilişkilerini ve yayın çizgisini inceliyor.",
-      "https://amp.dw.com/en/erdogans-akp-basks-in-glow-of-think-tank-financed-by-influential-family-dw-finds/a-51258757"
+      "Muhafazakâr · AK Parti’ye yakın",
+      "Hacettepe Üniversitesi ders materyalinde SETA muhafazakâr demokrat olarak sınıflandırılıyor. Gürpınar ve Aydın’ın 2022 tarihli araştırması kurumun AK Parti ile bağlarını inceliyor.",
+      "https://journals.sagepub.com/doi/10.1177/21582440221086660",
+      "https://yunus.hacettepe.edu.tr/~myildiz/KAY%20203%20WEEK4.ppt.pdf#page=18"
     ],
     "Cumhuriyet": [
       "Laik · Atatürkçü",

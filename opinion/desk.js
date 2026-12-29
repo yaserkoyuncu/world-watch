@@ -176,7 +176,7 @@ function turkishCard(r,comparing){
     <div class="op-credits"><button data-tr-author="${i}">${esc(r.author)}</button><span>${esc(r.tags.map(trTopic).join(' · '))}</span></div>
     ${r.note?`<p>${esc(r.note)}</p>`:''}
     <div class="op-bio">${esc(r.bio)} ${profile}</div>
-    ${outlet&&/^https:\/\//.test(outlet[2])?'<details class="op-outlet-proof"><summary>Yayın çizgisinin kaynağı</summary><p>'+esc(outlet[1])+' '+link(outlet[2],'Kaynak')+'</p></details>':''}
+    ${outlet&&/^https:\/\//.test(outlet[2])?'<details class="op-outlet-proof"><summary>Yayın çizgisinin kaynağı</summary><p>'+esc(outlet[1])+' '+link(outlet[2],'Kaynak')+(outlet[3]?.startsWith('https://')?' · '+link(outlet[3],'Sınıflandırma'):'')+'</p></details>':''}
     ${r.perspective||r.stance?'<details><summary>Yazı etiketi · Orta güven</summary><p>Etiket yukarıda özetlenen savın yorumudur. Yazarın parti üyeliğini veya kişisel görüşlerinin tümünü göstermez. '+link(r.url,'Yazıyı incele')+'</p></details>':''}
     <div class="op-links">
       <a href="${esc(r.url)}" data-read="${i}" target="_blank" rel="noopener noreferrer">${read?'Tekrar oku':'Tam metin'} ↗</a>

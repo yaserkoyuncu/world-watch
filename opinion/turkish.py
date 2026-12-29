@@ -165,7 +165,7 @@ def display(row):
 def refresh(previous,fetch,inspect):
     today=date.today()
     def group(site):
-        if site!='www.aa.com.tr':
+        if site not in ('www.aa.com.tr','www.turkocaklari.org.tr'):
             return collect(site,fetch)
         # This section is rendered in the browser. Read only visible, logged-out text.
         try:
@@ -176,7 +176,8 @@ def refresh(previous,fetch,inspect):
                 page=browser.new_page(locale='tr-TR',accept_downloads=False,service_workers='block')
                 def route(req):
                     u=urlsplit(req.request.url)
-                    if u.scheme=='https' and (u.hostname=='aa.com.tr' or (u.hostname or '').endswith('.aa.com.tr')) and req.request.resource_type in ('document','script','stylesheet','xhr','fetch'):
+                    base=site.removeprefix('www.')
+                    if u.scheme=='https' and (u.hostname==base or (u.hostname or '').endswith('.'+base)) and req.request.resource_type in ('document','script','stylesheet','xhr','fetch'):
                         req.continue_()
                     else:
                         req.abort()
@@ -193,6 +194,11 @@ def refresh(previous,fetch,inspect):
                     res=page.goto(url,wait_until='commit',timeout=12000)
                     if not res or res.status!=200 or not valid(page.url,site):
                         return b''
+                    if site=='www.turkocaklari.org.tr':
+                        page.wait_for_selector('h1',timeout=7500)
+                        if norm(AUTHORS[SEEDS[url]['expert']]['name']) not in norm(page.locator('body').inner_text()):
+                            return b''
+                        return page.content().encode()
                     page.wait_for_function("() => document.body && /makalelerdeki fikirler|devamını okumak için/i.test(document.body.innerText)",timeout=14000)
                     if page.locator('[itemprop="isAccessibleForFree"][content="false"]').count():
                         return b''
