@@ -1,13 +1,28 @@
 {
-  "last_checked": "2026-12-28T11:30:16.261673Z",
+  "last_checked": "2026-12-29T00:11:47.146013Z",
   "engine_version": "6.2",
   "monitor_count": 120,
   "flagship_series_count": 45,
   "discovery_source_count": 75,
-  "new_items_this_run": 0,
+  "new_items_this_run": 1,
   "new_flagship_editions_this_run": 0,
   "migration_baseline": false,
   "updates": [
+    {
+      "id": "f89202c6a54619",
+      "date": "2026-12-29",
+      "date_kind": "detection",
+      "detected_date": "2026-12-29",
+      "category": "Demography & Society",
+      "source": "IOM",
+      "title": "A Portrait of Migration",
+      "summary": "Newly detected formal institutional publication; publication date may precede detection.",
+      "url": "https://publications.iom.int/books/portrait-migration",
+      "type": "Important new report",
+      "automatic": true,
+      "confidence": "medium",
+      "discovery_source": "iom"
+    },
     {
       "id": "1dcbb637822ed2",
       "date": "2026-12-27",

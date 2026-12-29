@@ -1,10 +1,10 @@
 {
-  "last_checked": "2026-12-28T11:30:16.261673Z",
+  "last_checked": "2026-12-29T00:11:47.146013Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 31,
-    "failed": 14,
+    "ok": 30,
+    "failed": 15,
     "total": 45
   },
   "discovery": {
@@ -284,14 +284,8 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2025",
-      "url": "https://www.unhcr.org/media/global-trends-2025-report",
-      "method": "reader-link",
-      "warnings": [
-        "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends",
-        "direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
-      ]
+      "ok": false,
+      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
     },
     {
       "monitor": "Mid-Year Trends",
@@ -664,8 +658,8 @@
     {
       "monitor": "IRENA discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 23,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -686,9 +680,9 @@
     {
       "monitor": "IOM discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
-      "new_candidates": 0,
+      "ok": true,
+      "candidates": 18,
+      "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
       "warnings": [
