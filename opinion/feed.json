@@ -255,6 +255,168 @@
       "minutes": 6
     },
     {
+      "title": "Trump's Strikes on Cuba Echo All the Way to Moscow",
+      "author": "Emanuel Pietrobon",
+      "source": "The Moscow Times",
+      "lens": "Russia · independent press",
+      "kind": "Column",
+      "tags": [
+        "Russia",
+        "World order"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.themoscowtimes.com/2026/12/29/trumps-strikes-on-cuba-echo-all-the-way-to-moscow-a812638",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Israel’s coming civic challenge",
+      "author": "Yisrael Medad",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.jns.org/opinion/column/yisrael-medad/israels-coming-civic-challenge",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Could a popular Amazon show about Jesus increase antisemitism or lessen it?",
+      "author": "Alan Zeitlin",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.jns.org/opinion/alan-zeitlin/could-a-popular-amazon-show-about-jesus-increase-antisemitism-or-lessen-it",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Time to brush up on Israel's Declaration of Independence",
+      "author": "Ruthie Blum",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.jns.org/opinion/column/ruthie-blum/time-to-brush-up-on-israels-declaration-of-independence",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 5
+    },
+    {
+      "title": "My son is college-bound. I’d like to know who’s funding his university",
+      "author": "Karen Paikin Barall",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.jns.org/opinion/karen-barall/my-son-is-college-bound-id-like-to-know-whos-funding-his-university",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Why are Trump's Latin American allies staying mum about Cuba?",
+      "author": "Jorge Heine",
+      "source": "Responsible Statecraft",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-29",
+      "url": "https://responsiblestatecraft.org/trump-cuba-latin-america/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Poisoned by the cure",
+      "author": "Zichen Wang",
+      "source": "Pekingnology",
+      "lens": "China · commentary",
+      "kind": "Column",
+      "tags": [
+        "China"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.pekingnology.com/p/poisoned-by-the-cure",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 6
+    },
+    {
       "title": "BREAKING: U.S. Attacks Cuba With ‘Precision Strike’",
       "author": "Charlie Spiering",
       "source": "The American Conservative",
@@ -1671,15 +1833,22 @@
     "https://www.theguardian.com/commentisfree/2026/dec/29/ukraine-modern-warfare-drones-technology-military-transform": "2026-12-29",
     "https://responsiblestatecraft.org/cuba-attack-trump/": "2026-12-29",
     "https://responsiblestatecraft.org/europe-trump-cuba-attack/": "2026-12-29",
-    "https://www.jns.org/opinion/eyal-dror/hezbollah-has-raised-the-stakes": "2026-12-29"
+    "https://www.jns.org/opinion/eyal-dror/hezbollah-has-raised-the-stakes": "2026-12-29",
+    "https://www.themoscowtimes.com/2026/12/29/trumps-strikes-on-cuba-echo-all-the-way-to-moscow-a812638": "2026-12-29",
+    "https://www.jns.org/opinion/column/yisrael-medad/israels-coming-civic-challenge": "2026-12-29",
+    "https://www.jns.org/opinion/alan-zeitlin/could-a-popular-amazon-show-about-jesus-increase-antisemitism-or-lessen-it": "2026-12-29",
+    "https://www.jns.org/opinion/column/ruthie-blum/time-to-brush-up-on-israels-declaration-of-independence": "2026-12-29",
+    "https://www.jns.org/opinion/karen-barall/my-son-is-college-bound-id-like-to-know-whos-funding-his-university": "2026-12-29",
+    "https://responsiblestatecraft.org/trump-cuba-latin-america/": "2026-12-29",
+    "https://www.pekingnology.com/p/poisoned-by-the-cure": "2026-12-29"
   },
   "hidden": [
     "https://carnegieendowment.org/russia-eurasia/politika/2026/04/russia-fear-politics",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-internet-blockade-dispute",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-post-election-reshuffles"
   ],
-  "updated": "2026-12-29T13:30+00:00",
-  "feeds": 16,
+  "updated": "2026-12-29T22:08+00:00",
+  "feeds": 15,
   "turkish": [
     {
       "expert": "kem",
