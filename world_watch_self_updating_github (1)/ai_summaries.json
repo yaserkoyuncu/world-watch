@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-29T13:29:41.797241+00:00",
+  "last_checked": "2026-12-30T12:47:51.179810+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -895,6 +895,34 @@
       "checked": "2026-12-29T13:29:41.797241+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "413cee122bcd69": {
+      "status": "ready",
+      "report_url": "https://www.bis.org/publications/symbiosis-part-3-applied-example",
+      "pdf_url": "https://www.bis.org/publications/symbiosis-part-3-applied-example.pdf",
+      "pages": [
+        2
+      ],
+      "summary": "This report illustrates Project Symbiosis's application in the consumer goods sector, focusing on calculating the environmental impact of Acme Clothes Ltd’s Basic Tee. Graph 3.1 shows initial data collection efforts, highlighting the need for standardization and integration of various data formats. Graph 3.2 demonstrates how Acme improved data accuracy by directly collecting supply chain information from Tier 1 Shirt Assembly LLC using a standardized interface. These steps exemplify the project's goal of optimizing AI applications for specific sectors.",
+      "checked": "2026-12-30T12:47:51.179810+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "fc862825c66e37": {
+      "status": "ready",
+      "report_url": "https://www.un.org/development/desa/pd/sites/default/files/undesa_pd_2025_pb183.pdf",
+      "pdf_url": "https://www.un.org/development/desa/pd/sites/default/files/undesa_pd_2025_pb183.pdf",
+      "pages": [
+        1,
+        2,
+        4
+      ],
+      "summary": "Over the past decades, significant progress has been made in reducing child mortality worldwide, yet substantial disparities persist, particularly between high-income and low-income countries. Preventable deaths among children under five remain a major concern, with many deaths attributed to infectious diseases like acute respiratory infections, malaria, and diarrhea. Despite improvements, children in low-income countries continue to face disproportionately higher risks, with nearly 13 times greater likelihood of dying before their fifth birthday compared to those in high-income countries. Efforts to improve child survival must address structural inequalities, including inadequate healthcare infrastructure, limited access to clean water and sanitation, and early childbearing. To achieve equitable outcomes, investments in education, family planning, and healthcare services are crucial, especially for vulnerable populations.",
+      "checked": "2026-12-30T12:47:51.179810+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
     }
   }
