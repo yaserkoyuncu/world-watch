@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-30T12:47:51.179810+00:00",
+  "last_checked": "2026-12-31T13:03:30.418659+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -923,6 +923,36 @@
       "checked": "2026-12-30T12:47:51.179810+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "618a1996d01bbb": {
+      "status": "ready",
+      "report_url": "https://www.un.org/development/desa/pd/sites/default/files/undesa_pd_2025_technical-paper_dhs-impact.pdf",
+      "pdf_url": "https://www.un.org/development/desa/pd/sites/default/files/undesa_pd_2025_technical-paper_dhs-impact.pdf",
+      "pages": [
+        3,
+        19,
+        31
+      ],
+      "summary": "The Population Division relies on the Demographic and Health Surveys (DHS) for contraceptive prevalence estimates, which account for 25-30% globally. However, this reliance varies by region, with Central and Southern Asia seeing a significant increase to 67%, while other regions like Latin America and the Caribbean maintain around 25-35%. The DHS program's data has been crucial for assessing unmet need for family planning and evaluating changes in contraceptive use. Loss of DHS data could lead to gaps in understanding population trends and family planning needs worldwide.\n\n- The DHS Program has been pivotal in providing comprehensive data on contraceptive use, influencing estimates of unmet need and tracking changes in family planning practices.\n- Other sources like PMA surveys have begun to fill some of the DHS's role, but the DHS remains a primary source for many regions.",
+      "checked": "2026-12-31T13:03:30.418659+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "412de111a8f60b": {
+      "status": "ready",
+      "report_url": "https://www.who.int/publications/i/item/B10003",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/fe386701-6ee1-4854-92ce-6c7defd26b77/content",
+      "pages": [
+        3,
+        8,
+        16
+      ],
+      "summary": "The WHO guidance suggests limited data supporting cross-protection of Ervebo against BDBV, indicating some protection against BDBV-related mortality but insufficient to quantify or estimate protection. It recommends against using Ervebo for the current BDBV outbreak except in research protocols, emphasizing the need for BDBV-specific vaccines and post-exposure prophylaxis.",
+      "checked": "2026-12-31T13:03:30.418659+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
     }
   }
