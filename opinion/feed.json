@@ -187,6 +187,239 @@
       "minutes": 5
     },
     {
+      "title": "How the Russians I Know Held Onto Their Normality in 2026",
+      "author": "An Anonymous Writer in Russia",
+      "source": "The Moscow Times",
+      "lens": "Russia · independent press",
+      "kind": "Column",
+      "tags": [
+        "Russia"
+      ],
+      "date": "2026-12-31",
+      "url": "https://www.themoscowtimes.com/2026/12/31/how-the-russians-i-know-held-onto-their-normality-in-2026-a812650",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 6
+    },
+    {
+      "title": "Iran War Day 307: Trump Weighs Renewed Strikes on Iran",
+      "author": "Jude Russo",
+      "source": "The American Conservative",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "Iran",
+        "World order"
+      ],
+      "date": "2026-12-31",
+      "url": "https://www.theamericanconservative.com/iran-war-day-307-trump-weighs-renewed-strikes-on-iran/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 2
+    },
+    {
+      "title": "Whither Brazilian Nationalism?",
+      "author": "Juan David Rojas",
+      "source": "The American Conservative",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-31",
+      "url": "https://www.theamericanconservative.com/whither-brazilian-nationalism/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "Economic policy",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "Repeated terms include “tariffs” and “inflation”. They indicate the subject but do not establish a political position."
+      },
+      "minutes": 20
+    },
+    {
+      "title": "False logic and kumbaya",
+      "author": "Melanie Phillips",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-31",
+      "url": "https://www.jns.org/opinion/column/melanie-phillips/false-logic-and-kumbaya",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 6
+    },
+    {
+      "title": "Who will rescue the Jews of Zaporizhzhia?",
+      "author": "Alexander Smukler",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-31",
+      "url": "https://www.jns.org/opinion/alexander-smukler/who-will-rescue-the-jews-of-zaporizhzhia",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "Jews can’t opt out of antisemitism",
+      "author": "Jon Falk",
+      "source": "JNS",
+      "lens": "Israel",
+      "kind": "Column",
+      "tags": [
+        "Commentary"
+      ],
+      "date": "2026-12-31",
+      "url": "https://www.jns.org/opinion/jon-falk/jews-cant-opt-out-of-antisemitism",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 4
+    },
+    {
+      "title": "There is no justification for Trump’s attack on Cuba",
+      "author": "Kenneth Roth",
+      "source": "The Guardian",
+      "lens": "UK",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-31",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/justification-trump-cuba",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 6
+    },
+    {
+      "title": "In 2026, Europe's strategic irrelevance was on full display",
+      "author": "Eldar Mamedov",
+      "source": "Responsible Statecraft",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "World order"
+      ],
+      "date": "2026-12-31",
+      "url": "https://responsiblestatecraft.org/european-foreign-policy-2026/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 5
+    },
+    {
+      "title": "Israel gets its way as UN peacekeepers set to leave Lebanon",
+      "author": "Ali Rizk",
+      "source": "Responsible Statecraft",
+      "lens": "US",
+      "kind": "Column",
+      "tags": [
+        "Lebanon",
+        "World order"
+      ],
+      "date": "2026-12-31",
+      "url": "https://responsiblestatecraft.org/us-israel-lebanon-agreement/",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "Military strategy",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "Repeated terms include “military” and “troops”. They indicate the subject but do not establish a political position."
+      },
+      "minutes": 5
+    },
+    {
+      "title": "How Chinese citizens see the world in 2026",
+      "author": "Zichen Wang",
+      "source": "Pekingnology",
+      "lens": "China · commentary",
+      "kind": "Column",
+      "tags": [
+        "China",
+        "World order"
+      ],
+      "date": "2026-12-31",
+      "url": "https://www.pekingnology.com/p/how-chinese-citizens-see-the-world",
+      "language": "EN",
+      "assessment": {
+        "orientation": "",
+        "stance": "",
+        "lens": "",
+        "confidence": "Low",
+        "method": "Automatic text check",
+        "affiliation": "",
+        "basis": "No clear first-person policy position was detected in the available text."
+      },
+      "minutes": 3
+    },
+    {
       "title": "A U.S. Invasion of Cuba Would Be an Unmitigated Disaster",
       "author": "Benjamin R. Young",
       "source": "The American Conservative",
@@ -2419,15 +2652,25 @@
     "https://www.jns.org/opinion/gerald-m-steinberg/exploiting-medicine-for-propaganda": "2026-12-31",
     "https://www.jns.org/opinion/dr-cynthia-lazar/antisemitism-is-a-patient-safety-issue": "2026-12-31",
     "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats": "2026-12-31",
-    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology": "2026-12-31"
+    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology": "2026-12-31",
+    "https://www.themoscowtimes.com/2026/12/31/how-the-russians-i-know-held-onto-their-normality-in-2026-a812650": "2026-12-31",
+    "https://www.theamericanconservative.com/iran-war-day-307-trump-weighs-renewed-strikes-on-iran/": "2026-12-31",
+    "https://www.theamericanconservative.com/whither-brazilian-nationalism/": "2026-12-31",
+    "https://www.jns.org/opinion/column/melanie-phillips/false-logic-and-kumbaya": "2026-12-31",
+    "https://www.jns.org/opinion/alexander-smukler/who-will-rescue-the-jews-of-zaporizhzhia": "2026-12-31",
+    "https://www.jns.org/opinion/jon-falk/jews-cant-opt-out-of-antisemitism": "2026-12-31",
+    "https://www.theguardian.com/commentisfree/2026/dec/31/justification-trump-cuba": "2026-12-31",
+    "https://responsiblestatecraft.org/european-foreign-policy-2026/": "2026-12-31",
+    "https://responsiblestatecraft.org/us-israel-lebanon-agreement/": "2026-12-31",
+    "https://www.pekingnology.com/p/how-chinese-citizens-see-the-world": "2026-12-31"
   },
   "hidden": [
     "https://carnegieendowment.org/russia-eurasia/politika/2026/04/russia-fear-politics",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-internet-blockade-dispute",
     "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-post-election-reshuffles"
   ],
-  "updated": "2026-12-31T11:15+00:00",
-  "feeds": 16,
+  "updated": "2026-12-31T21:38+00:00",
+  "feeds": 15,
   "turkish": [
     {
       "expert": "kem",
