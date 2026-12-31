@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-30T10:45:30.267457Z",
+  "last_checked": "2026-12-30T23:55:27.451125Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 33,
-    "failed": 12,
+    "ok": 31,
+    "failed": 14,
     "total": 45
   },
   "discovery": {
-    "ok": 37,
-    "failed": 38,
+    "ok": 35,
+    "failed": 40,
     "total": 75
   },
   "monitors": [
@@ -285,26 +285,14 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2025",
-      "url": "https://www.unhcr.org/media/global-trends-report-2025",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends",
-        "direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
-      ]
+      "ok": false,
+      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025"
     },
     {
       "monitor": "Mid-Year Trends",
       "kind": "series",
-      "ok": true,
-      "latest": "2026",
-      "url": "https://www.unhcr.org/us/publications/mid-year-trends",
-      "method": "reader-block",
-      "warnings": [
-        "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends",
-        "direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
-      ]
+      "ok": false,
+      "error": "direct https://www.unhcr.org/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/mid-year-trends | direct https://www.unhcr.org/us/publications/mid-year-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications/mid-year-trends"
     },
     {
       "monitor": "Human Development Report",
@@ -466,7 +454,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 1,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -507,8 +495,8 @@
     {
       "monitor": "World Economic Forum discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 4,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -683,16 +671,16 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 7,
-      "new_candidates": 5,
+      "new_candidates": 0,
       "suppressed": 0,
-      "queued": 1,
+      "queued": 0,
       "warnings": []
     },
     {
       "monitor": "IOM discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 18,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -703,12 +691,15 @@
     {
       "monitor": "UNHCR discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 1,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.unhcr.org/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/publications",
+        "direct https://www.unhcr.org/us/publications: 403 Client Error: Forbidden for url: https://www.unhcr.org/us/publications"
+      ]
     },
     {
       "monitor": "UNDP discovery",
@@ -726,8 +717,8 @@
       "monitor": "WHO discovery",
       "kind": "discovery",
       "ok": true,
-      "candidates": 9,
-      "new_candidates": 0,
+      "candidates": 10,
+      "new_candidates": 1,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
@@ -745,12 +736,14 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 3,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": []
+      "warnings": [
+        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     {
       "monitor": "V-Dem Institute discovery",
