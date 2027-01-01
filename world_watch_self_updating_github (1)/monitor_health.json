@@ -1,10 +1,10 @@
 {
-  "last_checked": "2027-01-01T11:05:11.748179Z",
+  "last_checked": "2027-01-01T21:41:36.275272Z",
   "engine_version": "6.2",
   "migration_baseline": false,
   "series": {
-    "ok": 31,
-    "failed": 14,
+    "ok": 33,
+    "failed": 12,
     "total": 45
   },
   "discovery": {
@@ -236,12 +236,12 @@
     {
       "monitor": "World Energy Transitions Outlook",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
+      "ok": true,
+      "latest": "2024",
       "url": "https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
+      "method": "reader-block",
       "warnings": [
-        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
-        "direct https://www.irena.org/Energy-Transition/Outlook: 403 Client Error: Forbidden for url: https://www.irena.org/Energy-Transition/Outlook"
+        "direct https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024: 403 Client Error: Forbidden for url: https://www.irena.org/publications/2024/Nov/World-Energy-Transitions-Outlook-2024"
       ]
     },
     {
@@ -274,9 +274,10 @@
     {
       "monitor": "World Migration Report",
       "kind": "series",
-      "ok": false,
-      "error": "Unverified URL-only fallback; retained last verified edition",
+      "ok": true,
+      "latest": "2026",
       "url": "https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/",
+      "method": "reader-block",
       "warnings": [
         "direct https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/: 403 Client Error: Forbidden for url: https://worldmigrationreport.iom.int/msite/wmr-2026-interactive/"
       ]
@@ -284,8 +285,15 @@
     {
       "monitor": "Global Trends",
       "kind": "series",
-      "ok": false,
-      "error": "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends | direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025 | direct https://www.unhcr.org/media/global-trends-report-2026: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2026"
+      "ok": true,
+      "latest": "2025",
+      "url": "https://www.unhcr.org/media/global-trends-report-2025",
+      "method": "reader-block",
+      "warnings": [
+        "direct https://www.unhcr.org/global-trends: 403 Client Error: Forbidden for url: https://www.unhcr.org/global-trends",
+        "direct https://www.unhcr.org/media/global-trends-report-2025: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2025",
+        "direct https://www.unhcr.org/media/global-trends-report-2026: 403 Client Error: Forbidden for url: https://www.unhcr.org/media/global-trends-report-2026"
+      ]
     },
     {
       "monitor": "Mid-Year Trends",
@@ -397,11 +405,12 @@
     {
       "monitor": "Corruption Perceptions Index",
       "kind": "series",
-      "ok": true,
-      "latest": "2025",
-      "url": "https://www.transparency.org/en/press/corruption-perceptions-index-2025-decline-leadership-undermining-global-fight",
-      "method": "reader-link",
-      "warnings": []
+      "ok": false,
+      "error": "Unverified URL-only fallback; retained last verified edition",
+      "url": "https://www.transparency.org/en/cpi/2025",
+      "warnings": [
+        "direct https://www.transparency.org/en/cpi/2025: 403 Client Error: Forbidden for url: https://www.transparency.org/en/cpi/2025"
+      ]
     },
     {
       "monitor": "World Press Freedom Index",
@@ -679,8 +688,8 @@
     {
       "monitor": "IOM discovery",
       "kind": "discovery",
-      "ok": true,
-      "candidates": 17,
+      "ok": false,
+      "candidates": 0,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
@@ -736,14 +745,12 @@
     {
       "monitor": "UNESCO discovery",
       "kind": "discovery",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 3,
       "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
-      "warnings": [
-        "direct https://www.unesco.org/en/publications: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ]
+      "warnings": []
     },
     {
       "monitor": "V-Dem Institute discovery",
@@ -966,7 +973,7 @@
       "kind": "discovery",
       "ok": true,
       "candidates": 1,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "suppressed": 0,
       "queued": 0,
       "warnings": []
