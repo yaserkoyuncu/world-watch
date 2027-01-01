@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2026-12-31T13:03:30.418659+00:00",
+  "last_checked": "2027-01-01T13:37:49.401017+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -953,6 +953,36 @@
       "checked": "2026-12-31T13:03:30.418659+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected substantive report pages (no executive-summary heading required)",
+      "pipeline_version": 4
+    },
+    "979b656ac05add": {
+      "status": "ready",
+      "report_url": "https://www.un.org/development/desa/pd/sites/default/files/files/documents/2026/Mar/undesa_pd_2026_pb187.pdf",
+      "pdf_url": "https://www.un.org/development/desa/pd/sites/default/files/files/documents/2026/Mar/undesa_pd_2026_pb187.pdf",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Overview: The generational economy, a network of reciprocal resource flows among different age groups, supports societal prosperity throughout the life course. However, as populations age, the mutual support between generations faces strain, particularly in terms of fiscal sustainability. New accounting tools like National Transfer Accounts can help reveal this hidden economy, aiding in sustainable and equitable policy design.\n\n- Case study of Colombia and Korea shows lifecycle consumption and production patterns, revealing when individuals rely on others versus generating surpluses. These patterns highlight the importance of family, market, and government support over the life course.\n- Invisible intergenerational resource flows, such as unpaid caregiving and asset-based reallocations, are crucial but not captured by conventional macroeconomic measures. Policymakers must consider these factors to design sustainable and equitable policies.",
+      "checked": "2027-01-01T13:37:49.401017+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "8dafd88f500500": {
+      "status": "ready",
+      "report_url": "https://www.un.org/development/desa/pd/sites/default/files/undesa_pd_2026_pb186_gender_matters_in_an_ageing_world.pdf",
+      "pdf_url": "https://www.un.org/development/desa/pd/sites/default/files/undesa_pd_2026_pb186_gender_matters_in_an_ageing_world.pdf",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "summary": "The report highlights that women constitute the majority of older persons worldwide, with the number of older women projected to increase significantly by 2050, especially in low- and middle-income countries. Despite living longer, older women often experience poorer health outcomes and face economic vulnerabilities due to lifelong gender inequalities. Additionally, older women are more likely to live alone, particularly in high-income regions, reflecting societal changes like declining fertility rates and increasing life expectancy. These demographic shifts necessitate gender-responsive policies to address unique needs and improve the well-being of older women.\n\n- Women make up the majority of older persons globally, with projections indicating rapid growth in their numbers by 2050, especially in lower-income countries.\n- Older women face health disparities and economic vulnerabilities due to lifelong gender inequalities, highlighting the need for tailored policies.",
+      "checked": "2027-01-01T13:37:49.401017+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected executive-summary or findings pages",
       "pipeline_version": 4
     }
   }
