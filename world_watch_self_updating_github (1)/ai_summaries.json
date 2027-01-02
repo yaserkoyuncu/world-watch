@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": "2027-01-01T13:37:49.401017+00:00",
+  "last_checked": "2027-01-02T12:11:14.942345+00:00",
   "reports": {
     "strategic_seed_9": {
       "status": "ready",
@@ -295,7 +295,7 @@
     },
     "e2a77a2cdbae49": {
       "status": "unavailable",
-      "checked": "2026-12-24T12:24:42.954572+00:00",
+      "checked": "2027-01-02T12:11:14.942345+00:00",
       "reason": "draft rejected: unsupported numeric claim",
       "report_url": "https://www.who.int/publications/i/item/9789292800734",
       "pipeline_version": 4
@@ -983,6 +983,21 @@
       "checked": "2027-01-01T13:37:49.401017+00:00",
       "model": "Qwen/Qwen2.5-3B-Instruct",
       "scope": "Selected executive-summary or findings pages",
+      "pipeline_version": 4
+    },
+    "3d08c5d2370d18": {
+      "status": "ready",
+      "report_url": "https://www.who.int/publications/i/item/9789290316343",
+      "pdf_url": "https://iris.who.int/server/api/core/bitstreams/374842d2-a555-4d52-9c9e-149a034e4e80/content",
+      "pages": [
+        3,
+        22,
+        93
+      ],
+      "summary": "The report highlights improvements in Zimbabwe's service coverage index, increasing from 34 in 2000 to 59 in 2023, though still lagging behind lower-middle-income countries. Antenatal care coverage has remained stable, while DTP3 vaccination rates have risen significantly, stabilizing above 85%. Concerns persist regarding the financing and implementation of the health benefits package, with stakeholders noting challenges due to declining donor support and limited domestic fiscal space. There are also issues with public financial management, including rigid procurement processes and delayed disbursements, impacting health facility operations. Stakeholders advocate for stronger public health financing through domestic sources, improved vertical program integration, and enhanced surveillance systems.",
+      "checked": "2027-01-02T12:11:14.942345+00:00",
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "scope": "Selected substantive report pages (no executive-summary heading required)",
       "pipeline_version": 4
     }
   }
